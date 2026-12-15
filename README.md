@@ -48,6 +48,24 @@ With the delay ([logs/delay-1000ms-link-comes-back.txt](logs/delay-1000ms-link-c
 
 Replugging, NHI unbind/bind, downstream port reset (`PORT_CS_19.DPR`), router offline/online over the sideband (timed out). Only a reboot did.
 
+## Runtime PM check (2026-12-16)
+
+Question: does the port come back if the Thunderbolt host is kept out of runtime suspend?
+
+Setup: same two machines, stock distro driver (`7.3.0-1004-oem`), no extra kernel parameters. After each boot we wrote `on` to `/sys/bus/thunderbolt/devices/0-0/power/control` (host router) and `/sys/bus/pci/devices/0000:67:00.0/power/control` (NHI), and logged their `runtime_status` every 0.5 s. One rear cable was unplugged at one end, left out for about 6-10 s (by hand), and plugged back in. Both machines were rebooted between trials.
+
+| Trial | Port came back | Host router / NHI during the trial |
+|---|---|---|
+| 1 | no | `on` / `active` throughout |
+| 2 | no | `on` / `active` throughout |
+| 3 | no | `on` / `active` throughout |
+
+In every trial `usb4_portN/link` stayed `none` on both ends, no new hotplug event arrived after the replug (the only message is `host disconnected`), and it stayed that way for minutes. So in these runs the host router and the NHI were not runtime-suspended, and keeping them awake did not help. Three trials on one pair of machines.
+
+Not tested: `power/control` on the individual `usb4_portN` devices or on the upstream PCIe bridges. Dynamic debug could not be enabled in this run (`Operation not permitted`), so the kernel log is less detailed than in the first run.
+
+Logs: [logs/runtime-pm-20261216/](logs/runtime-pm-20261216/) — `trial?-state-unitN.txt` (link state and runtime status, one line per change) and `trial?-kern-unitN.txt` (kernel messages). `unit1` timestamps are JST, `unit2` timestamps are UTC. In trial 1 the cable was replugged several more times after the port had stuck; only the first replug counts as a trial.
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:

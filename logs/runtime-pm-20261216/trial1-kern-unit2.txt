@@ -1,0 +1,1 @@
+Dec 15 14:56:35.673678 unit2 kernel: thunderbolt 0-3: host disconnected

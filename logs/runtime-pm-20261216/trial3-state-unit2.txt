@@ -1,0 +1,8 @@
+15:15:33.407 p1=usb4 p3=usb4 host=on/active nhi=on/active
+15:16:04.608 p1=usb4 p3=usb4 host=on/active nhi=on/active
+15:16:35.828 p1=usb4 p3=usb4 host=on/active nhi=on/active
+15:17:07.041 p1=usb4 p3=usb4 host=on/active nhi=on/active
+15:17:38.236 p1=usb4 p3=usb4 host=on/active nhi=on/active
+15:18:09.458 p1=usb4 p3=usb4 host=on/active nhi=on/active
+15:18:38.084 p1=usb4 p3=none host=on/active nhi=on/active
+15:19:10.047 p1=usb4 p3=none host=on/active nhi=on/active
