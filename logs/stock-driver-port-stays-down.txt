@@ -1,0 +1,8 @@
+07:45:24.067065 thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+07:45:24.067860 thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+07:45:24.067977 thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+07:45:24.068852 thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+07:45:24.214869 thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+07:45:24.669863 thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+07:45:25.171160 thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+07:45:25.171489 thunderbolt 0000:67:00.0: 0:1: xdomain unplugged

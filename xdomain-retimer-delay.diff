@@ -1,0 +1,39 @@
+--- a/drivers/thunderbolt/tb.c
++++ b/drivers/thunderbolt/tb.c
+@@ -17,6 +17,16 @@
+ #include "tb_regs.h"
+ #include "tunnel.h"
+ 
++static unsigned int xdomain_retimer_delay_ms;
++module_param(xdomain_retimer_delay_ms, uint, 0644);
++MODULE_PARM_DESC(xdomain_retimer_delay_ms,
++		 "delay before reading retimers when the other end is another host (ms)");
++
++static bool xdomain_skip_retimer;
++module_param(xdomain_skip_retimer, bool, 0644);
++MODULE_PARM_DESC(xdomain_skip_retimer,
++		 "do not read retimers when the other end is another host");
++
+ #define TB_TIMEOUT		100	/* ms */
+ #define TB_RELEASE_BW_TIMEOUT	10000	/* ms */
+ #define TB_PCIEHP_ENUMERATION_DELAY 300	/* ms */
+@@ -1350,7 +1360,18 @@
+ 		 * Make the downstream retimers available even if there
+ 		 * is no router connected.
+ 		 */
+-		tb_retimer_scan(port, true);
++		if (PTR_ERR(sw) == -EIO || PTR_ERR(sw) == -EADDRNOTAVAIL) {
++			unsigned int delay = min(xdomain_retimer_delay_ms, 10000U);
++
++			tb_port_info(port, "host scan: delay %u ms, skip retimer %d\n",
++				     delay, xdomain_skip_retimer);
++			if (delay)
++				msleep(delay);
++			if (!xdomain_skip_retimer)
++				tb_retimer_scan(port, true);
++		} else {
++			tb_retimer_scan(port, true);
++		}
+ 
+ 		/*
+ 		 * If there is an error accessing the connected switch

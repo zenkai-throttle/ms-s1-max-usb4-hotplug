@@ -1,0 +1,62 @@
+# USB4 v2 host-to-host: the port that does not come back after replug
+
+Notes, logs and a small test patch for a hotplug problem between two **MINISFORUM MS-S1 MAX (AMD Ryzen AI Max+ 395)** boxes connected through their rear **Intel JHL9580** USB4 v2 ports on Linux.
+
+**Short version:** unplug a cable, plug it back in, and the port often stays dead until reboot. Waiting a moment before the driver runs its retimer scan avoided it in every trial we ran with the delay.
+
+This is a measurement log by one person with an AI coding assistant (Claude Code). A human operated the machines and did the replugging. We do **not** claim to know the root cause.
+
+## 日本語の要約
+
+2台を USB4 v2（背面・80Gbps）で直接つなぐと、抜き差しの後に口が戻らなくなることがありました（再起動するまで）。ドライバがリタイマー（信号の中継部品）を探しに行く処理の前に **0.3〜1 秒待つ**と、試した 40 回はすべて戻りました。背面の口ではリタイマーは1つも見つかりませんが、探す処理は動いています。前面の USB4（AMD）では起きていません。原因は特定していません。
+
+## Setup
+
+| Item | Value |
+|---|---|
+| Boxes | 2 x MS-S1 MAX, BIOS 1.09 and 1.12, both on defaults |
+| Rear ports | JHL9580 `8086:5781` (rev 84), NVM 61.83; no retimer devices show up in sysfs for these ports |
+| OS / kernel | Ubuntu 26.04.1 / `7.3.0-1004-oem` |
+| Cables | 2 x 80 Gb/s Thunderbolt 5, rear to rear, `thunderbolt_net` |
+
+## Results (one unplug/replug per trial)
+
+| Port | Delay before retimer scan | Trials | Port stayed dead | Cable out for (approx.) |
+|---|---|---|---|---|
+| JHL9580 (rear) | none | 6 | **6** | 6-45 s |
+| JHL9580 (rear) | 300 ms | 10 | 0 | about 5 s |
+| JHL9580 (rear) | 1000 ms | 30 | 0 | 9-37 s |
+| AMD USB4 (front) | none | 8 | 0 | about 5 s |
+| JHL9580 (rear) | none, stock driver, `pcie_aspm.policy=performance` | 3 | **3** | about 7.5-8.7 s |
+| JHL9580 (rear) | none, stock driver, freshly reinstalled Ubuntu on one box (ASPM `default`) | 1 | **1** | about 6 s |
+
+The last two rows were run on 2026-12-01, after the other rows. `pcie_aspm.policy=performance` (confirmed in `/sys/module/pcie_aspm/parameters/policy`) did not change the result. In each trial the unplug notification came about 0.14-0.17 s after the plug notification, as in the log below.
+
+One of the "none" trials used a 6 s unplug, the same timing as the 300 ms and front rows, and the port stayed dead.
+
+- "none": 2 trials with the unmodified distro driver, 4 with modified builds whose discovery path was unchanged (two of them the same module with the delay set to 0).
+- The 300 ms trials all used the same cable/port.
+- Small numbers, one pair of machines. Not tested on other boards or on a mainline kernel.
+
+## What the log shows
+
+Without the delay ([logs/stock-driver-port-stays-down.txt](logs/stock-driver-port-stays-down.txt)): an unplug event arrives about 150 ms after the plug, while the retimer scan is using the sideband, and no further plug event ever comes.
+
+With the delay ([logs/delay-1000ms-link-comes-back.txt](logs/delay-1000ms-link-comes-back.txt)): the same unplug arrives, then a plug event follows, and the host is found a few seconds later.
+
+## Things that did not recover a dead port
+
+Replugging, NHI unbind/bind, downstream port reset (`PORT_CS_19.DPR`), router offline/online over the sideband (timed out). Only a reboot did.
+
+## Test patch
+
+[xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
+
+- `thunderbolt.xdomain_retimer_delay_ms` — wait before reading retimers when the other end is another host (0 = original behaviour)
+- `thunderbolt.xdomain_skip_retimer` — do not read them at all (**untested**)
+
+It sleeps while holding `tb->lock`. It is a diagnostic aid, not a proper fix. With Secure Boot the rebuilt module must be signed with an enrolled key. Replacing your Thunderbolt driver is at your own risk.
+
+## License
+
+Patch: GPL-2.0 (same as the kernel). Text and logs: MIT.

@@ -1,0 +1,17 @@
+07:52:14.248412 thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+07:52:14.249281 thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+07:52:14.249559 thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+07:52:14.249668 thunderbolt 0000:67:00.0: 0:1: host scan: delay 1000 ms, skip retimer 0
+07:52:14.413749 thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+07:52:14.575484 thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+07:52:15.298435 thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+07:52:15.502373 thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+07:52:15.604701 thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+07:52:15.605036 thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
+07:52:15.605228 thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+07:52:15.605426 thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+07:52:15.605604 thunderbolt 0000:67:00.0: 0:1: host scan: delay 1000 ms, skip retimer 0
+07:52:16.642428 thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+07:52:16.845371 thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+07:52:16.946736 thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+07:52:18.177582 thunderbolt 0-1: new host found, vendor=0x1d6b device=0x4
