@@ -1,0 +1,6 @@
+22:39:46.651 p1=usb4 p3=usb4 host=on/active nhi=on/active b66.0=on/active b66.1=on/active b66.2=on/active b66.3=on/active b65=on/active root=on/active
+22:40:19.442 p1=usb4 p3=usb4 host=on/active nhi=on/active b66.0=on/active b66.1=on/active b66.2=on/active b66.3=on/active b65=on/active root=on/active
+22:40:52.204 p1=usb4 p3=usb4 host=on/active nhi=on/active b66.0=on/active b66.1=on/active b66.2=on/active b66.3=on/active b65=on/active root=on/active
+22:41:02.585 p1=usb4 p3=none host=on/active nhi=on/active b66.0=on/active b66.1=on/active b66.2=on/active b66.3=on/active b65=on/active root=on/active
+22:41:36.263 p1=usb4 p3=none host=on/active nhi=on/active b66.0=on/active b66.1=on/active b66.2=on/active b66.3=on/active b65=on/active root=on/active
+22:42:09.055 p1=usb4 p3=none host=on/active nhi=on/active b66.0=on/active b66.1=on/active b66.2=on/active b66.3=on/active b65=on/active root=on/active

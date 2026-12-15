@@ -66,6 +66,20 @@ Not tested: `power/control` on the individual `usb4_portN` devices or on the ups
 
 Logs: [logs/runtime-pm-20261216/](logs/runtime-pm-20261216/) — `trial?-state-unitN.txt` (link state and runtime status, one line per change) and `trial?-kern-unitN.txt` (kernel messages). `unit1` timestamps are JST, `unit2` timestamps are UTC. In trial 1 the cable was replugged several more times after the port had stuck; only the first replug counts as a trial.
 
+### Second round: the bridges above the NHI too (2026-12-16)
+
+`usb4_portN` devices have no `power/control` at all (their `power/` directory only has `wakeup` attributes), so there is nothing to set there. Instead we also wrote `on` to the PCIe devices above the NHI: `66:00.0`, `66:01.0`-`66:03.0`, `65:00.0` (JHL9580 bridges) and `00:03.2` (the AMD root port), in addition to the host router and the NHI, and logged all of their `runtime_status` every 0.5 s. Same procedure as above (3 trials, reboot between trials).
+
+| Trial | Port came back | Host router, NHI, bridges, root port during the trial |
+|---|---|---|
+| 1 | no | `on` / `active` throughout |
+| 2 | no | `on` / `active` throughout |
+| 3 | no | `on` / `active` throughout |
+
+Same result: `link` stayed `none` on both ends, no new hotplug event, only `host disconnected` in the kernel log. In total 6 of 6 trials with runtime suspend blocked did not come back. Still a small number on one pair of machines.
+
+Logs: [logs/runtime-pm-bridges-20261216/](logs/runtime-pm-bridges-20261216/) (same file layout as above; the state lines also show the bridges and the root port).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
