@@ -80,6 +80,23 @@ Same result: `link` stayed `none` on both ends, no new hotplug event, only `host
 
 Logs: [logs/runtime-pm-bridges-20261216/](logs/runtime-pm-bridges-20261216/) (same file layout as above; the state lines also show the bridges and the root port).
 
+## Boot with nothing connected: the first plug failed (2026-12-16)
+
+Both machines were booted with no cable between them, stock distro driver (`7.3.0-1004-oem`), `thunderbolt.dyndbg=+p`. One rear cable was then plugged in. The link did not come up at all (`usb4_port1/link` stayed `none` on both machines), so this run never reached the replug. Unplugging and plugging back in afterwards produced no hotplug event on `0:1`.
+
+```
+20:14:28.135641 acking hot plug event on 0:1
+20:14:28.136468 0:1: hotplug: scanning
+20:14:28.136611 0:1: is connected, link is up (state: 2)
+20:14:28.167290 0:1: reading NVM authentication status of retimers
+20:14:28.252678 acking hot unplug event on 0:1
+20:14:28.739571 0:1: disabling sideband transactions
+20:14:29.240834 0:1: hotplug: no switch found
+20:14:29.241166 0:1: xdomain unplugged
+```
+
+One run only. Full kernel logs of both machines: [logs/first-plug-20261216/](logs/first-plug-20261216/) (kernel messages only; MAC addresses, serial numbers and UUIDs redacted; `unit1` timestamps are JST, `unit2` timestamps are UTC).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:

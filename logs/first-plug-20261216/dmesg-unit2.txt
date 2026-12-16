@@ -1,0 +1,1872 @@
+Dec 16 10:57:21.684735 unit2 kernel: Linux version 7.3.0-1004-oem (buildd@lcy02-amd64-005) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #4-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 22:09:46 UTC 2026 (Ubuntu 7.3.0-1004.4-oem 7.3.0)
+Dec 16 10:57:21.684758 unit2 kernel: Command line: BOOT_IMAGE=/vmlinuz-7.3.0-1004-oem root=/dev/mapper/ubuntu--vg-ubuntu--lv ro amdgpu.gttsize=114688 ttm.pages_limit=29360128 thunderbolt.dyndbg=+p crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+Dec 16 10:57:21.684764 unit2 kernel: KERNEL supported cpus:
+Dec 16 10:57:21.684768 unit2 kernel:   Intel GenuineIntel
+Dec 16 10:57:21.684771 unit2 kernel:   AMD AuthenticAMD
+Dec 16 10:57:21.684774 unit2 kernel:   Hygon HygonGenuine
+Dec 16 10:57:21.684778 unit2 kernel:   Centaur CentaurHauls
+Dec 16 10:57:21.684781 unit2 kernel:   zhaoxin   Shanghai  
+Dec 16 10:57:21.684784 unit2 kernel: x86/split lock detection: #DB: warning on user-space bus_locks
+Dec 16 10:57:21.684787 unit2 kernel: BIOS-provided physical RAM map:
+Dec 16 10:57:21.684790 unit2 kernel: BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff]  System RAM
+Dec 16 10:57:21.684793 unit2 kernel: BIOS-e820: [mem 0x00000000000a0000-0x00000000000fffff]  device reserved
+Dec 16 10:57:21.684796 unit2 kernel: BIOS-e820: [mem 0x0000000000100000-0x0000000009a7efff]  System RAM
+Dec 16 10:57:21.684799 unit2 kernel: BIOS-e820: [mem 0x0000000009a7f000-0x0000000009ffffff]  device reserved
+Dec 16 10:57:21.684802 unit2 kernel: BIOS-e820: [mem 0x000000000a000000-0x000000000a1fffff]  System RAM
+Dec 16 10:57:21.684806 unit2 kernel: BIOS-e820: [mem 0x000000000a200000-0x000000000a287fff]  ACPI NVS
+Dec 16 10:57:21.684809 unit2 kernel: BIOS-e820: [mem 0x000000000a288000-0x0000000069e7efff]  System RAM
+Dec 16 10:57:21.684812 unit2 kernel: BIOS-e820: [mem 0x0000000069e7f000-0x000000006fe7efff]  device reserved
+Dec 16 10:57:21.684815 unit2 kernel: BIOS-e820: [mem 0x000000006fe7f000-0x000000006ff7efff]  ACPI data
+Dec 16 10:57:21.684818 unit2 kernel: BIOS-e820: [mem 0x000000006ff7f000-0x0000000070f7efff]  ACPI NVS
+Dec 16 10:57:21.684820 unit2 kernel: BIOS-e820: [mem 0x0000000070f7f000-0x00000000781fefff]  device reserved
+Dec 16 10:57:21.684823 unit2 kernel: BIOS-e820: [mem 0x00000000781ff000-0x0000000079ff6fff]  System RAM
+Dec 16 10:57:21.684826 unit2 kernel: BIOS-e820: [mem 0x0000000079ff7000-0x0000000079ffbfff]  device reserved
+Dec 16 10:57:21.684829 unit2 kernel: BIOS-e820: [mem 0x0000000079ffc000-0x0000000079ffffff]  System RAM
+Dec 16 10:57:21.684832 unit2 kernel: BIOS-e820: [mem 0x000000007a000000-0x000000007bffffff]  device reserved
+Dec 16 10:57:21.684835 unit2 kernel: BIOS-e820: [gap 0x000000007c000000-0x000000007d674fff]
+Dec 16 10:57:21.684838 unit2 kernel: BIOS-e820: [mem 0x000000007d675000-0x000000007d6fffff]  device reserved
+Dec 16 10:57:21.684841 unit2 kernel: BIOS-e820: [gap 0x000000007d700000-0x000000007d7fffff]
+Dec 16 10:57:21.684844 unit2 kernel: BIOS-e820: [mem 0x000000007d800000-0x000000007fffffff]  device reserved
+Dec 16 10:57:21.684848 unit2 kernel: BIOS-e820: [gap 0x0000000080000000-0x00000000dfffffff]
+Dec 16 10:57:21.684850 unit2 kernel: BIOS-e820: [mem 0x00000000e0000000-0x00000000efffffff]  device reserved
+Dec 16 10:57:21.684853 unit2 kernel: BIOS-e820: [gap 0x00000000f0000000-0x00000000fcffffff]
+Dec 16 10:57:21.684856 unit2 kernel: BIOS-e820: [mem 0x00000000fd000000-0x00000000ffffffff]  device reserved
+Dec 16 10:57:21.684859 unit2 kernel: BIOS-e820: [mem 0x0000000100000000-0x0000001ffe0bffff]  System RAM
+Dec 16 10:57:21.684862 unit2 kernel: BIOS-e820: [gap 0x0000001ffe0c0000-0x0000001fff0fffff]
+Dec 16 10:57:21.684865 unit2 kernel: BIOS-e820: [mem 0x0000001fff100000-0x00000020b01fffff]  device reserved
+Dec 16 10:57:21.684868 unit2 kernel: NX (Execute Disable) protection: active
+Dec 16 10:57:21.684871 unit2 kernel: APIC: Static calls initialized
+Dec 16 10:57:21.684873 unit2 kernel: efi: EFI v2.9 by American Megatrends
+Dec 16 10:57:21.684876 unit2 kernel: efi: ACPI=0x6ff7e000 ACPI 2.0=0x6ff7e014 TPMFinalLog=0x70f32000 SMBIOS=0x77e3b000 SMBIOS 3.0=0x77e3a000 MEMATTR=0x6562a018 ESRT=0x67998018 MOKvar=0x77f60000 INITRD=0x5dae8398 RNG=0x6ff21018 TPMEventLog=0x6ff14018 
+Dec 16 10:57:21.684880 unit2 kernel: random: crng init done
+Dec 16 10:57:21.684883 unit2 kernel: efi: Remove mem60: MMIO range=[0xe0000000-0xefffffff] (256MB) from e820 map
+Dec 16 10:57:21.684886 unit2 kernel: e820: remove [mem 0xe0000000-0xefffffff] device reserved
+Dec 16 10:57:21.684889 unit2 kernel: efi: Remove mem61: MMIO range=[0xfd000000-0xfedfffff] (30MB) from e820 map
+Dec 16 10:57:21.684893 unit2 kernel: e820: remove [mem 0xfd000000-0xfedfffff] device reserved
+Dec 16 10:57:21.684896 unit2 kernel: efi: Not removing mem62: MMIO range=[0xfee00000-0xfee00fff] (4KB) from e820 map
+Dec 16 10:57:21.684899 unit2 kernel: efi: Remove mem63: MMIO range=[0xfee01000-0xffffffff] (17MB) from e820 map
+Dec 16 10:57:21.684902 unit2 kernel: e820: remove [mem 0xfee01000-0xffffffff] device reserved
+Dec 16 10:57:21.684905 unit2 kernel: efi: Remove mem65: MMIO range=[0x2090000000-0x20b01fffff] (514MB) from e820 map
+Dec 16 10:57:21.684907 unit2 kernel: e820: remove [mem 0x2090000000-0x20b01fffff] device reserved
+Dec 16 10:57:21.684910 unit2 kernel: DMI: SMBIOS 3.7.0 present.
+Dec 16 10:57:21.684913 unit2 kernel: DMI: Micro Computer (HK) Tech Limited MS-S1 MAX/SHWSA, BIOS 1.12 09/22/2026
+Dec 16 10:57:21.684916 unit2 kernel: DMI: Memory slots populated: 8/8
+Dec 16 10:57:21.684919 unit2 kernel: secureboot: Secure boot enabled
+Dec 16 10:57:21.684922 unit2 kernel: Kernel is locked down from EFI Secure Boot mode; see man kernel_lockdown.7
+Dec 16 10:57:21.684925 unit2 kernel: tsc: Fast TSC calibration using PIT
+Dec 16 10:57:21.684928 unit2 kernel: tsc: Detected 2994.421 MHz processor
+Dec 16 10:57:21.684931 unit2 kernel: e820: update [mem 0x00000000-0x00000fff] System RAM ==> device reserved
+Dec 16 10:57:21.684935 unit2 kernel: e820: remove [mem 0x000a0000-0x000fffff] System RAM
+Dec 16 10:57:21.684939 unit2 kernel: last_pfn = 0x1ffe0c0 max_arch_pfn = 0x400000000
+Dec 16 10:57:21.684944 unit2 kernel: MTRR map: 6 entries (3 fixed + 3 variable; max 20), built from 9 variable MTRRs
+Dec 16 10:57:21.684947 unit2 kernel: x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+Dec 16 10:57:21.684951 unit2 kernel: last_pfn = 0x7a000 max_arch_pfn = 0x400000000
+Dec 16 10:57:21.684956 unit2 kernel: esrt: Reserving ESRT space from 0x0000000067998018 to 0x0000000067998050.
+Dec 16 10:57:21.684961 unit2 kernel: e820: update [mem 0x67998000-0x67998fff] System RAM ==> device reserved
+Dec 16 10:57:21.684965 unit2 kernel: Using GB pages for direct mapping
+Dec 16 10:57:21.684970 unit2 kernel: secureboot: Secure boot enabled
+Dec 16 10:57:21.684975 unit2 kernel: RAMDISK: [mem 0x50ee3000-0x54b45fff]
+Dec 16 10:57:21.684980 unit2 kernel: ACPI: Early table checksum verification disabled
+Dec 16 10:57:21.685024 unit2 kernel: ACPI: RSDP 0x000000006FF7E014 000024 (v02 ALASKA)
+Dec 16 10:57:21.685027 unit2 kernel: ACPI: XSDT 0x000000006FF7D728 00012C (v01 ALASKA A M I    01072009 AMI  01000013)
+Dec 16 10:57:21.685032 unit2 kernel: ACPI: FACP 0x000000006FF71000 000114 (v06 ALASKA A M I    01072009 AMI  00010013)
+Dec 16 10:57:21.685036 unit2 kernel: ACPI: DSDT 0x000000006FF69000 007902 (v02 ALASKA A M I    01072009 INTL 20230331)
+Dec 16 10:57:21.685039 unit2 kernel: ACPI: FACS 0x000000007090F000 000040
+Dec 16 10:57:21.685043 unit2 kernel: ACPI: MSDM 0x000000006FF7C000 000055 (v03 ALASKA A M I    01072009 AMI  01000013)
+Dec 16 10:57:21.685047 unit2 kernel: ACPI: SSDT 0x000000006FF73000 0084BC (v02 AMD    AmdTable 00000002 MSFT 04000000)
+Dec 16 10:57:21.685051 unit2 kernel: ACPI: SSDT 0x000000006FF72000 0003F1 (v02 ALASKA CPUSSDT  01072009 AMI  01072009)
+Dec 16 10:57:21.685055 unit2 kernel: ACPI: FIDT 0x000000006FF68000 00009C (v01 ALASKA A M I    01072009 AMI  00010013)
+Dec 16 10:57:21.685059 unit2 kernel: ACPI: MCFG 0x000000006FF67000 00003C (v01 ALASKA A M I    01072009 MSFT 00010013)
+Dec 16 10:57:21.685062 unit2 kernel: ACPI: HPET 0x000000006FF66000 000038 (v01 ALASKA A M I    01072009 AMI  00000005)
+Dec 16 10:57:21.685066 unit2 kernel: ACPI: FPDT 0x000000006FF65000 000044 (v01 ALASKA A M I    01072009 AMI  01000013)
+Dec 16 10:57:21.685070 unit2 kernel: ACPI: VFCT 0x000000006FF60000 004484 (v01 ALASKA A M I    00000001 AMD  33504F47)
+Dec 16 10:57:21.685074 unit2 kernel: ACPI: BGRT 0x000000006FF5F000 000038 (v01 ALASKA A M I    01072009 AMI  00010013)
+Dec 16 10:57:21.685079 unit2 kernel: ACPI: SSDT 0x000000006FF54000 00A8CE (v02 AMD    AMD CPU  00000001 AMD  00000001)
+Dec 16 10:57:21.685083 unit2 kernel: ACPI: TPM2 0x000000006FF53000 00004C (v04 ALASKA A M I    00000001 AMI  00000000)
+Dec 16 10:57:21.685087 unit2 kernel: ACPI: SSDT 0x000000006FF52000 000CA9 (v02 AMD    CPMDFIG4 00000001 INTL 20230331)
+Dec 16 10:57:21.685091 unit2 kernel: ACPI: SSDT 0x000000006FF4F000 002AA6 (v02 AMD    CDFAAIG2 00000001 INTL 20230331)
+Dec 16 10:57:21.685095 unit2 kernel: ACPI: SSDT 0x000000006FF4E000 000C72 (v02 AMD    DISCTBT5 00000002 INTL 20230331)
+Dec 16 10:57:21.685099 unit2 kernel: ACPI: SSDT 0x000000006FF4C000 001D2F (v02 AMD    OEMACP   00000001 INTL 20230331)
+Dec 16 10:57:21.685104 unit2 kernel: ACPI: SSDT 0x000000006FF42000 009A9F (v02 AMD    CPMCMN   00000001 INTL 20230331)
+Dec 16 10:57:21.685108 unit2 kernel: ACPI: WSMT 0x000000006FF41000 000028 (v01 ALASKA A M I    01072009 AMI  00010013)
+Dec 16 10:57:21.685112 unit2 kernel: ACPI: APIC 0x000000006FF40000 000168 (v06 ALASKA A M I    01072009 AMI  00010013)
+Dec 16 10:57:21.685117 unit2 kernel: ACPI: SSDT 0x000000006FF3E000 001EE8 (v02 AMD    AOD      00000001 INTL 20230331)
+Dec 16 10:57:21.685121 unit2 kernel: ACPI: IVRS 0x000000006FF3D000 0001D6 (v02 AMD    AmdTable 00000001 AMD  00000001)
+Dec 16 10:57:21.685124 unit2 kernel: ACPI: SSDT 0x000000006FF3C000 0009D0 (v02 AMD    CPMMSOSC 00000001 INTL 20230331)
+Dec 16 10:57:21.685129 unit2 kernel: ACPI: SSDT 0x000000006FF3B000 000F5C (v02 AMD    CPMACPV8 00000001 INTL 20230331)
+Dec 16 10:57:21.685133 unit2 kernel: ACPI: SSDT 0x000000006FF3A000 000500 (v02 AMD    MEMTOOL0 00000002 INTL 20230331)
+Dec 16 10:57:21.685137 unit2 kernel: ACPI: SSDT 0x000000006FF38000 0010BB (v02 AMD    GPP_PME_ 00000001 INTL 20230331)
+Dec 16 10:57:21.685141 unit2 kernel: ACPI: SSDT 0x000000006FF2E000 0097A5 (v02 AMD    INTGPPC_ 00000001 INTL 20230331)
+Dec 16 10:57:21.685145 unit2 kernel: ACPI: SSDT 0x000000006FF29000 0046FB (v02 AMD    INTGPPA_ 00000001 INTL 20230331)
+Dec 16 10:57:21.685149 unit2 kernel: ACPI: SSDT 0x000000006FF28000 000A8F (v02 AMD    CPMGPIO0 00000001 INTL 20230331)
+Dec 16 10:57:21.685153 unit2 kernel: ACPI: SSDT 0x000000006FF27000 00008D (v02 AMD    CPMMSLPI 00000001 INTL 20230331)
+Dec 16 10:57:21.685161 unit2 kernel: ACPI: SSDT 0x000000006FF26000 000CAE (v02 AMD    NVME     00000001 INTL 20230331)
+Dec 16 10:57:21.685166 unit2 kernel: ACPI: SSDT 0x000000006FF25000 000CAE (v02 AMD    NVME     00000001 INTL 20230331)
+Dec 16 10:57:21.685170 unit2 kernel: ACPI: SSDT 0x000000006FF24000 0004B3 (v02 AMD    GpMsSsdt 00000001 INTL 20230331)
+Dec 16 10:57:21.685173 unit2 kernel: ACPI: SSDT 0x000000006FF22000 001716 (v02 AMD    UPEP     00000001 INTL 20230331)
+Dec 16 10:57:21.685177 unit2 kernel: ACPI: Reserving FACP table memory at [mem 0x6ff71000-0x6ff71113]
+Dec 16 10:57:21.685181 unit2 kernel: ACPI: Reserving DSDT table memory at [mem 0x6ff69000-0x6ff70901]
+Dec 16 10:57:21.685186 unit2 kernel: ACPI: Reserving FACS table memory at [mem 0x7090f000-0x7090f03f]
+Dec 16 10:57:21.685189 unit2 kernel: ACPI: Reserving MSDM table memory at [mem 0x6ff7c000-0x6ff7c054]
+Dec 16 10:57:21.685192 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff73000-0x6ff7b4bb]
+Dec 16 10:57:21.685196 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff72000-0x6ff723f0]
+Dec 16 10:57:21.685198 unit2 kernel: ACPI: Reserving FIDT table memory at [mem 0x6ff68000-0x6ff6809b]
+Dec 16 10:57:21.685201 unit2 kernel: ACPI: Reserving MCFG table memory at [mem 0x6ff67000-0x6ff6703b]
+Dec 16 10:57:21.685205 unit2 kernel: ACPI: Reserving HPET table memory at [mem 0x6ff66000-0x6ff66037]
+Dec 16 10:57:21.685207 unit2 kernel: ACPI: Reserving FPDT table memory at [mem 0x6ff65000-0x6ff65043]
+Dec 16 10:57:21.685210 unit2 kernel: ACPI: Reserving VFCT table memory at [mem 0x6ff60000-0x6ff64483]
+Dec 16 10:57:21.685213 unit2 kernel: ACPI: Reserving BGRT table memory at [mem 0x6ff5f000-0x6ff5f037]
+Dec 16 10:57:21.685219 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff54000-0x6ff5e8cd]
+Dec 16 10:57:21.685222 unit2 kernel: ACPI: Reserving TPM2 table memory at [mem 0x6ff53000-0x6ff5304b]
+Dec 16 10:57:21.685224 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff52000-0x6ff52ca8]
+Dec 16 10:57:21.685227 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff4f000-0x6ff51aa5]
+Dec 16 10:57:21.685231 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff4e000-0x6ff4ec71]
+Dec 16 10:57:21.685234 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff4c000-0x6ff4dd2e]
+Dec 16 10:57:21.685237 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff42000-0x6ff4ba9e]
+Dec 16 10:57:21.685240 unit2 kernel: ACPI: Reserving WSMT table memory at [mem 0x6ff41000-0x6ff41027]
+Dec 16 10:57:21.685243 unit2 kernel: ACPI: Reserving APIC table memory at [mem 0x6ff40000-0x6ff40167]
+Dec 16 10:57:21.685246 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff3e000-0x6ff3fee7]
+Dec 16 10:57:21.685249 unit2 kernel: ACPI: Reserving IVRS table memory at [mem 0x6ff3d000-0x6ff3d1d5]
+Dec 16 10:57:21.685253 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff3c000-0x6ff3c9cf]
+Dec 16 10:57:21.685256 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff3b000-0x6ff3bf5b]
+Dec 16 10:57:21.685258 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff3a000-0x6ff3a4ff]
+Dec 16 10:57:21.685261 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff38000-0x6ff390ba]
+Dec 16 10:57:21.685265 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff2e000-0x6ff377a4]
+Dec 16 10:57:21.685268 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff29000-0x6ff2d6fa]
+Dec 16 10:57:21.685270 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff28000-0x6ff28a8e]
+Dec 16 10:57:21.685274 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff27000-0x6ff2708c]
+Dec 16 10:57:21.685276 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff26000-0x6ff26cad]
+Dec 16 10:57:21.685279 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff25000-0x6ff25cad]
+Dec 16 10:57:21.685282 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff24000-0x6ff244b2]
+Dec 16 10:57:21.685286 unit2 kernel: ACPI: Reserving SSDT table memory at [mem 0x6ff22000-0x6ff23715]
+Dec 16 10:57:21.685289 unit2 kernel: No NUMA configuration found
+Dec 16 10:57:21.685294 unit2 kernel: Faking a node at [mem 0x0000000000000000-0x0000001ffe0bffff]
+Dec 16 10:57:21.685296 unit2 kernel: NODE_DATA(0) allocated [mem 0x1ffe094f80-0x1ffe0bffff]
+Dec 16 10:57:21.685300 unit2 kernel: crashkernel low memory reserved: 0x40000000 - 0x50000000 (256 MB)
+Dec 16 10:57:21.685304 unit2 kernel: crashkernel reserved: 0x0000001f7e000000 - 0x0000001ffe000000 (2048 MB)
+Dec 16 10:57:21.685308 unit2 kernel: ACPI: PM-Timer IO Port: 0x808
+Dec 16 10:57:21.685313 unit2 kernel: ACPI: LAPIC_NMI (acpi_id[0xff] high edge lint[0x1])
+Dec 16 10:57:21.685316 unit2 kernel: IOAPIC[0]: apic_id 33, version 33, address 0xfec00000, GSI 0-23
+Dec 16 10:57:21.685321 unit2 kernel: IOAPIC[1]: apic_id 34, version 33, address 0xfec01000, GSI 24-55
+Dec 16 10:57:21.685324 unit2 kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+Dec 16 10:57:21.685327 unit2 kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 1 global_irq 1 low edge)
+Dec 16 10:57:21.685331 unit2 kernel: ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 low level)
+Dec 16 10:57:21.685335 unit2 kernel: ACPI: Using ACPI (MADT) for SMP configuration information
+Dec 16 10:57:21.685339 unit2 kernel: ACPI: HPET id: 0x10228201 base: 0xfed00000
+Dec 16 10:57:21.685344 unit2 kernel: e820: update [mem 0x65b8f000-0x65c27fff] System RAM ==> device reserved
+Dec 16 10:57:21.685347 unit2 kernel: CPU topo: Max. logical packages:   1
+Dec 16 10:57:21.685351 unit2 kernel: CPU topo: Max. logical nodes:      1
+Dec 16 10:57:21.685356 unit2 kernel: CPU topo: Num. nodes per package:  1
+Dec 16 10:57:21.685359 unit2 kernel: CPU topo: Max. logical dies:       2
+Dec 16 10:57:21.685362 unit2 kernel: CPU topo: Max. dies per package:   2
+Dec 16 10:57:21.685366 unit2 kernel: CPU topo: Max. threads per core:   2
+Dec 16 10:57:21.685370 unit2 kernel: CPU topo: Num. cores per package:    16
+Dec 16 10:57:21.685374 unit2 kernel: CPU topo: Num. threads per package:  32
+Dec 16 10:57:21.685377 unit2 kernel: CPU topo: Allowing 32 present CPUs plus 0 hotplug CPUs
+Dec 16 10:57:21.685380 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+Dec 16 10:57:21.685383 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000fffff]
+Dec 16 10:57:21.685386 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x09a7f000-0x09ffffff]
+Dec 16 10:57:21.685389 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x0a200000-0x0a287fff]
+Dec 16 10:57:21.685394 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x65b8f000-0x65c27fff]
+Dec 16 10:57:21.685398 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x67998000-0x67998fff]
+Dec 16 10:57:21.685401 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x69e7f000-0x781fefff]
+Dec 16 10:57:21.685404 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x79ff7000-0x79ffbfff]
+Dec 16 10:57:21.685407 unit2 kernel: PM: hibernation: Registered nosave memory: [mem 0x7a000000-0xffffffff]
+Dec 16 10:57:21.685411 unit2 kernel: [gap 0x80000000-0xfedfffff] available for PCI devices
+Dec 16 10:57:21.685414 unit2 kernel: Booting paravirtualized kernel on bare hardware
+Dec 16 10:57:21.685418 unit2 kernel: clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+Dec 16 10:57:21.685422 unit2 kernel: Zone ranges:
+Dec 16 10:57:21.685426 unit2 kernel:   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+Dec 16 10:57:21.685428 unit2 kernel:   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+Dec 16 10:57:21.685433 unit2 kernel:   Normal   [mem 0x0000000100000000-0x0000001ffe0bffff]
+Dec 16 10:57:21.685436 unit2 kernel:   Device   empty
+Dec 16 10:57:21.685439 unit2 kernel: Movable zone start for each node
+Dec 16 10:57:21.685443 unit2 kernel: Early memory node ranges
+Dec 16 10:57:21.685446 unit2 kernel:   node   0: [mem 0x0000000000001000-0x000000000009ffff]
+Dec 16 10:57:21.685448 unit2 kernel:   node   0: [mem 0x0000000000100000-0x0000000009a7efff]
+Dec 16 10:57:21.685452 unit2 kernel:   node   0: [mem 0x000000000a000000-0x000000000a1fffff]
+Dec 16 10:57:21.685455 unit2 kernel:   node   0: [mem 0x000000000a288000-0x0000000069e7efff]
+Dec 16 10:57:21.685458 unit2 kernel:   node   0: [mem 0x00000000781ff000-0x0000000079ff6fff]
+Dec 16 10:57:21.685461 unit2 kernel:   node   0: [mem 0x0000000079ffc000-0x0000000079ffffff]
+Dec 16 10:57:21.685464 unit2 kernel:   node   0: [mem 0x0000000100000000-0x0000001ffe0bffff]
+Dec 16 10:57:21.685467 unit2 kernel: Initmem setup node 0 [mem 0x0000000000001000-0x0000001ffe0bffff]
+Dec 16 10:57:21.685470 unit2 kernel: On node 0, zone DMA: 1 pages in unavailable ranges
+Dec 16 10:57:21.685474 unit2 kernel: On node 0, zone DMA: 96 pages in unavailable ranges
+Dec 16 10:57:21.685478 unit2 kernel: On node 0, zone DMA32: 1409 pages in unavailable ranges
+Dec 16 10:57:21.685482 unit2 kernel: On node 0, zone DMA32: 136 pages in unavailable ranges
+Dec 16 10:57:21.685485 unit2 kernel: On node 0, zone DMA32: 25472 pages in unavailable ranges
+Dec 16 10:57:21.685488 unit2 kernel: On node 0, zone DMA32: 5 pages in unavailable ranges
+Dec 16 10:57:21.685493 unit2 kernel: On node 0, zone Normal: 24576 pages in unavailable ranges
+Dec 16 10:57:21.685496 unit2 kernel: On node 0, zone Normal: 8000 pages in unavailable ranges
+Dec 16 10:57:21.685500 unit2 kernel: setup_percpu: NR_CPUS:8192 nr_cpumask_bits:32 nr_cpu_ids:32 nr_node_ids:1
+Dec 16 10:57:21.685521 unit2 kernel: percpu: Embedded 85 pages/cpu s225280 r8192 d114688 u524288
+Dec 16 10:57:21.685527 unit2 kernel: pcpu-alloc: s225280 r8192 d114688 u524288 alloc=1*2097152
+Dec 16 10:57:21.685531 unit2 kernel: pcpu-alloc: [0] 00 01 02 03 [0] 04 05 06 07 
+Dec 16 10:57:21.685536 unit2 kernel: pcpu-alloc: [0] 08 09 10 11 [0] 12 13 14 15 
+Dec 16 10:57:21.685539 unit2 kernel: pcpu-alloc: [0] 16 17 18 19 [0] 20 21 22 23 
+Dec 16 10:57:21.685543 unit2 kernel: pcpu-alloc: [0] 24 25 26 27 [0] 28 29 30 31 
+Dec 16 10:57:21.685548 unit2 kernel: Kernel command line: BOOT_IMAGE=/vmlinuz-7.3.0-1004-oem root=/dev/mapper/ubuntu--vg-ubuntu--lv ro amdgpu.gttsize=114688 ttm.pages_limit=29360128 thunderbolt.dyndbg=+p crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+Dec 16 10:57:21.685553 unit2 kernel: printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+Dec 16 10:57:21.685556 unit2 kernel: Dentry cache hash table entries: 8388608 (order: 14, 67108864 bytes, linear)
+Dec 16 10:57:21.685559 unit2 kernel: Inode-cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+Dec 16 10:57:21.685563 unit2 kernel: software IO TLB: area num 32.
+Dec 16 10:57:21.685567 unit2 kernel: Fallback order for Node 0: 0 
+Dec 16 10:57:21.685572 unit2 kernel: Built 1 zonelists, mobility grouping on.  Total pages: 32937681
+Dec 16 10:57:21.685576 unit2 kernel: Policy zone: Normal
+Dec 16 10:57:21.685579 unit2 kernel: mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+Dec 16 10:57:21.685582 unit2 kernel: SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=32, Nodes=1
+Dec 16 10:57:21.685586 unit2 kernel: ftrace: allocating 65223 entries in 256 pages
+Dec 16 10:57:21.685591 unit2 kernel: ftrace: allocated 256 pages with 1 groups
+Dec 16 10:57:21.685595 unit2 kernel: Dynamic Preempt: lazy
+Dec 16 10:57:21.685599 unit2 kernel: rcu: Preemptible hierarchical RCU implementation.
+Dec 16 10:57:21.685604 unit2 kernel: rcu:         RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=32.
+Dec 16 10:57:21.685609 unit2 kernel:         Trampoline variant of Tasks RCU enabled.
+Dec 16 10:57:21.685613 unit2 kernel:         Rude variant of Tasks RCU enabled.
+Dec 16 10:57:21.685615 unit2 kernel:         Tracing variant of Tasks RCU enabled.
+Dec 16 10:57:21.685619 unit2 kernel: rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+Dec 16 10:57:21.685623 unit2 kernel: rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=32
+Dec 16 10:57:21.685627 unit2 kernel: RCU Tasks: Setting shift to 5 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=32.
+Dec 16 10:57:21.685631 unit2 kernel: RCU Tasks Rude: Setting shift to 5 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=32.
+Dec 16 10:57:21.685635 unit2 kernel: NR_IRQS: 524544, nr_irqs: 1224, preallocated irqs: 16
+Dec 16 10:57:21.685639 unit2 kernel: rcu: srcu_init: Setting srcu_struct sizes based on contention.
+Dec 16 10:57:21.685642 unit2 kernel: clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+Dec 16 10:57:21.685645 unit2 kernel: Console: colour dummy device 80x25
+Dec 16 10:57:21.685649 unit2 kernel: printk: legacy console [tty0] enabled
+Dec 16 10:57:21.685653 unit2 kernel: ACPI: Core revision 20260408
+Dec 16 10:57:21.685657 unit2 kernel: clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 133484873504 ns
+Dec 16 10:57:21.685661 unit2 kernel: APIC: Switch to symmetric I/O mode setup
+Dec 16 10:57:21.685665 unit2 kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:ID00, rdevid:0xa0
+Dec 16 10:57:21.685667 unit2 kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:ID01, rdevid:0xa0
+Dec 16 10:57:21.685672 unit2 kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:ID02, rdevid:0xa0
+Dec 16 10:57:21.685675 unit2 kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:ID03, rdevid:0xa0
+Dec 16 10:57:21.685679 unit2 kernel: AMD-Vi: ivrs, add hid:MSFT0201, uid:1, rdevid:0x60
+Dec 16 10:57:21.685683 unit2 kernel: AMD-Vi: ivrs, add hid:AMDI0020, uid:ID04, rdevid:0xa0
+Dec 16 10:57:21.685686 unit2 kernel: AMD-Vi: Using global IVHD EFR:0x246577efa2254afa, EFR2:0x10
+Dec 16 10:57:21.685691 unit2 kernel: ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+Dec 16 10:57:21.685694 unit2 kernel: clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x2b29af1d136, max_idle_ns: 440795321582 ns
+Dec 16 10:57:21.685697 unit2 kernel: Calibrating delay loop (skipped), value calculated using timer frequency.. 5988.84 BogoMIPS (lpj=2994421)
+Dec 16 10:57:21.685701 unit2 kernel: x86/cpu: User Mode Instruction Prevention (UMIP) activated
+Dec 16 10:57:21.685704 unit2 kernel: LVT offset 1 assigned for vector 0xf9
+Dec 16 10:57:21.685708 unit2 kernel: LVT offset 2 assigned for vector 0xf4
+Dec 16 10:57:21.685711 unit2 kernel: Last level iTLB entries: 4KB 64, 2MB 64, 4MB 32
+Dec 16 10:57:21.685715 unit2 kernel: Last level dTLB entries: 4KB 128, 2MB 128, 4MB 64, 1GB 0
+Dec 16 10:57:21.685718 unit2 kernel: process: using mwait in idle threads
+Dec 16 10:57:21.685721 unit2 kernel: mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+Dec 16 10:57:21.685725 unit2 kernel: Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+Dec 16 10:57:21.685729 unit2 kernel: Spectre V2 : Mitigation: Enhanced / Automatic IBRS
+Dec 16 10:57:21.685732 unit2 kernel: Spectre V2 : User space: Mitigation: STIBP always-on protection
+Dec 16 10:57:21.685736 unit2 kernel: Speculative Return Stack Overflow: Mitigation: IBPB on VMEXIT only
+Dec 16 10:57:21.685740 unit2 kernel: VMSCAPE: Mitigation: IBPB on VMEXIT
+Dec 16 10:57:21.685744 unit2 kernel: Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+Dec 16 10:57:21.685747 unit2 kernel: Spectre V2 : Enabling IBPB for BPF
+Dec 16 10:57:21.685752 unit2 kernel: Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+Dec 16 10:57:21.685755 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+Dec 16 10:57:21.685760 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+Dec 16 10:57:21.685764 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+Dec 16 10:57:21.685768 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x020: 'AVX-512 opmask'
+Dec 16 10:57:21.685772 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x040: 'AVX-512 Hi256'
+Dec 16 10:57:21.685819 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x080: 'AVX-512 ZMM_Hi256'
+Dec 16 10:57:21.685825 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+Dec 16 10:57:21.685829 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x800: 'Control-flow User registers'
+Dec 16 10:57:21.685833 unit2 kernel: x86/fpu: Supporting XSAVE feature 0x1000: 'Control-flow Kernel registers (KVM only)'
+Dec 16 10:57:21.685837 unit2 kernel: x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+Dec 16 10:57:21.685840 unit2 kernel: x86/fpu: xstate_offset[5]:  832, xstate_sizes[5]:   64
+Dec 16 10:57:21.685846 unit2 kernel: x86/fpu: xstate_offset[6]:  896, xstate_sizes[6]:  512
+Dec 16 10:57:21.685850 unit2 kernel: x86/fpu: xstate_offset[7]: 1408, xstate_sizes[7]: 1024
+Dec 16 10:57:21.685853 unit2 kernel: x86/fpu: xstate_offset[9]: 2432, xstate_sizes[9]:    8
+Dec 16 10:57:21.685857 unit2 kernel: x86/fpu: xstate_offset[11]: 2440, xstate_sizes[11]:   16
+Dec 16 10:57:21.685861 unit2 kernel: x86/fpu: xstate_offset[12]: 2456, xstate_sizes[12]:   24
+Dec 16 10:57:21.685864 unit2 kernel: x86/fpu: Enabled xstate features 0x1ae7, context size is 2480 bytes, using 'compacted' format.
+Dec 16 10:57:21.685868 unit2 kernel: pid_max: default: 32768 minimum: 301
+Dec 16 10:57:21.685871 unit2 kernel: landlock: Up and running.
+Dec 16 10:57:21.685873 unit2 kernel: Yama: becoming mindful.
+Dec 16 10:57:21.685877 unit2 kernel: AppArmor: AppArmor initialized
+Dec 16 10:57:21.685880 unit2 kernel: AppArmor: AppArmor secmark mediation reserved: ready to be enabled
+Dec 16 10:57:21.685885 unit2 kernel: LSM support for eBPF active
+Dec 16 10:57:21.685889 unit2 kernel: Mount-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+Dec 16 10:57:21.685893 unit2 kernel: Mountpoint-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+Dec 16 10:57:21.685896 unit2 kernel: VFS: Finished mounting rootfs on nullfs
+Dec 16 10:57:21.685900 unit2 kernel: smpboot: CPU0: AMD RYZEN AI MAX+ 395 w/ Radeon 8060S (family: 0x1a, model: 0x70, stepping: 0x0)
+Dec 16 10:57:21.685904 unit2 kernel: Performance Events: Fam17h+ 16-deep LBR, core perfctr, AMD PMU driver.
+Dec 16 10:57:21.685909 unit2 kernel: ... version:                   2
+Dec 16 10:57:21.685914 unit2 kernel: ... bit width:                 48
+Dec 16 10:57:21.685917 unit2 kernel: ... generic counters:          6
+Dec 16 10:57:21.685922 unit2 kernel: ... generic bitmap:            000000000000003f
+Dec 16 10:57:21.685925 unit2 kernel: ... fixed-purpose counters:    0
+Dec 16 10:57:21.685928 unit2 kernel: ... fixed-purpose bitmap:      0000000000000000
+Dec 16 10:57:21.685932 unit2 kernel: ... value mask:                0000ffffffffffff
+Dec 16 10:57:21.685936 unit2 kernel: ... max period:                00007fffffffffff
+Dec 16 10:57:21.685938 unit2 kernel: ... global_ctrl mask:          000000000000003f
+Dec 16 10:57:21.685942 unit2 kernel: signal: max sigframe size: 3376
+Dec 16 10:57:21.685947 unit2 kernel: rcu: Hierarchical SRCU implementation.
+Dec 16 10:57:21.685950 unit2 kernel: rcu:         Max phase no-delay instances is 400.
+Dec 16 10:57:21.685954 unit2 kernel: Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+Dec 16 10:57:21.685959 unit2 kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+Dec 16 10:57:21.685963 unit2 kernel: smp: Bringing up secondary CPUs ...
+Dec 16 10:57:21.685966 unit2 kernel: smpboot: x86: Booting SMP configuration:
+Dec 16 10:57:21.685968 unit2 kernel: .... node  #0, CPUs:        #1  #2  #3  #4  #5  #6  #7  #8  #9 #10 #11 #12 #13 #14 #15 #16 #17 #18 #19 #20 #21 #22 #23 #24 #25 #26 #27 #28 #29 #30 #31
+Dec 16 10:57:21.685971 unit2 kernel: Spectre V2 : Update user space SMT mitigation: STIBP always-on
+Dec 16 10:57:21.685973 unit2 kernel: smp: Brought up 1 node, 32 CPUs
+Dec 16 10:57:21.685978 unit2 kernel: smpboot: Total of 32 processors activated (191642.94 BogoMIPS)
+Dec 16 10:57:21.685981 unit2 kernel: Memory: 126818048K/131750724K available (24437K kernel code, 4963K rwdata, 17828K rodata, 5476K init, 5716K bss, 4889448K reserved, 0K cma-reserved)
+Dec 16 10:57:21.685984 unit2 kernel: devtmpfs: initialized
+Dec 16 10:57:21.685987 unit2 kernel: x86/mm: Memory block size: 2048MB
+Dec 16 10:57:21.685989 unit2 kernel: ACPI: PM: Registering ACPI NVS region [mem 0x0a200000-0x0a287fff] (557056 bytes)
+Dec 16 10:57:21.685992 unit2 kernel: ACPI: PM: Registering ACPI NVS region [mem 0x6ff7f000-0x70f7efff] (16777216 bytes)
+Dec 16 10:57:21.685995 unit2 kernel: posixtimers hash table entries: 16384 (order: 6, 262144 bytes, linear)
+Dec 16 10:57:21.685998 unit2 kernel: futex hash table entries: 8192 (524288 bytes on 1 NUMA nodes, total 512 KiB, linear).
+Dec 16 10:57:21.686001 unit2 kernel: PM: RTC time: 10:57:21, date: 2026-12-16
+Dec 16 10:57:21.686007 unit2 kernel: NET: Registered PF_NETLINK/PF_ROUTE protocol family
+Dec 16 10:57:21.686011 unit2 kernel: DMA: preallocated 4096 KiB GFP_KERNEL pool for atomic allocations
+Dec 16 10:57:21.686014 unit2 kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+Dec 16 10:57:21.686017 unit2 kernel: DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+Dec 16 10:57:21.686021 unit2 kernel: audit: initializing netlink subsys (disabled)
+Dec 16 10:57:21.686024 unit2 kernel: audit: type=2000 audit(1797418641.148:1): state=initialized audit_enabled=0 res=1
+Dec 16 10:57:21.686027 unit2 kernel: thermal_sys: Registered thermal governor 'fair_share'
+Dec 16 10:57:21.686031 unit2 kernel: thermal_sys: Registered thermal governor 'bang_bang'
+Dec 16 10:57:21.686035 unit2 kernel: thermal_sys: Registered thermal governor 'step_wise'
+Dec 16 10:57:21.686038 unit2 kernel: thermal_sys: Registered thermal governor 'user_space'
+Dec 16 10:57:21.686042 unit2 kernel: thermal_sys: Registered thermal governor 'power_allocator'
+Dec 16 10:57:21.686046 unit2 kernel: cpuidle: using governor ladder
+Dec 16 10:57:21.686050 unit2 kernel: cpuidle: using governor menu
+Dec 16 10:57:21.686053 unit2 kernel: efi: Freeing EFI boot services memory: 169168K
+Dec 16 10:57:21.686058 unit2 kernel: acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+Dec 16 10:57:21.686062 unit2 kernel: PCI: ECAM [mem 0xe0000000-0xefffffff] (base 0xe0000000) for domain 0000 [bus 00-ff]
+Dec 16 10:57:21.686065 unit2 kernel: PCI: Using configuration type 1 for base access
+Dec 16 10:57:21.686070 unit2 kernel: virt/tdx: TDX not supported by the host platform
+Dec 16 10:57:21.686074 unit2 kernel: kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+Dec 16 10:57:21.686076 unit2 kernel: HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+Dec 16 10:57:21.686080 unit2 kernel: HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+Dec 16 10:57:21.686082 unit2 kernel: HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+Dec 16 10:57:21.686085 unit2 kernel: HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+Dec 16 10:57:21.686087 unit2 kernel: fbcon: Taking over console
+Dec 16 10:57:21.686091 unit2 kernel: ACPI: Added _OSI(Module Device)
+Dec 16 10:57:21.686095 unit2 kernel: ACPI: Added _OSI(Processor Device)
+Dec 16 10:57:21.686097 unit2 kernel: ACPI: Added _OSI(Processor Aggregator Device)
+Dec 16 10:57:21.686101 unit2 kernel: ACPI BIOS Error (bug): Could not resolve symbol [\_SB.PCI0.GPP9.DEV0], AE_NOT_FOUND (20260408/dswload2-162)
+Dec 16 10:57:21.686105 unit2 kernel: ACPI Error: AE_NOT_FOUND, During name lookup/catalog (20260408/psobject-220)
+Dec 16 10:57:21.686109 unit2 kernel: ACPI: Skipping parse of AML opcode: Scope (0x0010)
+Dec 16 10:57:21.686113 unit2 kernel: ACPI: 22 ACPI AML tables successfully acquired and loaded
+Dec 16 10:57:21.686117 unit2 kernel: ACPI: \_SB_: platform _OSC: OS support mask [006e7eff]
+Dec 16 10:57:21.686120 unit2 kernel: ACPI: \_SB_: platform _OSC: OS control mask [006e7e7f]
+Dec 16 10:57:21.686138 unit2 kernel: ACPI: USB4 _OSC: OS supports USB3+ DisplayPort+ PCIe+ XDomain+
+Dec 16 10:57:21.686143 unit2 kernel: ACPI: USB4 _OSC: OS controls USB3+ DisplayPort+ PCIe+ XDomain+
+Dec 16 10:57:21.686148 unit2 kernel: ACPI: EC: EC started
+Dec 16 10:57:21.686152 unit2 kernel: ACPI: EC: interrupt blocked
+Dec 16 10:57:21.686157 unit2 kernel: ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+Dec 16 10:57:21.686161 unit2 kernel: ACPI: \_SB_.PCI0.SBRG.EC0_: Boot DSDT EC used to handle transactions
+Dec 16 10:57:21.686173 unit2 kernel: ACPI: Interpreter enabled
+Dec 16 10:57:21.686177 unit2 kernel: ACPI: PM: (supports S0 S5)
+Dec 16 10:57:21.686181 unit2 kernel: ACPI: Using IOAPIC for interrupt routing
+Dec 16 10:57:21.686184 unit2 kernel: PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+Dec 16 10:57:21.686189 unit2 kernel: PCI: Ignoring E820 reservations for host bridge windows
+Dec 16 10:57:21.686193 unit2 kernel: ACPI: Enabled 7 GPEs in block 00 to 1F
+Dec 16 10:57:21.686195 unit2 kernel: ACPI: \_SB_.PCI0.GPP0.PWRS: New power resource
+Dec 16 10:57:21.686199 unit2 kernel: ACPI: \_SB_.PCI0.GPP0.SWUS.PWRS: New power resource
+Dec 16 10:57:21.686203 unit2 kernel: ACPI: \_SB_.PCI0.GPP1.PWRS: New power resource
+Dec 16 10:57:21.686205 unit2 kernel: ACPI: \_SB_.PCI0.GPP1.SWUS.PWRS: New power resource
+Dec 16 10:57:21.686209 unit2 kernel: ACPI: \_SB_.PCI0.GPP6.P0NV: New power resource
+Dec 16 10:57:21.686213 unit2 kernel: ACPI: \_SB_.PCI0.GPP7.P0NV: New power resource
+Dec 16 10:57:21.686216 unit2 kernel: ACPI: \_SB_.PCI0.GP10.PXP_: New power resource
+Dec 16 10:57:21.686220 unit2 kernel: ACPI: \_SB_.PCI0.GPPA.PWRS: New power resource
+Dec 16 10:57:21.686224 unit2 kernel: ACPI: \_SB_.PCI0.GPPA.VGA_.PWRS: New power resource
+Dec 16 10:57:21.686228 unit2 kernel: ACPI: \_SB_.PCI0.GPPA.ACP_.PWRS: New power resource
+Dec 16 10:57:21.686231 unit2 kernel: ACPI: \_SB_.PCI0.GPPA.AZAL.PWRS: New power resource
+Dec 16 10:57:21.686235 unit2 kernel: ACPI: \_SB_.PCI0.GPPA.HDAU.PWRS: New power resource
+Dec 16 10:57:21.686240 unit2 kernel: ACPI: \_SB_.PCI0.GPPA.XHC1.PWRS: New power resource
+Dec 16 10:57:21.686242 unit2 kernel: ACPI: \_SB_.PCI0.GPPC.XHC0.PWRS: New power resource
+Dec 16 10:57:21.686245 unit2 kernel: ACPI: \_SB_.PCI0.GPPC.XHC3.PWRS: New power resource
+Dec 16 10:57:21.686249 unit2 kernel: ACPI: \_SB_.PCI0.GPPC.XHC4.PWRS: New power resource
+Dec 16 10:57:21.686252 unit2 kernel: ACPI: \_SB_.PCI0.GPPC.NHI0.PWRS: New power resource
+Dec 16 10:57:21.686255 unit2 kernel: ACPI: \_SB_.PCI0.GPPC.NHI1.PWRS: New power resource
+Dec 16 10:57:21.686259 unit2 kernel: ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+Dec 16 10:57:21.686372 unit2 kernel: acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+Dec 16 10:57:21.686429 unit2 kernel: acpi PNP0A08:00: _OSC: platform does not support [SHPCHotplug AER LTR DPC]
+Dec 16 10:57:21.686481 unit2 kernel: acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug PME PCIeCapability]
+Dec 16 10:57:21.686485 unit2 kernel: PCI host bridge to bus 0000:00
+Dec 16 10:57:21.686547 unit2 kernel: pci_bus 0000:00: root bus resource [io  0x0000-0x03af window]
+Dec 16 10:57:21.686588 unit2 kernel: pci_bus 0000:00: root bus resource [io  0x03e0-0x0cf7 window]
+Dec 16 10:57:21.686629 unit2 kernel: pci_bus 0000:00: root bus resource [io  0x03b0-0x03df window]
+Dec 16 10:57:21.686669 unit2 kernel: pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+Dec 16 10:57:21.686708 unit2 kernel: pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000dffff window]
+Dec 16 10:57:21.686746 unit2 kernel: pci_bus 0000:00: root bus resource [mem 0x80000000-0xdfffffff window]
+Dec 16 10:57:21.686787 unit2 kernel: pci_bus 0000:00: root bus resource [mem 0xf0000000-0xfcffffff window]
+Dec 16 10:57:21.686826 unit2 kernel: pci_bus 0000:00: root bus resource [mem 0x2090000000-0x994fffffff window]
+Dec 16 10:57:21.686865 unit2 kernel: pci_bus 0000:00: root bus resource [bus 00-ff]
+Dec 16 10:57:21.686921 unit2 kernel: pci 0000:00:00.0: [1022:1507] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.686972 unit2 kernel: pci 0000:00:00.2: [1022:1508] type 00 class 0x080600 conventional PCI endpoint
+Dec 16 10:57:21.687021 unit2 kernel: pci 0000:00:01.0: [1022:1509] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.687074 unit2 kernel: pci 0000:00:01.1: [1022:150a] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.687120 unit2 kernel: pci 0000:00:01.1: PCI bridge to [bus 01-30]
+Dec 16 10:57:21.687170 unit2 kernel: pci 0000:00:01.1:   bridge window [io  0x9000-0xcfff]
+Dec 16 10:57:21.687215 unit2 kernel: pci 0000:00:01.1:   bridge window [mem 0xac000000-0xc3ffffff]
+Dec 16 10:57:21.687258 unit2 kernel: pci 0000:00:01.1:   bridge window [mem 0x6800000000-0x87ffffffff 64bit pref]
+Dec 16 10:57:21.687304 unit2 kernel: pci 0000:00:01.1: enabling Extended Tags
+Dec 16 10:57:21.687348 unit2 kernel: pci 0000:00:01.1: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.687396 unit2 kernel: pci 0000:00:01.2: [1022:150a] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.687440 unit2 kernel: pci 0000:00:01.2: PCI bridge to [bus 31-60]
+Dec 16 10:57:21.687485 unit2 kernel: pci 0000:00:01.2:   bridge window [io  0x5000-0x8fff]
+Dec 16 10:57:21.687528 unit2 kernel: pci 0000:00:01.2:   bridge window [mem 0x94000000-0xabffffff]
+Dec 16 10:57:21.687573 unit2 kernel: pci 0000:00:01.2:   bridge window [mem 0x4800000000-0x67ffffffff 64bit pref]
+Dec 16 10:57:21.687616 unit2 kernel: pci 0000:00:01.2: enabling Extended Tags
+Dec 16 10:57:21.687660 unit2 kernel: pci 0000:00:01.2: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.687708 unit2 kernel: pci 0000:00:02.0: [1022:1509] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.687760 unit2 kernel: pci 0000:00:02.1: [1022:150b] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.687802 unit2 kernel: pci 0000:00:02.1: PCI bridge to [bus 61]
+Dec 16 10:57:21.687845 unit2 kernel: pci 0000:00:02.1:   bridge window [io  0xf000-0xffff]
+Dec 16 10:57:21.687888 unit2 kernel: pci 0000:00:02.1:   bridge window [mem 0xd0e00000-0xd0efffff]
+Dec 16 10:57:21.687929 unit2 kernel: pci 0000:00:02.1: enabling Extended Tags
+Dec 16 10:57:21.687973 unit2 kernel: pci 0000:00:02.1: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.688020 unit2 kernel: pci 0000:00:02.2: [1022:150b] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.688065 unit2 kernel: pci 0000:00:02.2: PCI bridge to [bus 62]
+Dec 16 10:57:21.688107 unit2 kernel: pci 0000:00:02.2:   bridge window [io  0xe000-0xefff]
+Dec 16 10:57:21.688149 unit2 kernel: pci 0000:00:02.2:   bridge window [mem 0xd0d00000-0xd0dfffff]
+Dec 16 10:57:21.688196 unit2 kernel: pci 0000:00:02.2: enabling Extended Tags
+Dec 16 10:57:21.688239 unit2 kernel: pci 0000:00:02.2: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.688286 unit2 kernel: pci 0000:00:02.3: [1022:150b] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.688329 unit2 kernel: pci 0000:00:02.3: PCI bridge to [bus 63]
+Dec 16 10:57:21.688371 unit2 kernel: pci 0000:00:02.3:   bridge window [mem 0xd0200000-0xd04fffff]
+Dec 16 10:57:21.688415 unit2 kernel: pci 0000:00:02.3: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.688463 unit2 kernel: pci 0000:00:02.5: [1022:150b] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.688508 unit2 kernel: pci 0000:00:02.5: PCI bridge to [bus 64]
+Dec 16 10:57:21.688550 unit2 kernel: pci 0000:00:02.5:   bridge window [mem 0xd0c00000-0xd0cfffff]
+Dec 16 10:57:21.688593 unit2 kernel: pci 0000:00:02.5: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.688646 unit2 kernel: pci 0000:00:03.0: [1022:1509] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.688696 unit2 kernel: pci 0000:00:03.2: [1022:150b] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.688740 unit2 kernel: pci 0000:00:03.2: PCI bridge to [bus 65-bc]
+Dec 16 10:57:21.688782 unit2 kernel: pci 0000:00:03.2:   bridge window [mem 0xc4000000-0xd00fffff]
+Dec 16 10:57:21.688824 unit2 kernel: pci 0000:00:03.2:   bridge window [mem 0x8880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.688866 unit2 kernel: pci 0000:00:03.2: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.688915 unit2 kernel: pci 0000:00:08.0: [1022:1509] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.688966 unit2 kernel: pci 0000:00:08.1: [1022:150c] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.689011 unit2 kernel: pci 0000:00:08.1: PCI bridge to [bus bd]
+Dec 16 10:57:21.689053 unit2 kernel: pci 0000:00:08.1:   bridge window [io  0xd000-0xdfff]
+Dec 16 10:57:21.689095 unit2 kernel: pci 0000:00:08.1:   bridge window [mem 0x80000000-0x904fffff]
+Dec 16 10:57:21.689138 unit2 kernel: pci 0000:00:08.1:   bridge window [mem 0x8800000000-0x887fffffff 64bit pref]
+Dec 16 10:57:21.689183 unit2 kernel: pci 0000:00:08.1: enabling Extended Tags
+Dec 16 10:57:21.689226 unit2 kernel: pci 0000:00:08.1: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.689274 unit2 kernel: pci 0000:00:08.2: [1022:150c] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.689316 unit2 kernel: pci 0000:00:08.2: PCI bridge to [bus be]
+Dec 16 10:57:21.689359 unit2 kernel: pci 0000:00:08.2:   bridge window [mem 0xd0a00000-0xd0bfffff]
+Dec 16 10:57:21.689402 unit2 kernel: pci 0000:00:08.2:   bridge window [mem 0x9880200000-0x98802fffff 64bit pref]
+Dec 16 10:57:21.689446 unit2 kernel: pci 0000:00:08.2: enabling Extended Tags
+Dec 16 10:57:21.689489 unit2 kernel: pci 0000:00:08.2: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.689537 unit2 kernel: pci 0000:00:08.3: [1022:150c] type 01 class 0x060400 PCIe Root Port
+Dec 16 10:57:21.689580 unit2 kernel: pci 0000:00:08.3: PCI bridge to [bus bf]
+Dec 16 10:57:21.689622 unit2 kernel: pci 0000:00:08.3:   bridge window [mem 0xd0600000-0xd09fffff]
+Dec 16 10:57:21.689665 unit2 kernel: pci 0000:00:08.3: enabling Extended Tags
+Dec 16 10:57:21.689707 unit2 kernel: pci 0000:00:08.3: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.689756 unit2 kernel: pci 0000:00:14.0: [1022:790b] type 00 class 0x0c0500 conventional PCI endpoint
+Dec 16 10:57:21.689804 unit2 kernel: pci 0000:00:14.3: [1022:790e] type 00 class 0x060100 conventional PCI endpoint
+Dec 16 10:57:21.689853 unit2 kernel: pci 0000:00:18.0: [1022:12b8] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.689901 unit2 kernel: pci 0000:00:18.1: [1022:12b9] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.689950 unit2 kernel: pci 0000:00:18.2: [1022:12ba] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.689997 unit2 kernel: pci 0000:00:18.3: [1022:12bb] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.690044 unit2 kernel: pci 0000:00:18.4: [1022:12bc] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.690094 unit2 kernel: pci 0000:00:18.5: [1022:12bd] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.690142 unit2 kernel: pci 0000:00:18.6: [1022:12be] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.690195 unit2 kernel: pci 0000:00:18.7: [1022:12bf] type 00 class 0x060000 conventional PCI endpoint
+Dec 16 10:57:21.690247 unit2 kernel: pci 0000:00:01.1: PCI bridge to [bus 01-30]
+Dec 16 10:57:21.690291 unit2 kernel: pci 0000:00:01.2: PCI bridge to [bus 31-60]
+Dec 16 10:57:21.690341 unit2 kernel: pci 0000:61:00.0: [10ec:8127] type 00 class 0x020000 PCIe Endpoint
+Dec 16 10:57:21.690385 unit2 kernel: pci 0000:61:00.0: BAR 0 [io  0xf000-0xf0ff]
+Dec 16 10:57:21.690430 unit2 kernel: pci 0000:61:00.0: BAR 2 [mem 0xd0e00000-0xd0e3ffff 64bit]
+Dec 16 10:57:21.690474 unit2 kernel: pci 0000:61:00.0: BAR 4 [mem 0xd0e40000-0xd0e43fff 64bit]
+Dec 16 10:57:21.690517 unit2 kernel: pci 0000:61:00.0: supports D1 D2
+Dec 16 10:57:21.690561 unit2 kernel: pci 0000:61:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.690604 unit2 kernel: pci 0000:00:02.1: PCI bridge to [bus 61]
+Dec 16 10:57:21.690652 unit2 kernel: pci 0000:62:00.0: [10ec:8127] type 00 class 0x020000 PCIe Endpoint
+Dec 16 10:57:21.690697 unit2 kernel: pci 0000:62:00.0: BAR 0 [io  0xe000-0xe0ff]
+Dec 16 10:57:21.690741 unit2 kernel: pci 0000:62:00.0: BAR 2 [mem 0xd0d00000-0xd0d3ffff 64bit]
+Dec 16 10:57:21.690786 unit2 kernel: pci 0000:62:00.0: BAR 4 [mem 0xd0d40000-0xd0d43fff 64bit]
+Dec 16 10:57:21.690831 unit2 kernel: pci 0000:62:00.0: supports D1 D2
+Dec 16 10:57:21.690876 unit2 kernel: pci 0000:62:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.690921 unit2 kernel: pci 0000:00:02.2: PCI bridge to [bus 62]
+Dec 16 10:57:21.690970 unit2 kernel: pci 0000:63:00.0: [14c3:7925] type 00 class 0x028000 PCIe Endpoint
+Dec 16 10:57:21.691016 unit2 kernel: pci 0000:63:00.0: BAR 0 [mem 0xd0200000-0xd03fffff 64bit]
+Dec 16 10:57:21.691061 unit2 kernel: pci 0000:63:00.0: BAR 2 [mem 0xd0400000-0xd0407fff 64bit]
+Dec 16 10:57:21.691106 unit2 kernel: pci 0000:63:00.0: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.691150 unit2 kernel: pci 0000:00:02.3: PCI bridge to [bus 63]
+Dec 16 10:57:21.691206 unit2 kernel: pci 0000:64:00.0: [2646:502d] type 00 class 0x010802 PCIe Endpoint
+Dec 16 10:57:21.691251 unit2 kernel: pci 0000:64:00.0: BAR 0 [mem 0xd0c00000-0xd0c03fff 64bit]
+Dec 16 10:57:21.691294 unit2 kernel: pci 0000:64:00.0: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.691337 unit2 kernel: pci 0000:00:02.5: PCI bridge to [bus 64]
+Dec 16 10:57:21.691387 unit2 kernel: pci 0000:65:00.0: [8086:5780] type 01 class 0x060400 PCIe Switch Upstream Port
+Dec 16 10:57:21.691432 unit2 kernel: pci 0000:65:00.0: PCI bridge to [bus 66-bc]
+Dec 16 10:57:21.691476 unit2 kernel: pci 0000:65:00.0:   bridge window [mem 0xc4000000-0xd00fffff]
+Dec 16 10:57:21.691519 unit2 kernel: pci 0000:65:00.0:   bridge window [mem 0x8880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.691562 unit2 kernel: pci 0000:65:00.0: supports D1 D2
+Dec 16 10:57:21.691607 unit2 kernel: pci 0000:65:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.691649 unit2 kernel: pci 0000:00:03.2: PCI bridge to [bus 65-bc]
+Dec 16 10:57:21.691702 unit2 kernel: pci 0000:66:00.0: [8086:5780] type 01 class 0x060400 PCIe Switch Downstream Port
+Dec 16 10:57:21.691749 unit2 kernel: pci 0000:66:00.0: PCI bridge to [bus 67]
+Dec 16 10:57:21.691795 unit2 kernel: pci 0000:66:00.0:   bridge window [mem 0x9880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.691842 unit2 kernel: pci 0000:66:00.0: supports D1 D2
+Dec 16 10:57:21.691888 unit2 kernel: pci 0000:66:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.691941 unit2 kernel: pci 0000:66:01.0: [8086:5780] type 01 class 0x060400 PCIe Switch Downstream Port
+Dec 16 10:57:21.691988 unit2 kernel: pci 0000:66:01.0: PCI bridge to [bus 68-91]
+Dec 16 10:57:21.692035 unit2 kernel: pci 0000:66:01.0:   bridge window [mem 0xca000000-0xcfffffff]
+Dec 16 10:57:21.692082 unit2 kernel: pci 0000:66:01.0:   bridge window [mem 0x9080000000-0x987fffffff 64bit pref]
+Dec 16 10:57:21.692130 unit2 kernel: pci 0000:66:01.0: supports D1 D2
+Dec 16 10:57:21.692178 unit2 kernel: pci 0000:66:01.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.692230 unit2 kernel: pci 0000:66:02.0: [8086:5780] type 01 class 0x060400 PCIe Switch Downstream Port
+Dec 16 10:57:21.692277 unit2 kernel: pci 0000:66:02.0: PCI bridge to [bus 92]
+Dec 16 10:57:21.692326 unit2 kernel: pci 0000:66:02.0:   bridge window [mem 0xd0000000-0xd00fffff]
+Dec 16 10:57:21.692374 unit2 kernel: pci 0000:66:02.0: supports D1 D2
+Dec 16 10:57:21.692420 unit2 kernel: pci 0000:66:02.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.692473 unit2 kernel: pci 0000:66:03.0: [8086:5780] type 01 class 0x060400 PCIe Switch Downstream Port
+Dec 16 10:57:21.692520 unit2 kernel: pci 0000:66:03.0: PCI bridge to [bus 93-bc]
+Dec 16 10:57:21.692567 unit2 kernel: pci 0000:66:03.0:   bridge window [mem 0xc4000000-0xc9ffffff]
+Dec 16 10:57:21.692615 unit2 kernel: pci 0000:66:03.0:   bridge window [mem 0x8880000000-0x907fffffff 64bit pref]
+Dec 16 10:57:21.692661 unit2 kernel: pci 0000:66:03.0: supports D1 D2
+Dec 16 10:57:21.692709 unit2 kernel: pci 0000:66:03.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.692753 unit2 kernel: pci 0000:65:00.0: PCI bridge to [bus 66-bc]
+Dec 16 10:57:21.692806 unit2 kernel: pci 0000:67:00.0: [8086:5781] type 00 class 0x0c0340 PCIe Endpoint
+Dec 16 10:57:21.692856 unit2 kernel: pci 0000:67:00.0: BAR 0 [mem 0x9880000000-0x988003ffff 64bit pref]
+Dec 16 10:57:21.692905 unit2 kernel: pci 0000:67:00.0: BAR 2 [mem 0x9880040000-0x9880040fff 64bit pref]
+Dec 16 10:57:21.692954 unit2 kernel: pci 0000:67:00.0: supports D1 D2
+Dec 16 10:57:21.693003 unit2 kernel: pci 0000:67:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+Dec 16 10:57:21.693049 unit2 kernel: pci 0000:66:00.0: PCI bridge to [bus 67]
+Dec 16 10:57:21.693095 unit2 kernel: pci 0000:66:01.0: PCI bridge to [bus 68-91]
+Dec 16 10:57:21.693150 unit2 kernel: pci 0000:92:00.0: [8086:5782] type 00 class 0x0c0330 PCIe Endpoint
+Dec 16 10:57:21.693202 unit2 kernel: pci 0000:92:00.0: BAR 0 [mem 0xd0000000-0xd000ffff 64bit]
+Dec 16 10:57:21.693253 unit2 kernel: pci 0000:92:00.0: PME# supported from D3hot D3cold
+Dec 16 10:57:21.693300 unit2 kernel: pci 0000:66:02.0: PCI bridge to [bus 92]
+Dec 16 10:57:21.693346 unit2 kernel: pci 0000:66:03.0: PCI bridge to [bus 93-bc]
+Dec 16 10:57:21.693395 unit2 kernel: pci 0000:bd:00.0: [1002:1586] type 00 class 0x038000 PCIe Legacy Endpoint
+Dec 16 10:57:21.693439 unit2 kernel: pci 0000:bd:00.0: BAR 0 [mem 0x8800000000-0x887fffffff 64bit pref]
+Dec 16 10:57:21.693483 unit2 kernel: pci 0000:bd:00.0: BAR 2 [mem 0x80000000-0x8fffffff 64bit pref]
+Dec 16 10:57:21.693527 unit2 kernel: pci 0000:bd:00.0: BAR 4 [io  0xd000-0xd0ff]
+Dec 16 10:57:21.693571 unit2 kernel: pci 0000:bd:00.0: BAR 5 [mem 0x90300000-0x903fffff]
+Dec 16 10:57:21.693614 unit2 kernel: pci 0000:bd:00.0: enabling Extended Tags
+Dec 16 10:57:21.693657 unit2 kernel: pci 0000:bd:00.0: PME# supported from D1 D2 D3hot D3cold
+Dec 16 10:57:21.693706 unit2 kernel: pci 0000:bd:00.1: [1002:1640] type 00 class 0x040300 PCIe Legacy Endpoint
+Dec 16 10:57:21.693750 unit2 kernel: pci 0000:bd:00.1: BAR 0 [mem 0x90408000-0x9040bfff]
+Dec 16 10:57:21.693794 unit2 kernel: pci 0000:bd:00.1: enabling Extended Tags
+Dec 16 10:57:21.693836 unit2 kernel: pci 0000:bd:00.1: PME# supported from D1 D2 D3hot D3cold
+Dec 16 10:57:21.693887 unit2 kernel: pci 0000:bd:00.2: [1022:17e0] type 00 class 0x108000 PCIe Endpoint
+Dec 16 10:57:21.693932 unit2 kernel: pci 0000:bd:00.2: BAR 2 [mem 0x90200000-0x902fffff]
+Dec 16 10:57:21.693976 unit2 kernel: pci 0000:bd:00.2: BAR 5 [mem 0x9040e000-0x9040ffff]
+Dec 16 10:57:21.694021 unit2 kernel: pci 0000:bd:00.2: enabling Extended Tags
+Dec 16 10:57:21.694072 unit2 kernel: pci 0000:bd:00.4: [1022:1587] type 00 class 0x0c0330 PCIe Endpoint
+Dec 16 10:57:21.694117 unit2 kernel: pci 0000:bd:00.4: BAR 0 [mem 0x90100000-0x901fffff 64bit]
+Dec 16 10:57:21.694162 unit2 kernel: pci 0000:bd:00.4: enabling Extended Tags
+Dec 16 10:57:21.694211 unit2 kernel: pci 0000:bd:00.4: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.694261 unit2 kernel: pci 0000:bd:00.6: [1022:15e3] type 00 class 0x040300 PCIe Endpoint
+Dec 16 10:57:21.694306 unit2 kernel: pci 0000:bd:00.6: BAR 0 [mem 0x90400000-0x90407fff]
+Dec 16 10:57:21.694350 unit2 kernel: pci 0000:bd:00.6: enabling Extended Tags
+Dec 16 10:57:21.694394 unit2 kernel: pci 0000:bd:00.6: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.694442 unit2 kernel: pci 0000:bd:00.7: [1022:164a] type 00 class 0x118000 PCIe Endpoint
+Dec 16 10:57:21.694487 unit2 kernel: pci 0000:bd:00.7: BAR 2 [mem 0x90000000-0x900fffff]
+Dec 16 10:57:21.694532 unit2 kernel: pci 0000:bd:00.7: BAR 5 [mem 0x9040c000-0x9040dfff]
+Dec 16 10:57:21.694577 unit2 kernel: pci 0000:bd:00.7: enabling Extended Tags
+Dec 16 10:57:21.694621 unit2 kernel: pci 0000:00:08.1: PCI bridge to [bus bd]
+Dec 16 10:57:21.694669 unit2 kernel: pci 0000:be:00.0: [1022:150d] type 00 class 0x130000 PCIe Endpoint
+Dec 16 10:57:21.694714 unit2 kernel: pci 0000:be:00.0: enabling Extended Tags
+Dec 16 10:57:21.694763 unit2 kernel: pci 0000:be:00.1: [1022:17f0] type 00 class 0x118000 PCIe Endpoint
+Dec 16 10:57:21.694807 unit2 kernel: pci 0000:be:00.1: BAR 0 [mem 0xd0a00000-0xd0afffff]
+Dec 16 10:57:21.694851 unit2 kernel: pci 0000:be:00.1: BAR 1 [mem 0xd0b00000-0xd0b01fff]
+Dec 16 10:57:21.694894 unit2 kernel: pci 0000:be:00.1: BAR 2 [mem 0x9880200000-0x988027ffff 64bit pref]
+Dec 16 10:57:21.694938 unit2 kernel: pci 0000:be:00.1: BAR 4 [mem 0xd0b03000-0xd0b03fff]
+Dec 16 10:57:21.694982 unit2 kernel: pci 0000:be:00.1: BAR 5 [mem 0xd0b02000-0xd0b02fff]
+Dec 16 10:57:21.695027 unit2 kernel: pci 0000:be:00.1: enabling Extended Tags
+Dec 16 10:57:21.695068 unit2 kernel: pci 0000:00:08.2: PCI bridge to [bus be]
+Dec 16 10:57:21.695119 unit2 kernel: pci 0000:bf:00.0: [1022:1588] type 00 class 0x0c0330 PCIe Endpoint
+Dec 16 10:57:21.695167 unit2 kernel: pci 0000:bf:00.0: BAR 0 [mem 0xd0800000-0xd08fffff 64bit]
+Dec 16 10:57:21.695212 unit2 kernel: pci 0000:bf:00.0: enabling Extended Tags
+Dec 16 10:57:21.695269 unit2 kernel: pci 0000:bf:00.0: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.695327 unit2 kernel: pci 0000:bf:00.3: [1022:1589] type 00 class 0x0c0330 PCIe Endpoint
+Dec 16 10:57:21.695376 unit2 kernel: pci 0000:bf:00.3: BAR 0 [mem 0xd0700000-0xd07fffff 64bit]
+Dec 16 10:57:21.695421 unit2 kernel: pci 0000:bf:00.3: enabling Extended Tags
+Dec 16 10:57:21.695465 unit2 kernel: pci 0000:bf:00.3: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.695517 unit2 kernel: pci 0000:bf:00.4: [1022:158b] type 00 class 0x0c0330 PCIe Endpoint
+Dec 16 10:57:21.695561 unit2 kernel: pci 0000:bf:00.4: BAR 0 [mem 0xd0600000-0xd06fffff 64bit]
+Dec 16 10:57:21.695605 unit2 kernel: pci 0000:bf:00.4: enabling Extended Tags
+Dec 16 10:57:21.695650 unit2 kernel: pci 0000:bf:00.4: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.695701 unit2 kernel: pci 0000:bf:00.5: [1022:158d] type 00 class 0x0c0340 PCIe Endpoint
+Dec 16 10:57:21.695746 unit2 kernel: pci 0000:bf:00.5: BAR 0 [mem 0xd0980000-0xd09fffff 64bit]
+Dec 16 10:57:21.695789 unit2 kernel: pci 0000:bf:00.5: enabling Extended Tags
+Dec 16 10:57:21.695832 unit2 kernel: pci 0000:bf:00.5: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.695881 unit2 kernel: pci 0000:bf:00.6: [1022:158e] type 00 class 0x0c0340 PCIe Endpoint
+Dec 16 10:57:21.695925 unit2 kernel: pci 0000:bf:00.6: BAR 0 [mem 0xd0900000-0xd097ffff 64bit]
+Dec 16 10:57:21.695970 unit2 kernel: pci 0000:bf:00.6: enabling Extended Tags
+Dec 16 10:57:21.696014 unit2 kernel: pci 0000:bf:00.6: PME# supported from D0 D3hot D3cold
+Dec 16 10:57:21.696056 unit2 kernel: pci 0000:00:08.3: PCI bridge to [bus bf]
+Dec 16 10:57:21.696060 unit2 kernel: ACPI: PCI: Interrupt link LNKA configured for IRQ 0
+Dec 16 10:57:21.696063 unit2 kernel: ACPI: PCI: Interrupt link LNKB configured for IRQ 0
+Dec 16 10:57:21.696066 unit2 kernel: ACPI: PCI: Interrupt link LNKC configured for IRQ 0
+Dec 16 10:57:21.696070 unit2 kernel: ACPI: PCI: Interrupt link LNKD configured for IRQ 0
+Dec 16 10:57:21.696072 unit2 kernel: ACPI: PCI: Interrupt link LNKE configured for IRQ 0
+Dec 16 10:57:21.696076 unit2 kernel: ACPI: PCI: Interrupt link LNKF configured for IRQ 0
+Dec 16 10:57:21.696078 unit2 kernel: ACPI: PCI: Interrupt link LNKG configured for IRQ 0
+Dec 16 10:57:21.696083 unit2 kernel: ACPI: PCI: Interrupt link LNKH configured for IRQ 0
+Dec 16 10:57:21.696086 unit2 kernel: Low-power S0 idle used by default for system suspend
+Dec 16 10:57:21.696088 unit2 kernel: ACPI: EC: interrupt unblocked
+Dec 16 10:57:21.696091 unit2 kernel: ACPI: EC: event unblocked
+Dec 16 10:57:21.696095 unit2 kernel: ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+Dec 16 10:57:21.696098 unit2 kernel: ACPI: EC: GPE=0xb
+Dec 16 10:57:21.696101 unit2 kernel: ACPI: \_SB_.PCI0.SBRG.EC0_: Boot DSDT EC initialization complete
+Dec 16 10:57:21.696104 unit2 kernel: ACPI: \_SB_.PCI0.SBRG.EC0_: EC: Used to handle transactions and events
+Dec 16 10:57:21.696107 unit2 kernel: iommu: Default domain type: Translated
+Dec 16 10:57:21.696111 unit2 kernel: iommu: DMA domain TLB invalidation policy: lazy mode
+Dec 16 10:57:21.696114 unit2 kernel: SCSI subsystem initialized
+Dec 16 10:57:21.696117 unit2 kernel: libata version 3.00 loaded.
+Dec 16 10:57:21.696120 unit2 kernel: ACPI: bus type USB registered
+Dec 16 10:57:21.696122 unit2 kernel: usbcore: registered new interface driver usbfs
+Dec 16 10:57:21.696125 unit2 kernel: usbcore: registered new interface driver hub
+Dec 16 10:57:21.696128 unit2 kernel: usbcore: registered new device driver usb
+Dec 16 10:57:21.696130 unit2 kernel: pps_core: LinuxPPS API ver. 1 registered
+Dec 16 10:57:21.696134 unit2 kernel: pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+Dec 16 10:57:21.696136 unit2 kernel: PTP clock support registered
+Dec 16 10:57:21.696140 unit2 kernel: EDAC MC: Ver: 3.0.0
+Dec 16 10:57:21.696143 unit2 kernel: efivars: Registered efivars operations
+Dec 16 10:57:21.696146 unit2 kernel: NetLabel: Initializing
+Dec 16 10:57:21.696149 unit2 kernel: NetLabel:  domain hash size = 128
+Dec 16 10:57:21.696151 unit2 kernel: NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+Dec 16 10:57:21.696158 unit2 kernel: NetLabel:  unlabeled traffic allowed by default
+Dec 16 10:57:21.696161 unit2 kernel: mctp: management component transport protocol core
+Dec 16 10:57:21.696164 unit2 kernel: NET: Registered PF_MCTP protocol family
+Dec 16 10:57:21.696166 unit2 kernel: PCI: Using ACPI for IRQ routing
+Dec 16 10:57:21.696168 unit2 kernel: PCI: pci_cache_line_size set to 64 bytes
+Dec 16 10:57:21.696171 unit2 kernel: e820: register RAM buffer resource [mem 0x09a7f000-0x0bffffff]
+Dec 16 10:57:21.696174 unit2 kernel: e820: register RAM buffer resource [mem 0x0a200000-0x0bffffff]
+Dec 16 10:57:21.696176 unit2 kernel: e820: register RAM buffer resource [mem 0x65b8f000-0x67ffffff]
+Dec 16 10:57:21.696179 unit2 kernel: e820: register RAM buffer resource [mem 0x67998000-0x67ffffff]
+Dec 16 10:57:21.696182 unit2 kernel: e820: register RAM buffer resource [mem 0x69e7f000-0x6bffffff]
+Dec 16 10:57:21.696186 unit2 kernel: e820: register RAM buffer resource [mem 0x79ff7000-0x7bffffff]
+Dec 16 10:57:21.696188 unit2 kernel: e820: register RAM buffer resource [mem 0x7a000000-0x7bffffff]
+Dec 16 10:57:21.696191 unit2 kernel: e820: register RAM buffer resource [mem 0x1ffe0c0000-0x1fffffffff]
+Dec 16 10:57:21.696194 unit2 kernel: vgaarb: loaded
+Dec 16 10:57:21.696198 unit2 kernel: hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+Dec 16 10:57:21.696200 unit2 kernel: hpet0: 3 comparators, 32-bit 14.318180 MHz counter
+Dec 16 10:57:21.696203 unit2 kernel: clocksource: Switched to clocksource tsc-early
+Dec 16 10:57:21.696205 unit2 kernel: VFS: Disk quotas dquot_6.6.0
+Dec 16 10:57:21.696209 unit2 kernel: VFS: Dquot-cache hash table entries: 512 (4096 bytes)
+Dec 16 10:57:21.696211 unit2 kernel: AppArmor: AppArmor Filesystem Enabled
+Dec 16 10:57:21.696262 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0010-0x001f]
+Dec 16 10:57:21.696307 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0022-0x003f]
+Dec 16 10:57:21.696350 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0063]
+Dec 16 10:57:21.696394 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0065]
+Dec 16 10:57:21.696439 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0067-0x006f]
+Dec 16 10:57:21.696482 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0072-0x007f]
+Dec 16 10:57:21.696526 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0080]
+Dec 16 10:57:21.696570 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0084-0x0086]
+Dec 16 10:57:21.696613 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0088]
+Dec 16 10:57:21.696656 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x008c-0x008e]
+Dec 16 10:57:21.696700 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x0090-0x009f]
+Dec 16 10:57:21.696743 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x00a2-0x00bf]
+Dec 16 10:57:21.696785 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x00b1]
+Dec 16 10:57:21.696828 unit2 kernel: acpi PNP0C02:00: Skipped [io  0x00e0-0x00ef]
+Dec 16 10:57:21.696872 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x04d0-0x04d1]
+Dec 16 10:57:21.696918 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x040b]
+Dec 16 10:57:21.696961 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x04d6]
+Dec 16 10:57:21.697005 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0c00-0x0c01]
+Dec 16 10:57:21.697048 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0c14]
+Dec 16 10:57:21.697090 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0c50-0x0c51]
+Dec 16 10:57:21.697133 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0c52]
+Dec 16 10:57:21.697178 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0c6c]
+Dec 16 10:57:21.697221 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0c6f]
+Dec 16 10:57:21.697264 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0cd0-0x0cd1]
+Dec 16 10:57:21.697307 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0cd2-0x0cd3]
+Dec 16 10:57:21.697352 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0cd4-0x0cd5]
+Dec 16 10:57:21.697396 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0cd6-0x0cd7]
+Dec 16 10:57:21.697438 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0cd8-0x0cdf]
+Dec 16 10:57:21.697481 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0800-0x089f]
+Dec 16 10:57:21.697523 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0b00-0x0b0f]
+Dec 16 10:57:21.697566 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0b20-0x0b3f]
+Dec 16 10:57:21.697611 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0900-0x090f]
+Dec 16 10:57:21.697654 unit2 kernel: acpi PNP0C02:00: Reserved [io  0x0910-0x091f]
+Dec 16 10:57:21.697697 unit2 kernel: acpi PNP0C02:00: Could not reserve [mem 0xfec00000-0xfec0ffff]
+Dec 16 10:57:21.697739 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfed45000-0xfed811ff]
+Dec 16 10:57:21.697783 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfed81900-0xfed81fff]
+Dec 16 10:57:21.697826 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfedc0000-0xfedc0fff]
+Dec 16 10:57:21.697869 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfedc6000-0xfedc6fff]
+Dec 16 10:57:21.697911 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfee01000-0xffffffff]
+Dec 16 10:57:21.697954 unit2 kernel: acpi PNP0C02:00: Could not reserve [mem 0xfec00000-0xfec00fff]
+Dec 16 10:57:21.697997 unit2 kernel: acpi PNP0C02:00: Could not reserve [mem 0xfec01000-0xfec01fff]
+Dec 16 10:57:21.698039 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfedc0000-0xfedc0fff]
+Dec 16 10:57:21.698081 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfee00000-0xfee00fff]
+Dec 16 10:57:21.698124 unit2 kernel: acpi PNP0C02:00: Could not reserve [mem 0xfed80000-0xfed8ffff]
+Dec 16 10:57:21.698172 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xfec10000-0xfec10fff]
+Dec 16 10:57:21.698216 unit2 kernel: acpi PNP0C02:00: Reserved [mem 0xff000000-0xffffffff]
+Dec 16 10:57:21.698270 unit2 kernel: acpi PNP0C02:01: Reserved [mem 0xfd300000-0xfd3fffff]
+Dec 16 10:57:21.698318 unit2 kernel: acpi PNP0C02:02: Reserved [mem 0xe0000000-0xefffffff]
+Dec 16 10:57:21.698322 unit2 kernel: pnp: PnP ACPI init
+Dec 16 10:57:21.698325 unit2 kernel: ACPI: IRQ 1 override to edge, low(!)
+Dec 16 10:57:21.698329 unit2 kernel: pnp: PnP ACPI: found 1 devices
+Dec 16 10:57:21.698332 unit2 kernel: clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+Dec 16 10:57:21.698335 unit2 kernel: NET: Registered PF_INET protocol family
+Dec 16 10:57:21.698338 unit2 kernel: IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+Dec 16 10:57:21.698340 unit2 kernel: tcp_listen_portaddr_hash hash table entries: 65536 (order: 8, 1048576 bytes, linear)
+Dec 16 10:57:21.698344 unit2 kernel: Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+Dec 16 10:57:21.698347 unit2 kernel: TCP established hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+Dec 16 10:57:21.698350 unit2 kernel: TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+Dec 16 10:57:21.698352 unit2 kernel: TCP: Hash tables configured (established 524288 bind 65536)
+Dec 16 10:57:21.698355 unit2 kernel: MPTCP token hash table entries: 65536 (order: 9, 1572864 bytes, linear)
+Dec 16 10:57:21.698358 unit2 kernel: UDP hash table entries: 65536 (order: 10, 4194304 bytes, linear)
+Dec 16 10:57:21.698360 unit2 kernel: NET: Registered PF_UNIX/PF_LOCAL protocol family
+Dec 16 10:57:21.698363 unit2 kernel: NET: Registered PF_XDP protocol family
+Dec 16 10:57:21.698410 unit2 kernel: pci 0000:66:01.0: bridge window [io  0x1000-0x0fff] to [bus 68-91] add_size 1000
+Dec 16 10:57:21.698459 unit2 kernel: pci 0000:66:03.0: bridge window [io  0x1000-0x0fff] to [bus 93-bc] add_size 1000
+Dec 16 10:57:21.698505 unit2 kernel: pci 0000:65:00.0: bridge window [io  0x1000-0x0fff] to [bus 66-bc] add_size 2000
+Dec 16 10:57:21.698551 unit2 kernel: pci 0000:00:03.2: bridge window [io  0x1000-0x0fff] to [bus 65-bc] add_size 2000
+Dec 16 10:57:21.698594 unit2 kernel: pci 0000:00:03.2: bridge window [io  0x1000-0x2fff]: assigned
+Dec 16 10:57:21.698637 unit2 kernel: pci 0000:00:01.1: PCI bridge to [bus 01-30]
+Dec 16 10:57:21.698678 unit2 kernel: pci 0000:00:01.1:   bridge window [io  0x9000-0xcfff]
+Dec 16 10:57:21.698720 unit2 kernel: pci 0000:00:01.1:   bridge window [mem 0xac000000-0xc3ffffff]
+Dec 16 10:57:21.698761 unit2 kernel: pci 0000:00:01.1:   bridge window [mem 0x6800000000-0x87ffffffff 64bit pref]
+Dec 16 10:57:21.698803 unit2 kernel: pci 0000:00:01.2: PCI bridge to [bus 31-60]
+Dec 16 10:57:21.698845 unit2 kernel: pci 0000:00:01.2:   bridge window [io  0x5000-0x8fff]
+Dec 16 10:57:21.698887 unit2 kernel: pci 0000:00:01.2:   bridge window [mem 0x94000000-0xabffffff]
+Dec 16 10:57:21.698929 unit2 kernel: pci 0000:00:01.2:   bridge window [mem 0x4800000000-0x67ffffffff 64bit pref]
+Dec 16 10:57:21.698971 unit2 kernel: pci 0000:00:02.1: PCI bridge to [bus 61]
+Dec 16 10:57:21.699011 unit2 kernel: pci 0000:00:02.1:   bridge window [io  0xf000-0xffff]
+Dec 16 10:57:21.699053 unit2 kernel: pci 0000:00:02.1:   bridge window [mem 0xd0e00000-0xd0efffff]
+Dec 16 10:57:21.699097 unit2 kernel: pci 0000:00:02.2: PCI bridge to [bus 62]
+Dec 16 10:57:21.699138 unit2 kernel: pci 0000:00:02.2:   bridge window [io  0xe000-0xefff]
+Dec 16 10:57:21.699183 unit2 kernel: pci 0000:00:02.2:   bridge window [mem 0xd0d00000-0xd0dfffff]
+Dec 16 10:57:21.699226 unit2 kernel: pci 0000:00:02.3: PCI bridge to [bus 63]
+Dec 16 10:57:21.699268 unit2 kernel: pci 0000:00:02.3:   bridge window [mem 0xd0200000-0xd04fffff]
+Dec 16 10:57:21.699311 unit2 kernel: pci 0000:00:02.5: PCI bridge to [bus 64]
+Dec 16 10:57:21.699354 unit2 kernel: pci 0000:00:02.5:   bridge window [mem 0xd0c00000-0xd0cfffff]
+Dec 16 10:57:21.699399 unit2 kernel: pci 0000:65:00.0: bridge window [io  0x1000-0x2fff]: assigned
+Dec 16 10:57:21.699445 unit2 kernel: pci 0000:66:01.0: bridge window [io  0x1000-0x1fff]: assigned
+Dec 16 10:57:21.699490 unit2 kernel: pci 0000:66:03.0: bridge window [io  0x2000-0x2fff]: assigned
+Dec 16 10:57:21.699537 unit2 kernel: pci 0000:66:00.0: PCI bridge to [bus 67]
+Dec 16 10:57:21.699582 unit2 kernel: pci 0000:66:00.0:   bridge window [mem 0x9880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.699629 unit2 kernel: pci 0000:66:01.0: PCI bridge to [bus 68-91]
+Dec 16 10:57:21.699674 unit2 kernel: pci 0000:66:01.0:   bridge window [io  0x1000-0x1fff]
+Dec 16 10:57:21.699720 unit2 kernel: pci 0000:66:01.0:   bridge window [mem 0xca000000-0xcfffffff]
+Dec 16 10:57:21.699766 unit2 kernel: pci 0000:66:01.0:   bridge window [mem 0x9080000000-0x987fffffff 64bit pref]
+Dec 16 10:57:21.699812 unit2 kernel: pci 0000:66:02.0: PCI bridge to [bus 92]
+Dec 16 10:57:21.699858 unit2 kernel: pci 0000:66:02.0:   bridge window [mem 0xd0000000-0xd00fffff]
+Dec 16 10:57:21.699904 unit2 kernel: pci 0000:66:03.0: PCI bridge to [bus 93-bc]
+Dec 16 10:57:21.699948 unit2 kernel: pci 0000:66:03.0:   bridge window [io  0x2000-0x2fff]
+Dec 16 10:57:21.699995 unit2 kernel: pci 0000:66:03.0:   bridge window [mem 0xc4000000-0xc9ffffff]
+Dec 16 10:57:21.700040 unit2 kernel: pci 0000:66:03.0:   bridge window [mem 0x8880000000-0x907fffffff 64bit pref]
+Dec 16 10:57:21.700083 unit2 kernel: pci 0000:65:00.0: PCI bridge to [bus 66-bc]
+Dec 16 10:57:21.700127 unit2 kernel: pci 0000:65:00.0:   bridge window [io  0x1000-0x2fff]
+Dec 16 10:57:21.700173 unit2 kernel: pci 0000:65:00.0:   bridge window [mem 0xc4000000-0xd00fffff]
+Dec 16 10:57:21.700217 unit2 kernel: pci 0000:65:00.0:   bridge window [mem 0x8880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.700259 unit2 kernel: pci 0000:00:03.2: PCI bridge to [bus 65-bc]
+Dec 16 10:57:21.700301 unit2 kernel: pci 0000:00:03.2:   bridge window [io  0x1000-0x2fff]
+Dec 16 10:57:21.700344 unit2 kernel: pci 0000:00:03.2:   bridge window [mem 0xc4000000-0xd00fffff]
+Dec 16 10:57:21.700386 unit2 kernel: pci 0000:00:03.2:   bridge window [mem 0x8880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.700428 unit2 kernel: pci 0000:00:08.1: PCI bridge to [bus bd]
+Dec 16 10:57:21.700471 unit2 kernel: pci 0000:00:08.1:   bridge window [io  0xd000-0xdfff]
+Dec 16 10:57:21.700513 unit2 kernel: pci 0000:00:08.1:   bridge window [mem 0x80000000-0x904fffff]
+Dec 16 10:57:21.700555 unit2 kernel: pci 0000:00:08.1:   bridge window [mem 0x8800000000-0x887fffffff 64bit pref]
+Dec 16 10:57:21.700597 unit2 kernel: pci 0000:00:08.2: PCI bridge to [bus be]
+Dec 16 10:57:21.700639 unit2 kernel: pci 0000:00:08.2:   bridge window [mem 0xd0a00000-0xd0bfffff]
+Dec 16 10:57:21.700681 unit2 kernel: pci 0000:00:08.2:   bridge window [mem 0x9880200000-0x98802fffff 64bit pref]
+Dec 16 10:57:21.700724 unit2 kernel: pci 0000:00:08.3: PCI bridge to [bus bf]
+Dec 16 10:57:21.700764 unit2 kernel: pci 0000:00:08.3:   bridge window [mem 0xd0600000-0xd09fffff]
+Dec 16 10:57:21.700805 unit2 kernel: pci_bus 0000:00: resource 4 [io  0x0000-0x03af window]
+Dec 16 10:57:21.700843 unit2 kernel: pci_bus 0000:00: resource 5 [io  0x03e0-0x0cf7 window]
+Dec 16 10:57:21.700880 unit2 kernel: pci_bus 0000:00: resource 6 [io  0x03b0-0x03df window]
+Dec 16 10:57:21.700918 unit2 kernel: pci_bus 0000:00: resource 7 [io  0x0d00-0xffff window]
+Dec 16 10:57:21.700955 unit2 kernel: pci_bus 0000:00: resource 8 [mem 0x000a0000-0x000dffff window]
+Dec 16 10:57:21.700994 unit2 kernel: pci_bus 0000:00: resource 9 [mem 0x80000000-0xdfffffff window]
+Dec 16 10:57:21.701032 unit2 kernel: pci_bus 0000:00: resource 10 [mem 0xf0000000-0xfcffffff window]
+Dec 16 10:57:21.701073 unit2 kernel: pci_bus 0000:00: resource 11 [mem 0x2090000000-0x994fffffff window]
+Dec 16 10:57:21.701119 unit2 kernel: pci_bus 0000:01: resource 0 [io  0x9000-0xcfff]
+Dec 16 10:57:21.701163 unit2 kernel: pci_bus 0000:01: resource 1 [mem 0xac000000-0xc3ffffff]
+Dec 16 10:57:21.701206 unit2 kernel: pci_bus 0000:01: resource 2 [mem 0x6800000000-0x87ffffffff 64bit pref]
+Dec 16 10:57:21.701254 unit2 kernel: pci_bus 0000:31: resource 0 [io  0x5000-0x8fff]
+Dec 16 10:57:21.701297 unit2 kernel: pci_bus 0000:31: resource 1 [mem 0x94000000-0xabffffff]
+Dec 16 10:57:21.701337 unit2 kernel: pci_bus 0000:31: resource 2 [mem 0x4800000000-0x67ffffffff 64bit pref]
+Dec 16 10:57:21.701384 unit2 kernel: pci_bus 0000:61: resource 0 [io  0xf000-0xffff]
+Dec 16 10:57:21.701423 unit2 kernel: pci_bus 0000:61: resource 1 [mem 0xd0e00000-0xd0efffff]
+Dec 16 10:57:21.701468 unit2 kernel: pci_bus 0000:62: resource 0 [io  0xe000-0xefff]
+Dec 16 10:57:21.701509 unit2 kernel: pci_bus 0000:62: resource 1 [mem 0xd0d00000-0xd0dfffff]
+Dec 16 10:57:21.701553 unit2 kernel: pci_bus 0000:63: resource 1 [mem 0xd0200000-0xd04fffff]
+Dec 16 10:57:21.701598 unit2 kernel: pci_bus 0000:64: resource 1 [mem 0xd0c00000-0xd0cfffff]
+Dec 16 10:57:21.701645 unit2 kernel: pci_bus 0000:65: resource 0 [io  0x1000-0x2fff]
+Dec 16 10:57:21.701685 unit2 kernel: pci_bus 0000:65: resource 1 [mem 0xc4000000-0xd00fffff]
+Dec 16 10:57:21.701724 unit2 kernel: pci_bus 0000:65: resource 2 [mem 0x8880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.701772 unit2 kernel: pci_bus 0000:66: resource 0 [io  0x1000-0x2fff]
+Dec 16 10:57:21.701814 unit2 kernel: pci_bus 0000:66: resource 1 [mem 0xc4000000-0xd00fffff]
+Dec 16 10:57:21.701856 unit2 kernel: pci_bus 0000:66: resource 2 [mem 0x8880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.701904 unit2 kernel: pci_bus 0000:67: resource 2 [mem 0x9880000000-0x98800fffff 64bit pref]
+Dec 16 10:57:21.701953 unit2 kernel: pci_bus 0000:68: resource 0 [io  0x1000-0x1fff]
+Dec 16 10:57:21.701999 unit2 kernel: pci_bus 0000:68: resource 1 [mem 0xca000000-0xcfffffff]
+Dec 16 10:57:21.702043 unit2 kernel: pci_bus 0000:68: resource 2 [mem 0x9080000000-0x987fffffff 64bit pref]
+Dec 16 10:57:21.702090 unit2 kernel: pci_bus 0000:92: resource 1 [mem 0xd0000000-0xd00fffff]
+Dec 16 10:57:21.702140 unit2 kernel: pci_bus 0000:93: resource 0 [io  0x2000-0x2fff]
+Dec 16 10:57:21.702187 unit2 kernel: pci_bus 0000:93: resource 1 [mem 0xc4000000-0xc9ffffff]
+Dec 16 10:57:21.702232 unit2 kernel: pci_bus 0000:93: resource 2 [mem 0x8880000000-0x907fffffff 64bit pref]
+Dec 16 10:57:21.702279 unit2 kernel: pci_bus 0000:bd: resource 0 [io  0xd000-0xdfff]
+Dec 16 10:57:21.702319 unit2 kernel: pci_bus 0000:bd: resource 1 [mem 0x80000000-0x904fffff]
+Dec 16 10:57:21.702358 unit2 kernel: pci_bus 0000:bd: resource 2 [mem 0x8800000000-0x887fffffff 64bit pref]
+Dec 16 10:57:21.702404 unit2 kernel: pci_bus 0000:be: resource 1 [mem 0xd0a00000-0xd0bfffff]
+Dec 16 10:57:21.702444 unit2 kernel: pci_bus 0000:be: resource 2 [mem 0x9880200000-0x98802fffff 64bit pref]
+Dec 16 10:57:21.702489 unit2 kernel: pci_bus 0000:bf: resource 1 [mem 0xd0600000-0xd09fffff]
+Dec 16 10:57:21.702533 unit2 kernel: pci 0000:00:00.0: enhanced atomics disabled
+Dec 16 10:57:21.702577 unit2 kernel: pci 0000:bd:00.1: D0 power state depends on 0000:bd:00.0
+Dec 16 10:57:21.702580 unit2 kernel: PCI: CLS 64 bytes, default 64
+Dec 16 10:57:21.702622 unit2 kernel: pci 0000:00:00.2: AMD-Vi: IOMMU performance counters supported
+Dec 16 10:57:21.702626 unit2 kernel: Trying to unpack rootfs image as initramfs...
+Dec 16 10:57:21.702668 unit2 kernel: pci 0000:00:01.0: Adding to iommu group 0
+Dec 16 10:57:21.702711 unit2 kernel: pci 0000:00:01.1: Adding to iommu group 1
+Dec 16 10:57:21.702753 unit2 kernel: pci 0000:00:01.2: Adding to iommu group 2
+Dec 16 10:57:21.702796 unit2 kernel: pci 0000:00:02.0: Adding to iommu group 3
+Dec 16 10:57:21.702838 unit2 kernel: pci 0000:00:02.1: Adding to iommu group 4
+Dec 16 10:57:21.702882 unit2 kernel: pci 0000:00:02.2: Adding to iommu group 5
+Dec 16 10:57:21.702924 unit2 kernel: pci 0000:00:02.3: Adding to iommu group 6
+Dec 16 10:57:21.702966 unit2 kernel: pci 0000:00:02.5: Adding to iommu group 7
+Dec 16 10:57:21.703008 unit2 kernel: pci 0000:00:03.0: Adding to iommu group 8
+Dec 16 10:57:21.703050 unit2 kernel: pci 0000:00:03.2: Adding to iommu group 9
+Dec 16 10:57:21.703091 unit2 kernel: pci 0000:00:08.0: Adding to iommu group 10
+Dec 16 10:57:21.703133 unit2 kernel: pci 0000:00:08.1: Adding to iommu group 11
+Dec 16 10:57:21.703176 unit2 kernel: pci 0000:00:08.2: Adding to iommu group 12
+Dec 16 10:57:21.703218 unit2 kernel: pci 0000:00:08.3: Adding to iommu group 13
+Dec 16 10:57:21.703260 unit2 kernel: pci 0000:00:14.0: Adding to iommu group 14
+Dec 16 10:57:21.703301 unit2 kernel: pci 0000:00:14.3: Adding to iommu group 14
+Dec 16 10:57:21.703343 unit2 kernel: pci 0000:00:18.0: Adding to iommu group 15
+Dec 16 10:57:21.703385 unit2 kernel: pci 0000:00:18.1: Adding to iommu group 15
+Dec 16 10:57:21.703428 unit2 kernel: pci 0000:00:18.2: Adding to iommu group 15
+Dec 16 10:57:21.703470 unit2 kernel: pci 0000:00:18.3: Adding to iommu group 15
+Dec 16 10:57:21.703511 unit2 kernel: pci 0000:00:18.4: Adding to iommu group 15
+Dec 16 10:57:21.703554 unit2 kernel: pci 0000:00:18.5: Adding to iommu group 15
+Dec 16 10:57:21.703596 unit2 kernel: pci 0000:00:18.6: Adding to iommu group 15
+Dec 16 10:57:21.703639 unit2 kernel: pci 0000:00:18.7: Adding to iommu group 15
+Dec 16 10:57:21.703684 unit2 kernel: pci 0000:61:00.0: Adding to iommu group 16
+Dec 16 10:57:21.703727 unit2 kernel: pci 0000:62:00.0: Adding to iommu group 17
+Dec 16 10:57:21.703772 unit2 kernel: pci 0000:63:00.0: Adding to iommu group 18
+Dec 16 10:57:21.703817 unit2 kernel: pci 0000:64:00.0: Adding to iommu group 19
+Dec 16 10:57:21.703860 unit2 kernel: pci 0000:65:00.0: Adding to iommu group 20
+Dec 16 10:57:21.703907 unit2 kernel: pci 0000:66:00.0: Adding to iommu group 21
+Dec 16 10:57:21.703953 unit2 kernel: pci 0000:66:01.0: Adding to iommu group 22
+Dec 16 10:57:21.703998 unit2 kernel: pci 0000:66:02.0: Adding to iommu group 23
+Dec 16 10:57:21.704044 unit2 kernel: pci 0000:66:03.0: Adding to iommu group 24
+Dec 16 10:57:21.704092 unit2 kernel: pci 0000:67:00.0: Adding to iommu group 25
+Dec 16 10:57:21.704141 unit2 kernel: pci 0000:92:00.0: Adding to iommu group 26
+Dec 16 10:57:21.704191 unit2 kernel: pci 0000:bd:00.0: Adding to iommu group 27
+Dec 16 10:57:21.704235 unit2 kernel: pci 0000:bd:00.1: Adding to iommu group 28
+Dec 16 10:57:21.704279 unit2 kernel: pci 0000:bd:00.2: Adding to iommu group 29
+Dec 16 10:57:21.704322 unit2 kernel: pci 0000:bd:00.4: Adding to iommu group 30
+Dec 16 10:57:21.704365 unit2 kernel: pci 0000:bd:00.6: Adding to iommu group 31
+Dec 16 10:57:21.704408 unit2 kernel: pci 0000:bd:00.7: Adding to iommu group 32
+Dec 16 10:57:21.704452 unit2 kernel: pci 0000:be:00.0: Adding to iommu group 33
+Dec 16 10:57:21.704495 unit2 kernel: pci 0000:be:00.1: Adding to iommu group 34
+Dec 16 10:57:21.704539 unit2 kernel: pci 0000:bf:00.0: Adding to iommu group 35
+Dec 16 10:57:21.704584 unit2 kernel: pci 0000:bf:00.3: Adding to iommu group 36
+Dec 16 10:57:21.704628 unit2 kernel: pci 0000:bf:00.4: Adding to iommu group 37
+Dec 16 10:57:21.704672 unit2 kernel: pci 0000:bf:00.5: Adding to iommu group 38
+Dec 16 10:57:21.704716 unit2 kernel: pci 0000:bf:00.6: Adding to iommu group 39
+Dec 16 10:57:21.704719 unit2 kernel: AMD-Vi: Extended features (0x246577efa2254afa, 0x10): PPR NX GT [5] IA GA PC GA_vAPIC
+Dec 16 10:57:21.704722 unit2 kernel: AMD-Vi: Interrupt remapping enabled
+Dec 16 10:57:21.704725 unit2 kernel: AMD-Vi: Virtual APIC enabled
+Dec 16 10:57:21.704728 unit2 kernel: PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+Dec 16 10:57:21.704732 unit2 kernel: software IO TLB: mapped [mem 0x0000000059e7e000-0x000000005de7e000] (64MB)
+Dec 16 10:57:21.704735 unit2 kernel: LVT offset 0 assigned for vector 0x400
+Dec 16 10:57:21.704738 unit2 kernel: perf: AMD IBS detected (0x00081bff)
+Dec 16 10:57:21.704741 unit2 kernel: perf/amd_iommu: Detected AMD IOMMU #0 (2 banks, 4 counters/bank).
+Dec 16 10:57:21.704744 unit2 kernel: Initialise system trusted keyrings
+Dec 16 10:57:21.704746 unit2 kernel: Key type blacklist registered
+Dec 16 10:57:21.704750 unit2 kernel: workingset: timestamp_bits=36 (anon: 31) max_order=25 bucket_order=0 (anon: 0)
+Dec 16 10:57:21.704752 unit2 kernel: squashfs: version 4.0 (2009/01/31) Phillip Lougher
+Dec 16 10:57:21.704755 unit2 kernel: fuse: init (API version 7.46)
+Dec 16 10:57:21.704758 unit2 kernel: integrity: Platform Keyring initialized
+Dec 16 10:57:21.704760 unit2 kernel: integrity: Machine keyring initialized
+Dec 16 10:57:21.704763 unit2 kernel: Key type asymmetric registered
+Dec 16 10:57:21.704767 unit2 kernel: Asymmetric key parser 'x509' registered
+Dec 16 10:57:21.704769 unit2 kernel: Block layer SCSI generic (bsg) driver version 0.4 loaded (major 242)
+Dec 16 10:57:21.704773 unit2 kernel: io scheduler mq-deadline registered
+Dec 16 10:57:21.704777 unit2 kernel: ledtrig-cpu: registered to indicate activity on CPUs
+Dec 16 10:57:21.704818 unit2 kernel: pcieport 0000:00:01.1: PME: Signaling with IRQ 36
+Dec 16 10:57:21.704860 unit2 kernel: pcieport 0000:00:01.1: pciehp: Slot #0 AttnBtn- PwrCtrl- MRL- AttnInd- PwrInd- HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+Dec 16 10:57:21.704902 unit2 kernel: pcieport 0000:00:01.2: PME: Signaling with IRQ 37
+Dec 16 10:57:21.704943 unit2 kernel: pcieport 0000:00:01.2: pciehp: Slot #0 AttnBtn- PwrCtrl- MRL- AttnInd- PwrInd- HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+Dec 16 10:57:21.704985 unit2 kernel: pcieport 0000:00:02.1: PME: Signaling with IRQ 38
+Dec 16 10:57:21.705028 unit2 kernel: pcieport 0000:00:02.2: PME: Signaling with IRQ 39
+Dec 16 10:57:21.705070 unit2 kernel: pcieport 0000:00:02.3: PME: Signaling with IRQ 40
+Dec 16 10:57:21.705112 unit2 kernel: pcieport 0000:00:02.5: PME: Signaling with IRQ 41
+Dec 16 10:57:21.705154 unit2 kernel: pcieport 0000:00:03.2: PME: Signaling with IRQ 42
+Dec 16 10:57:21.705198 unit2 kernel: pcieport 0000:00:08.1: PME: Signaling with IRQ 43
+Dec 16 10:57:21.705239 unit2 kernel: pcieport 0000:00:08.2: PME: Signaling with IRQ 44
+Dec 16 10:57:21.705280 unit2 kernel: pcieport 0000:00:08.3: PME: Signaling with IRQ 45
+Dec 16 10:57:21.705326 unit2 kernel: pcieport 0000:66:01.0: pciehp: Slot #1 AttnBtn- PwrCtrl- MRL- AttnInd- PwrInd- HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+Dec 16 10:57:21.705371 unit2 kernel: pcieport 0000:66:03.0: pciehp: Slot #3 AttnBtn- PwrCtrl- MRL- AttnInd- PwrInd- HotPlug+ Surprise+ Interlock- NoCompl+ IbPresDis- LLActRep+
+Dec 16 10:57:21.705375 unit2 kernel: input: Power Button as /devices/platform/PNP0C0C:00/input/input0
+Dec 16 10:57:21.705379 unit2 kernel: ACPI: button: Power Button [PWRB]
+Dec 16 10:57:21.705382 unit2 kernel: Monitor-Mwait will be used to enter C-1 state
+Dec 16 10:57:21.705385 unit2 kernel: Estimated ratio of average max frequency by base frequency (times 1024): 1397
+Dec 16 10:57:21.705388 unit2 kernel: Serial: <redacted> driver, 32 ports, IRQ sharing enabled
+Dec 16 10:57:21.705437 unit2 kernel: tpm_crb_acpi MSFT0101:00: Disabling hwrng
+Dec 16 10:57:21.705441 unit2 kernel: loop: module loaded
+Dec 16 10:57:21.705445 unit2 kernel: ACPI: bus type drm_connector registered
+Dec 16 10:57:21.705448 unit2 kernel: tun: Universal TUN/TAP device driver, 1.6
+Dec 16 10:57:21.705451 unit2 kernel: PPP generic driver version 2.4.2
+Dec 16 10:57:21.705498 unit2 kernel: xhci_hcd 0000:92:00.0: xHCI Host Controller
+Dec 16 10:57:21.705546 unit2 kernel: xhci_hcd 0000:92:00.0: new USB bus registered, assigned bus number 1
+Dec 16 10:57:21.705593 unit2 kernel: xhci_hcd 0000:92:00.0: hcc params 0x20007fc1 hci version 0x120 quirks 0x0000000200009810
+Dec 16 10:57:21.705640 unit2 kernel: xhci_hcd 0000:92:00.0: xHCI Host Controller
+Dec 16 10:57:21.705690 unit2 kernel: xhci_hcd 0000:92:00.0: new USB bus registered, assigned bus number 2
+Dec 16 10:57:21.705739 unit2 kernel: xhci_hcd 0000:92:00.0: Host supports USB 3.2 Enhanced SuperSpeed
+Dec 16 10:57:21.705807 unit2 kernel: usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 16 10:57:21.705854 unit2 kernel: usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.705895 unit2 kernel: usb usb1: Product: xHCI Host Controller
+Dec 16 10:57:21.705936 unit2 kernel: usb usb1: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.705976 unit2 kernel: usb usb1: SerialNumber: <redacted>
+Dec 16 10:57:21.706035 unit2 kernel: hub 1-0:1.0: USB hub found
+Dec 16 10:57:21.706088 unit2 kernel: hub 1-0:1.0: 2 ports detected
+Dec 16 10:57:21.706147 unit2 kernel: usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 16 10:57:21.706192 unit2 kernel: usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.706232 unit2 kernel: usb usb2: Product: xHCI Host Controller
+Dec 16 10:57:21.706272 unit2 kernel: usb usb2: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.706313 unit2 kernel: usb usb2: SerialNumber: <redacted>
+Dec 16 10:57:21.706371 unit2 kernel: hub 2-0:1.0: USB hub found
+Dec 16 10:57:21.706424 unit2 kernel: hub 2-0:1.0: 2 ports detected
+Dec 16 10:57:21.706470 unit2 kernel: xhci_hcd 0000:bd:00.4: xHCI Host Controller
+Dec 16 10:57:21.706514 unit2 kernel: xhci_hcd 0000:bd:00.4: new USB bus registered, assigned bus number 3
+Dec 16 10:57:21.706558 unit2 kernel: xhci_hcd 0000:bd:00.4: hcc params 0x0118ffc5 hci version 0x120 quirks 0x0000000200000010
+Dec 16 10:57:21.706601 unit2 kernel: xhci_hcd 0000:bd:00.4: xHCI Host Controller
+Dec 16 10:57:21.706645 unit2 kernel: xhci_hcd 0000:bd:00.4: new USB bus registered, assigned bus number 4
+Dec 16 10:57:21.706689 unit2 kernel: xhci_hcd 0000:bd:00.4: Host supports USB 3.1 Enhanced SuperSpeed
+Dec 16 10:57:21.706741 unit2 kernel: usb usb3: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 16 10:57:21.706779 unit2 kernel: usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.706816 unit2 kernel: usb usb3: Product: xHCI Host Controller
+Dec 16 10:57:21.706853 unit2 kernel: usb usb3: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.706890 unit2 kernel: usb usb3: SerialNumber: <redacted>
+Dec 16 10:57:21.706943 unit2 kernel: hub 3-0:1.0: USB hub found
+Dec 16 10:57:21.706992 unit2 kernel: hub 3-0:1.0: 1 port detected
+Dec 16 10:57:21.707045 unit2 kernel: usb usb4: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 16 10:57:21.707094 unit2 kernel: usb usb4: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 16 10:57:21.707132 unit2 kernel: usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.707171 unit2 kernel: usb usb4: Product: xHCI Host Controller
+Dec 16 10:57:21.707208 unit2 kernel: usb usb4: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.707245 unit2 kernel: usb usb4: SerialNumber: <redacted>
+Dec 16 10:57:21.707301 unit2 kernel: hub 4-0:1.0: USB hub found
+Dec 16 10:57:21.707348 unit2 kernel: hub 4-0:1.0: 1 port detected
+Dec 16 10:57:21.707395 unit2 kernel: xhci_hcd 0000:bf:00.0: xHCI Host Controller
+Dec 16 10:57:21.707440 unit2 kernel: xhci_hcd 0000:bf:00.0: new USB bus registered, assigned bus number 5
+Dec 16 10:57:21.707485 unit2 kernel: xhci_hcd 0000:bf:00.0: hcc params 0x0128ffc5 hci version 0x120 quirks 0x0000000200000010
+Dec 16 10:57:21.707530 unit2 kernel: xhci_hcd 0000:bf:00.0: xHCI Host Controller
+Dec 16 10:57:21.707573 unit2 kernel: xhci_hcd 0000:bf:00.0: new USB bus registered, assigned bus number 6
+Dec 16 10:57:21.707617 unit2 kernel: xhci_hcd 0000:bf:00.0: Host supports USB 3.1 Enhanced SuperSpeed
+Dec 16 10:57:21.707670 unit2 kernel: usb usb5: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 16 10:57:21.707709 unit2 kernel: usb usb5: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.707745 unit2 kernel: usb usb5: Product: xHCI Host Controller
+Dec 16 10:57:21.707781 unit2 kernel: usb usb5: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.707817 unit2 kernel: usb usb5: SerialNumber: <redacted>
+Dec 16 10:57:21.707871 unit2 kernel: hub 5-0:1.0: USB hub found
+Dec 16 10:57:21.707919 unit2 kernel: hub 5-0:1.0: 5 ports detected
+Dec 16 10:57:21.707973 unit2 kernel: usb usb6: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 16 10:57:21.708022 unit2 kernel: usb usb6: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 16 10:57:21.708060 unit2 kernel: usb usb6: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.708096 unit2 kernel: usb usb6: Product: xHCI Host Controller
+Dec 16 10:57:21.708132 unit2 kernel: usb usb6: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.708170 unit2 kernel: usb usb6: SerialNumber: <redacted>
+Dec 16 10:57:21.708224 unit2 kernel: hub 6-0:1.0: USB hub found
+Dec 16 10:57:21.708272 unit2 kernel: hub 6-0:1.0: 2 ports detected
+Dec 16 10:57:21.708317 unit2 kernel: xhci_hcd 0000:bf:00.3: xHCI Host Controller
+Dec 16 10:57:21.708362 unit2 kernel: xhci_hcd 0000:bf:00.3: new USB bus registered, assigned bus number 7
+Dec 16 10:57:21.708407 unit2 kernel: xhci_hcd 0000:bf:00.3: hcc params 0x0118ffc5 hci version 0x120 quirks 0x0000000200000010
+Dec 16 10:57:21.708451 unit2 kernel: xhci_hcd 0000:bf:00.3: xHCI Host Controller
+Dec 16 10:57:21.708494 unit2 kernel: xhci_hcd 0000:bf:00.3: new USB bus registered, assigned bus number 8
+Dec 16 10:57:21.708538 unit2 kernel: xhci_hcd 0000:bf:00.3: Host supports USB 3.1 Enhanced SuperSpeed
+Dec 16 10:57:21.708593 unit2 kernel: usb usb7: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 16 10:57:21.708632 unit2 kernel: usb usb7: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.708668 unit2 kernel: usb usb7: Product: xHCI Host Controller
+Dec 16 10:57:21.708705 unit2 kernel: usb usb7: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.708741 unit2 kernel: usb usb7: SerialNumber: <redacted>
+Dec 16 10:57:21.708797 unit2 kernel: hub 7-0:1.0: USB hub found
+Dec 16 10:57:21.708845 unit2 kernel: hub 7-0:1.0: 1 port detected
+Dec 16 10:57:21.708899 unit2 kernel: usb usb8: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 16 10:57:21.708948 unit2 kernel: usb usb8: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 16 10:57:21.708986 unit2 kernel: usb usb8: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.709023 unit2 kernel: usb usb8: Product: xHCI Host Controller
+Dec 16 10:57:21.709059 unit2 kernel: usb usb8: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.709096 unit2 kernel: usb usb8: SerialNumber: <redacted>
+Dec 16 10:57:21.709150 unit2 kernel: hub 8-0:1.0: USB hub found
+Dec 16 10:57:21.709200 unit2 kernel: hub 8-0:1.0: 1 port detected
+Dec 16 10:57:21.709245 unit2 kernel: xhci_hcd 0000:bf:00.4: xHCI Host Controller
+Dec 16 10:57:21.709290 unit2 kernel: xhci_hcd 0000:bf:00.4: new USB bus registered, assigned bus number 9
+Dec 16 10:57:21.709335 unit2 kernel: xhci_hcd 0000:bf:00.4: hcc params 0x0118ffc5 hci version 0x120 quirks 0x0000000200000010
+Dec 16 10:57:21.709379 unit2 kernel: xhci_hcd 0000:bf:00.4: xHCI Host Controller
+Dec 16 10:57:21.709424 unit2 kernel: xhci_hcd 0000:bf:00.4: new USB bus registered, assigned bus number 10
+Dec 16 10:57:21.709468 unit2 kernel: xhci_hcd 0000:bf:00.4: Host supports USB 3.1 Enhanced SuperSpeed
+Dec 16 10:57:21.709522 unit2 kernel: usb usb9: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 7.03
+Dec 16 10:57:21.709562 unit2 kernel: usb usb9: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.709600 unit2 kernel: usb usb9: Product: xHCI Host Controller
+Dec 16 10:57:21.709636 unit2 kernel: usb usb9: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.709672 unit2 kernel: usb usb9: SerialNumber: <redacted>
+Dec 16 10:57:21.709724 unit2 kernel: hub 9-0:1.0: USB hub found
+Dec 16 10:57:21.709772 unit2 kernel: hub 9-0:1.0: 1 port detected
+Dec 16 10:57:21.709825 unit2 kernel: usb usb10: We don't know the algorithms for LPM for this host, disabling LPM.
+Dec 16 10:57:21.709873 unit2 kernel: usb usb10: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 7.03
+Dec 16 10:57:21.709912 unit2 kernel: usb usb10: New USB device strings: Mfr=3, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.709949 unit2 kernel: usb usb10: Product: xHCI Host Controller
+Dec 16 10:57:21.709984 unit2 kernel: usb usb10: Manufacturer: Linux 7.3.0-1004-oem xhci-hcd
+Dec 16 10:57:21.710021 unit2 kernel: usb usb10: SerialNumber: <redacted>
+Dec 16 10:57:21.710075 unit2 kernel: hub 10-0:1.0: USB hub found
+Dec 16 10:57:21.710122 unit2 kernel: hub 10-0:1.0: 1 port detected
+Dec 16 10:57:21.710126 unit2 kernel: i8042: PNP: PS/2 Controller [PNP0303:PS2K] at 0x60,0x64 irq 1
+Dec 16 10:57:21.710129 unit2 kernel: i8042: PNP: PS/2 appears to have AUX port disabled, if this is incorrect please boot with i8042.nopnp
+Dec 16 10:57:21.710132 unit2 kernel: serio: i8042 KBD port at 0x60,0x64 irq 1
+Dec 16 10:57:21.710135 unit2 kernel: mousedev: PS/2 mouse device common for all mice
+Dec 16 10:57:21.710187 unit2 kernel: rtc_cmos PNP0B00:00: RTC can wake from S4
+Dec 16 10:57:21.710230 unit2 kernel: rtc_cmos PNP0B00:00: registered as rtc0
+Dec 16 10:57:21.710272 unit2 kernel: rtc_cmos PNP0B00:00: setting system clock to 2026-12-16T10:57:21 UTC (1797418641)
+Dec 16 10:57:21.710315 unit2 kernel: rtc_cmos PNP0B00:00: alarms up to one month, y3k, 114 bytes nvram
+Dec 16 10:57:21.710318 unit2 kernel: i2c_dev: i2c /dev entries driver
+Dec 16 10:57:21.710322 unit2 kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Dec 16 10:57:21.710325 unit2 kernel: device-mapper: uevent: version 1.0.3
+Dec 16 10:57:21.710327 unit2 kernel: device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+Dec 16 10:57:21.710378 unit2 kernel: simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+Dec 16 10:57:21.710381 unit2 kernel: [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+Dec 16 10:57:21.710384 unit2 kernel: Console: switching to colour frame buffer device 100x37
+Dec 16 10:57:21.710430 unit2 kernel: simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+Dec 16 10:57:21.710434 unit2 kernel: drop_monitor: Initializing network drop monitor service
+Dec 16 10:57:21.710437 unit2 kernel: NET: Registered PF_INET6 protocol family
+Dec 16 10:57:21.710439 unit2 kernel: Segment Routing with IPv6
+Dec 16 10:57:21.710442 unit2 kernel: In-situ OAM (IOAM) with IPv6
+Dec 16 10:57:21.710445 unit2 kernel: NET: Registered PF_PACKET protocol family
+Dec 16 10:57:21.710448 unit2 kernel: Key type dns_resolver registered
+Dec 16 10:57:21.710451 unit2 kernel: input: AT Raw Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+Dec 16 10:57:21.710453 unit2 kernel: x86/amd: Previous system reset reason [0x00080800]: software wrote 0x6 to reset control register 0xCF9
+Dec 16 10:57:21.710457 unit2 kernel: AGESA: AGESA!V9 StrixHaloPI-FP11 1.0.0.2b
+Dec 16 10:57:21.710460 unit2 kernel: microcode: Current revision: 0x0b700037
+Dec 16 10:57:21.710463 unit2 kernel: microcode: Updated early from: 0x0b700037
+Dec 16 10:57:21.710466 unit2 kernel: resctrl: L3 allocation detected
+Dec 16 10:57:21.710469 unit2 kernel: resctrl: MB allocation detected
+Dec 16 10:57:21.710472 unit2 kernel: resctrl: SMBA allocation detected
+Dec 16 10:57:21.710474 unit2 kernel: resctrl: L3 monitoring detected
+Dec 16 10:57:21.710477 unit2 kernel: IPI shorthand broadcast: enabled
+Dec 16 10:57:21.710479 unit2 kernel: sched_clock: Marking stable (512001017, 1446188)->(518784676, -5337471)
+Dec 16 10:57:21.710482 unit2 kernel: registered taskstats version 1
+Dec 16 10:57:21.710485 unit2 kernel: Loading compiled-in X.509 certificates
+Dec 16 10:57:21.710489 unit2 kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 41e39babebe45af837a02ca7510387b4e275a668'
+Dec 16 10:57:21.710492 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+Dec 16 10:57:21.710495 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+Dec 16 10:57:21.710497 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+Dec 16 10:57:21.710500 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+Dec 16 10:57:21.710503 unit2 kernel: blacklist: Loading compiled-in revocation X.509 certificates
+Dec 16 10:57:21.710506 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+Dec 16 10:57:21.710509 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+Dec 16 10:57:21.710512 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+Dec 16 10:57:21.710515 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+Dec 16 10:57:21.710518 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+Dec 16 10:57:21.710520 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+Dec 16 10:57:21.710523 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+Dec 16 10:57:21.710526 unit2 kernel: Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+Dec 16 10:57:21.710528 unit2 kernel: Demotion targets for Node 0: null
+Dec 16 10:57:21.710535 unit2 kernel: Key type .fscrypt registered
+Dec 16 10:57:21.710538 unit2 kernel: Key type fscrypt-provisioning registered
+Dec 16 10:57:21.710541 unit2 kernel: Key type big_key registered
+Dec 16 10:57:21.710543 unit2 kernel: Key type trusted registered
+Dec 16 10:57:21.710547 unit2 kernel: Key type encrypted registered
+Dec 16 10:57:21.710549 unit2 kernel: AppArmor: AppArmor sha256 policy hashing enabled
+Dec 16 10:57:21.710552 unit2 kernel: Loading compiled-in module X.509 certificates
+Dec 16 10:57:21.710555 unit2 kernel: Loaded X.509 cert 'Build time autogenerated kernel key: 41e39babebe45af837a02ca7510387b4e275a668'
+Dec 16 10:57:21.710558 unit2 kernel: ima: Allocated hash algorithm: sha256
+Dec 16 10:57:21.710560 unit2 kernel: evm: Initialising EVM extended attributes:
+Dec 16 10:57:21.710563 unit2 kernel: evm: security.selinux
+Dec 16 10:57:21.710565 unit2 kernel: evm: security.SMACK64
+Dec 16 10:57:21.710568 unit2 kernel: audit: type=1807 audit(1797418641.541:2): action=measure func=KEXEC_KERNEL_CHECK res=1
+Dec 16 10:57:21.710571 unit2 kernel: evm: security.SMACK64EXEC
+Dec 16 10:57:21.710574 unit2 kernel: evm: security.SMACK64TRANSMUTE
+Dec 16 10:57:21.710577 unit2 kernel: evm: security.SMACK64MMAP
+Dec 16 10:57:21.710580 unit2 kernel: evm: security.apparmor
+Dec 16 10:57:21.710583 unit2 kernel: evm: security.ima
+Dec 16 10:57:21.710586 unit2 kernel: audit: type=1807 audit(1797418641.541:3): action=measure func=CRITICAL_DATA label=ima_policy res=1
+Dec 16 10:57:21.710589 unit2 kernel: evm: security.capability
+Dec 16 10:57:21.710592 unit2 kernel: evm: HMAC attrs: 0x1
+Dec 16 10:57:21.710594 unit2 kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 16 10:57:21.710597 unit2 kernel: audit: type=1807 audit(1797418641.541:4): action=measure func=MODULE_CHECK res=1
+Dec 16 10:57:21.710600 unit2 kernel: integrity: Loaded X.509 cert 'MINISFORUM OWN CA: 815a459eeaeb7a9e42fabf9897858520'
+Dec 16 10:57:21.710603 unit2 kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 16 10:57:21.710605 unit2 kernel: integrity: Loaded X.509 cert 'Microsoft UEFI CA 2023: 81aa6b3244c935bce0d6628af39827421e32497d'
+Dec 16 10:57:21.710608 unit2 kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 16 10:57:21.710611 unit2 kernel: integrity: Loaded X.509 cert 'Microsoft Corporation: Windows UEFI CA 2023: aefc5fbbbe055d8f8daa585473499417ab5a5272'
+Dec 16 10:57:21.710613 unit2 kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 16 10:57:21.710616 unit2 kernel: integrity: Loaded X.509 cert 'Microsoft Corporation UEFI CA 2011: 13adbf4309bd82709c8cd54f316ed522988a1bd4'
+Dec 16 10:57:21.710618 unit2 kernel: integrity: Loading X.509 certificate: UEFI:db
+Dec 16 10:57:21.710622 unit2 kernel: integrity: Loaded X.509 cert 'Microsoft Windows Production PCA 2011: a92902398e16c49778cd90f99e4f9ae17c55af53'
+Dec 16 10:57:21.710624 unit2 kernel: integrity: Loading X.509 certificate: UEFI:MokListRT (MOKvar table)
+Dec 16 10:57:21.710627 unit2 kernel: integrity: Loaded X.509 cert 'Canonical Ltd. Master Certificate Authority: ad91990bc22ab1f517048c23b6655a268e345a63'
+Dec 16 10:57:21.710630 unit2 kernel: integrity: Loading X.509 certificate: UEFI:MokListRT (MOKvar table)
+Dec 16 10:57:21.710632 unit2 kernel: integrity: Loaded X.509 cert 'unit1 Secure Boot Module Signature key: 60a47c4d129b9a5e1efbe810567c9451b5035a7e'
+Dec 16 10:57:21.710635 unit2 kernel: PM:   Magic number: 6:741:982
+Dec 16 10:57:21.710685 unit2 kernel: memory memory29: hash matches
+Dec 16 10:57:21.710689 unit2 kernel: RAS: Correctable Errors collector initialized.
+Dec 16 10:57:21.710692 unit2 kernel: Freeing initrd memory: 61836K
+Dec 16 10:57:21.710694 unit2 kernel: Lockdown: swapper/0: hibernation is restricted; see man kernel_lockdown.7
+Dec 16 10:57:21.710697 unit2 kernel: clk: Disabling unused clocks
+Dec 16 10:57:21.710700 unit2 kernel: PM: genpd: Disabling unused power domains
+Dec 16 10:57:21.710702 unit2 kernel: Freeing unused decrypted memory: 2028K
+Dec 16 10:57:21.710705 unit2 kernel: Freeing unused kernel image (initmem) memory: 5476K
+Dec 16 10:57:21.710707 unit2 kernel: Write protecting the kernel read-only data: 43008k
+Dec 16 10:57:21.710710 unit2 kernel: Freeing unused kernel image (text/rodata gap) memory: 136K
+Dec 16 10:57:21.710713 unit2 kernel: Freeing unused kernel image (rodata/data gap) memory: 604K
+Dec 16 10:57:21.710716 unit2 kernel: x86/mm: Checked W+X mappings: passed, no W+X pages found.
+Dec 16 10:57:21.710718 unit2 kernel: Run /init as init process
+Dec 16 10:57:21.710721 unit2 kernel:   with arguments:
+Dec 16 10:57:21.710724 unit2 kernel:     /init
+Dec 16 10:57:21.710726 unit2 kernel:   with environment:
+Dec 16 10:57:21.710729 unit2 kernel:     HOME=/
+Dec 16 10:57:21.710731 unit2 kernel:     TERM=linux
+Dec 16 10:57:21.728162 unit2 kernel: usb 3-1: new high-speed USB device number 2 using xhci_hcd
+Dec 16 10:57:21.728209 unit2 kernel: usb 5-4: new high-speed USB device number 2 using xhci_hcd
+Dec 16 10:57:21.854176 unit2 kernel: usb 5-4: New USB device found, idVendor=0e8d, idProduct=7925, bcdDevice= 1.00
+Dec 16 10:57:21.855172 unit2 kernel: usb 3-1: New USB device found, idVendor=05e3, idProduct=0610, bcdDevice=94.06
+Dec 16 10:57:21.856162 unit2 kernel: usb 5-4: New USB device strings: Mfr=5, Product=6, SerialNumber=<redacted>
+Dec 16 10:57:21.856188 unit2 kernel: usb 5-4: Product: Wireless_Device
+Dec 16 10:57:21.856204 unit2 kernel: usb 5-4: Manufacturer: MediaTek Inc.
+Dec 16 10:57:21.856216 unit2 kernel: usb 5-4: SerialNumber: <redacted>
+Dec 16 10:57:21.859160 unit2 kernel: usb 3-1: New USB device strings: Mfr=1, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.859258 unit2 kernel: usb 3-1: Product: USB2.1 Hub
+Dec 16 10:57:21.859305 unit2 kernel: usb 3-1: Manufacturer: GenesysLogic
+Dec 16 10:57:21.892166 unit2 kernel: ccp 0000:bd:00.2: enabling device (0000 -> 0002)
+Dec 16 10:57:21.893160 unit2 kernel: hid: raw HID events driver (C) Jiri Kosina
+Dec 16 10:57:21.893168 unit2 kernel: ccp 0000:bd:00.2: tee enabled
+Dec 16 10:57:21.895194 unit2 kernel: ccp 0000:bd:00.2: psp enabled
+Dec 16 10:57:21.901158 unit2 kernel: hub 3-1:1.0: USB hub found
+Dec 16 10:57:21.901287 unit2 kernel: hub 3-1:1.0: 4 ports detected
+Dec 16 10:57:21.905159 unit2 kernel: ACPI: bus type thunderbolt registered
+Dec 16 10:57:21.905171 unit2 kernel: ACPI: video: Video Device [VGA] (multi-head: yes  rom: no  post: no)
+Dec 16 10:57:21.905176 unit2 kernel: thunderbolt 0000:67:00.0: enabling device (0000 -> 0002)
+Dec 16 10:57:21.905270 unit2 kernel: thunderbolt 0000:67:00.0: IOMMU DMA protection is disabled
+Dec 16 10:57:21.905331 unit2 kernel: thunderbolt 0000:67:00.0: total paths: 12
+Dec 16 10:57:21.905407 unit2 kernel: input: Video Bus as /devices/pci0000:00/0000:00:08.1/acpi.video_bus.0/input/input2
+Dec 16 10:57:21.908161 unit2 kernel: pcie_mp2_amd 0000:bd:00.7: enabling device (0000 -> 0002)
+Dec 16 10:57:21.910157 unit2 kernel: Key type psk registered
+Dec 16 10:57:21.921159 unit2 kernel: nvme 0000:64:00.0: platform quirk: setting simple suspend
+Dec 16 10:57:21.921237 unit2 kernel: nvme nvme0: pci function 0000:64:00.0
+Dec 16 10:57:21.922166 unit2 kernel: r8169 0000:61:00.0 eth0: RTL8127A, xx:xx:xx:xx:xx:xx, XID 6c9, IRQ 68
+Dec 16 10:57:21.922228 unit2 kernel: r8169 0000:61:00.0 eth0: jumbo features [frames: 16362 bytes, tx checksumming: ko]
+Dec 16 10:57:21.929167 unit2 kernel: r8169 0000:62:00.0 eth1: RTL8127A, xx:xx:xx:xx:xx:xx, XID 6c9, IRQ 72
+Dec 16 10:57:21.929237 unit2 kernel: r8169 0000:62:00.0 eth1: jumbo features [frames: 16362 bytes, tx checksumming: ko]
+Dec 16 10:57:21.932157 unit2 kernel: nvme nvme0: passthrough uses implicit buffer lengths
+Dec 16 10:57:21.933157 unit2 kernel: nvme nvme0: allocated 64 MiB host memory buffer (1 segment).
+Dec 16 10:57:21.958165 unit2 kernel: nvme nvme0: 16/0/0 default/read/poll queues
+Dec 16 10:57:21.960161 unit2 kernel:  nvme0n1: p1 p2 p3
+Dec 16 10:57:21.961161 unit2 kernel: r8169 0000:61:00.0 enp97s0: renamed from eth0
+Dec 16 10:57:21.961250 unit2 kernel: r8169 0000:62:00.0 enp98s0: renamed from eth1
+Dec 16 10:57:21.968163 unit2 kernel: usb 4-1: new SuperSpeed Plus Gen 2x1 USB device number 2 using xhci_hcd
+Dec 16 10:57:21.981182 unit2 kernel: usb 4-1: New USB device found, idVendor=05e3, idProduct=0625, bcdDevice=94.06
+Dec 16 10:57:21.983176 unit2 kernel: usb 4-1: New USB device strings: Mfr=1, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:21.983251 unit2 kernel: usb 4-1: Product: USB3.2 Hub
+Dec 16 10:57:21.983296 unit2 kernel: usb 4-1: Manufacturer: GenesysLogic
+Dec 16 10:57:21.988158 unit2 kernel: Realtek Internal NBASE-T PHY r8169-0-6200:00: attached PHY driver (mii_bus:phy_addr=r8169-0-6200:00, irq=MAC)
+Dec 16 10:57:22.013180 unit2 kernel: hub 4-1:1.0: USB hub found
+Dec 16 10:57:22.013389 unit2 kernel: hub 4-1:1.0: 4 ports detected
+Dec 16 10:57:22.015175 unit2 kernel: thunderbolt 0000:67:00.0: host router reset successful
+Dec 16 10:57:22.015395 unit2 kernel: thunderbolt 0000:67:00.0: allocating TX ring 0 of size 10
+Dec 16 10:57:22.016176 unit2 kernel: thunderbolt 0000:67:00.0: allocating RX ring 0 of size 10
+Dec 16 10:57:22.016385 unit2 kernel: thunderbolt 0000:67:00.0: control channel created
+Dec 16 10:57:22.016564 unit2 kernel: thunderbolt 0000:67:00.0: using software connection manager
+Dec 16 10:57:22.028231 unit2 kernel: thunderbolt 0000:67:00.0: created link from 0000:66:01.0
+Dec 16 10:57:22.040204 unit2 kernel: thunderbolt 0000:67:00.0: created link from 0000:66:03.0
+Dec 16 10:57:22.040669 unit2 kernel: thunderbolt 0000:67:00.0: NHI initialized, starting thunderbolt
+Dec 16 10:57:22.040824 unit2 kernel: thunderbolt 0000:67:00.0: control channel starting...
+Dec 16 10:57:22.040978 unit2 kernel: thunderbolt 0000:67:00.0: starting TX ring 0
+Dec 16 10:57:22.041113 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 10:57:22.041257 unit2 kernel: thunderbolt 0000:67:00.0: starting RX ring 0
+Dec 16 10:57:22.041398 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+Dec 16 10:57:22.041531 unit2 kernel: thunderbolt 0000:67:00.0: security level set to user
+Dec 16 10:57:22.042162 unit2 kernel: thunderbolt 0000:67:00.0: current switch config:
+Dec 16 10:57:22.042234 unit2 kernel: thunderbolt 0000:67:00.0:  USB4 Switch: 8087:5781 (Revision: 132, TB Version: 64)
+Dec 16 10:57:22.042289 unit2 kernel: thunderbolt 0000:67:00.0:   Max Port Number: 23
+Dec 16 10:57:22.042343 unit2 kernel: thunderbolt 0000:67:00.0:   Config:
+Dec 16 10:57:22.042396 unit2 kernel: thunderbolt 0000:67:00.0:    Upstream Port Number: 15 Depth: 0 Route String: 0x0 Enabled: 0, PlugEventsDelay: 10ms
+Dec 16 10:57:22.042449 unit2 kernel: thunderbolt 0000:67:00.0:    unknown1: 0x0 unknown4: 0x0
+Dec 16 10:57:22.043159 unit2 kernel: thunderbolt 0000:67:00.0: initializing Switch at 0x0 (depth: 0, up port: 15)
+Dec 16 10:57:22.044168 unit2 kernel: thunderbolt 0000:67:00.0: 0: credit allocation parameters:
+Dec 16 10:57:22.044223 unit2 kernel: thunderbolt 0000:67:00.0: 0:  USB3: 20
+Dec 16 10:57:22.044275 unit2 kernel: thunderbolt 0000:67:00.0: 0:  DP AUX: 1
+Dec 16 10:57:22.044326 unit2 kernel: thunderbolt 0000:67:00.0: 0:  DP main: 6
+Dec 16 10:57:22.044378 unit2 kernel: thunderbolt 0000:67:00.0: 0:  PCIe: 80
+Dec 16 10:57:22.044430 unit2 kernel: thunderbolt 0000:67:00.0: 0:  DMA: 40
+Dec 16 10:57:22.044481 unit2 kernel: thunderbolt 0000:67:00.0: 0: DROM version: 3
+Dec 16 10:57:22.044532 unit2 kernel: thunderbolt 0000:67:00.0: 0: uid: 0x483b96000000ecbe
+Dec 16 10:57:22.044585 unit2 kernel: thunderbolt 0000:67:00.0:  Port 1: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.044637 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.044690 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 4
+Dec 16 10:57:22.044741 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.044793 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+Dec 16 10:57:22.044844 unit2 kernel: thunderbolt 0000:67:00.0:  Port 2: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.044895 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.044947 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 0
+Dec 16 10:57:22.044998 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.045048 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+Dec 16 10:57:22.046163 unit2 kernel: thunderbolt 0000:67:00.0:  Port 3: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.046216 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.046267 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 4
+Dec 16 10:57:22.046318 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.046370 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+Dec 16 10:57:22.046424 unit2 kernel: thunderbolt 0000:67:00.0:  Port 4: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.046476 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.046527 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 0
+Dec 16 10:57:22.046578 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.046630 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+Dec 16 10:57:22.046680 unit2 kernel: thunderbolt 0000:67:00.0:  Port 5: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.046731 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.046782 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 4
+Dec 16 10:57:22.046833 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.046883 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+Dec 16 10:57:22.046934 unit2 kernel: thunderbolt 0000:67:00.0:  Port 6: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.046986 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.047037 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 0
+Dec 16 10:57:22.047087 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.047138 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+Dec 16 10:57:22.047192 unit2 kernel: thunderbolt 0000:67:00.0:  Port 7: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.047243 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.047295 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 4
+Dec 16 10:57:22.047344 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.047395 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+Dec 16 10:57:22.047445 unit2 kernel: thunderbolt 0000:67:00.0:  Port 8: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.047496 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+Dec 16 10:57:22.047547 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 0
+Dec 16 10:57:22.047598 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+Dec 16 10:57:22.047648 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+Dec 16 10:57:22.047698 unit2 kernel: thunderbolt 0000:67:00.0:  Port 9: 0:5780 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+Dec 16 10:57:22.047750 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.047801 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.047851 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+Dec 16 10:57:22.047902 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.047953 unit2 kernel: thunderbolt 0000:67:00.0:  Port 10: 0:5780 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+Dec 16 10:57:22.048004 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.048055 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.048105 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+Dec 16 10:57:22.048156 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.048209 unit2 kernel: thunderbolt 0000:67:00.0:  Port 11: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0102))
+Dec 16 10:57:22.048261 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+Dec 16 10:57:22.048312 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.048362 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.048413 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.048463 unit2 kernel: thunderbolt 0000:67:00.0:  Port 12: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0102))
+Dec 16 10:57:22.048516 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+Dec 16 10:57:22.048566 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.048617 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.048668 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.048718 unit2 kernel: thunderbolt 0000:67:00.0:  Port 13: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+Dec 16 10:57:22.048768 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+Dec 16 10:57:22.048819 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.048869 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x100000d
+Dec 16 10:57:22.048920 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 16/0
+Dec 16 10:57:22.048994 unit2 kernel: thunderbolt 0000:67:00.0:  Port 14: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+Dec 16 10:57:22.049052 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+Dec 16 10:57:22.049103 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.049184 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x100000d
+Dec 16 10:57:22.049256 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 16/0
+Dec 16 10:57:22.049333 unit2 kernel: thunderbolt 0000:67:00.0:  Port 15: 0:5780 (Revision: 0, TB Version: 1, Type: NHI (0x2))
+Dec 16 10:57:22.049408 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 11/11
+Dec 16 10:57:22.049482 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 4
+Dec 16 10:57:22.049551 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x41c00000
+Dec 16 10:57:22.049626 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 28/0
+Dec 16 10:57:22.049697 unit2 kernel: thunderbolt 0000:67:00.0: 0:16: disabled by eeprom
+Dec 16 10:57:22.049768 unit2 kernel: thunderbolt 0000:67:00.0:  Port 17: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.049839 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.049894 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.049947 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+Dec 16 10:57:22.050016 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.050069 unit2 kernel: thunderbolt 0000:67:00.0:  Port 18: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.050126 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.050194 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.050254 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+Dec 16 10:57:22.050316 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.050389 unit2 kernel: thunderbolt 0000:67:00.0:  Port 19: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0102))
+Dec 16 10:57:22.050449 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+Dec 16 10:57:22.050503 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 2
+Dec 16 10:57:22.050563 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.050623 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.050675 unit2 kernel: thunderbolt 0000:67:00.0:  Port 20: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.050740 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.050799 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 1
+Dec 16 10:57:22.050851 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.050919 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.050975 unit2 kernel: thunderbolt 0000:67:00.0:  Port 21: 0:5780 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+Dec 16 10:57:22.051027 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.051088 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 1
+Dec 16 10:57:22.051159 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.051221 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.051288 unit2 kernel: thunderbolt 0000:67:00.0:  Port 22: 0:5780 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+Dec 16 10:57:22.051344 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.051398 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 1
+Dec 16 10:57:22.051460 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.051512 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.051571 unit2 kernel: thunderbolt 0000:67:00.0:  Port 23: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+Dec 16 10:57:22.051624 unit2 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.051675 unit2 kernel: thunderbolt 0000:67:00.0:   Max counters: 1
+Dec 16 10:57:22.051737 unit2 kernel: thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+Dec 16 10:57:22.051793 unit2 kernel: thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+Dec 16 10:57:22.051844 unit2 kernel: thunderbolt 0000:67:00.0: 0: running quirk_usb3_maximum_bandwidth [thunderbolt]
+Dec 16 10:57:22.051901 unit2 kernel: thunderbolt 0000:67:00.0: 0:21: USB3 maximum bandwidth limited to 16376 Mb/s
+Dec 16 10:57:22.051956 unit2 kernel: thunderbolt 0000:67:00.0: 0:22: USB3 maximum bandwidth limited to 16376 Mb/s
+Dec 16 10:57:22.052008 unit2 kernel: thunderbolt 0000:67:00.0: 0: running quirk_block_rpm_in_redrive [thunderbolt]
+Dec 16 10:57:22.052066 unit2 kernel: thunderbolt 0000:67:00.0: 0: preventing runtime PM in DP redrive mode
+Dec 16 10:57:22.052118 unit2 kernel: thunderbolt 0000:67:00.0: 0: linked ports 1 <-> 2
+Dec 16 10:57:22.052171 unit2 kernel: thunderbolt 0000:67:00.0: 0: linked ports 3 <-> 4
+Dec 16 10:57:22.052222 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+Dec 16 10:57:22.052273 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+Dec 16 10:57:22.052325 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+Dec 16 10:57:22.052375 unit2 kernel: thunderbolt 0000:67:00.0: 0: NVM version 61.83
+Dec 16 10:57:22.052426 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: mode change off -> uni-directional, LowRes requested
+Dec 16 10:57:22.052477 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: mode set to: uni-directional, LowRes
+Dec 16 10:57:22.052529 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN resource available
+Dec 16 10:57:22.052579 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: DP IN resource available
+Dec 16 10:57:22.052630 unit2 kernel: thunderbolt 0000:bf:00.5: IOMMU DMA protection is disabled
+Dec 16 10:57:22.052685 unit2 kernel: thunderbolt 0000:bf:00.5: total paths: 3
+Dec 16 10:57:22.052734 unit2 kernel: thunderbolt 0000:bf:00.5: allocating TX ring 0 of size 10
+Dec 16 10:57:22.052781 unit2 kernel: thunderbolt 0000:bf:00.5: allocating RX ring 0 of size 10
+Dec 16 10:57:22.052831 unit2 kernel: thunderbolt 0000:bf:00.5: control channel created
+Dec 16 10:57:22.052878 unit2 kernel: thunderbolt 0000:bf:00.5: using software connection manager
+Dec 16 10:57:22.053161 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+Dec 16 10:57:22.053214 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+Dec 16 10:57:22.054158 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+Dec 16 10:57:22.065161 unit2 kernel: thunderbolt 0000:bf:00.5: created link from 0000:00:01.1
+Dec 16 10:57:22.065229 unit2 kernel: thunderbolt 0000:bf:00.5: NHI initialized, starting thunderbolt
+Dec 16 10:57:22.065281 unit2 kernel: thunderbolt 0000:bf:00.5: control channel starting...
+Dec 16 10:57:22.065329 unit2 kernel: thunderbolt 0000:bf:00.5: starting TX ring 0
+Dec 16 10:57:22.065377 unit2 kernel: thunderbolt 0000:bf:00.5: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 10:57:22.065426 unit2 kernel: thunderbolt 0000:bf:00.5: starting RX ring 0
+Dec 16 10:57:22.065473 unit2 kernel: thunderbolt 0000:bf:00.5: enabling interrupt at register 0x38200 bit 3 (0x1 -> 0x9)
+Dec 16 10:57:22.065521 unit2 kernel: thunderbolt 0000:bf:00.5: security level set to user
+Dec 16 10:57:22.065568 unit2 kernel: thunderbolt 0000:bf:00.5: current switch config:
+Dec 16 10:57:22.065616 unit2 kernel: thunderbolt 0000:bf:00.5:  USB4 Switch: 438:20d (Revision: 0, TB Version: 32)
+Dec 16 10:57:22.065665 unit2 kernel: thunderbolt 0000:bf:00.5:   Max Port Number: 7
+Dec 16 10:57:22.065779 unit2 kernel: thunderbolt 0000:bf:00.5:   Config:
+Dec 16 10:57:22.065834 unit2 kernel: thunderbolt 0000:bf:00.5:    Upstream Port Number: 1 Depth: 0 Route String: 0x0 Enabled: 1, PlugEventsDelay: 254ms
+Dec 16 10:57:22.065882 unit2 kernel: thunderbolt 0000:bf:00.5:    unknown1: 0x0 unknown4: 0x0
+Dec 16 10:57:22.065932 unit2 kernel: thunderbolt 0000:bf:00.5: initializing Switch at 0x0 (depth: 0, up port: 1)
+Dec 16 10:57:22.065980 unit2 kernel: thunderbolt 0000:bf:00.5: 0: credit allocation parameters:
+Dec 16 10:57:22.066028 unit2 kernel: thunderbolt 0000:bf:00.5: 0:  USB3: 24
+Dec 16 10:57:22.066076 unit2 kernel: thunderbolt 0000:bf:00.5: 0:  DP AUX: 1
+Dec 16 10:57:22.066124 unit2 kernel: thunderbolt 0000:bf:00.5: 0:  PCIe: 32
+Dec 16 10:57:22.066175 unit2 kernel: thunderbolt 0000:bf:00.5: 0:  DMA: 32
+Dec 16 10:57:22.066224 unit2 kernel: thunderbolt 0000:bf:00.5: 0: uid: 0xc950a25004387ace
+Dec 16 10:57:22.066272 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: NHI (0x2))
+Dec 16 10:57:22.066320 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 2/2
+Dec 16 10:57:22.066368 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 3
+Dec 16 10:57:22.066415 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+Dec 16 10:57:22.066462 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+Dec 16 10:57:22.066510 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 2: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.066558 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 16/16
+Dec 16 10:57:22.066606 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 10
+Dec 16 10:57:22.066653 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x88000000
+Dec 16 10:57:22.066700 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 128/2
+Dec 16 10:57:22.066749 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 3: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.066796 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 16/16
+Dec 16 10:57:22.066843 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 10
+Dec 16 10:57:22.066890 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x88000000
+Dec 16 10:57:22.066937 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 128/2
+Dec 16 10:57:22.066984 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 4: 0:0 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+Dec 16 10:57:22.067032 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.067080 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 1
+Dec 16 10:57:22.067127 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+Dec 16 10:57:22.067175 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+Dec 16 10:57:22.067222 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 5: 0:0 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+Dec 16 10:57:22.067270 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.067317 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 1
+Dec 16 10:57:22.067365 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+Dec 16 10:57:22.067411 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+Dec 16 10:57:22.067458 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 6: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+Dec 16 10:57:22.067506 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 9/8
+Dec 16 10:57:22.067554 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 2
+Dec 16 10:57:22.067601 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+Dec 16 10:57:22.067647 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+Dec 16 10:57:22.067694 unit2 kernel: thunderbolt 0000:bf:00.5:  Port 7: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+Dec 16 10:57:22.067742 unit2 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 9/8
+Dec 16 10:57:22.067789 unit2 kernel: thunderbolt 0000:bf:00.5:   Max counters: 2
+Dec 16 10:57:22.067836 unit2 kernel: thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+Dec 16 10:57:22.067883 unit2 kernel: thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+Dec 16 10:57:22.067930 unit2 kernel: thunderbolt 0000:bf:00.5: 0: linked ports 2 <-> 3
+Dec 16 10:57:22.067978 unit2 kernel: thunderbolt 0000:bf:00.5: 0: TMU: supports uni-directional mode
+Dec 16 10:57:22.068026 unit2 kernel: thunderbolt 0000:bf:00.5: 0: TMU: current mode: bi-directional, HiFi
+Dec 16 10:57:22.068075 unit2 kernel: thunderbolt 0000:bf:00.5: 0: TMU: mode change bi-directional, HiFi -> uni-directional, LowRes requested
+Dec 16 10:57:22.068123 unit2 kernel: thunderbolt 0000:bf:00.5: 0: TMU: mode set to: uni-directional, LowRes
+Dec 16 10:57:22.068173 unit2 kernel: thunderbolt 0000:bf:00.5: 0: resetting
+Dec 16 10:57:22.077157 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: DP IN resource available
+Dec 16 10:57:22.077207 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: DP IN resource available
+Dec 16 10:57:22.077255 unit2 kernel: thunderbolt 0000:bf:00.6: IOMMU DMA protection is disabled
+Dec 16 10:57:22.077310 unit2 kernel: thunderbolt 0000:bf:00.6: total paths: 3
+Dec 16 10:57:22.077358 unit2 kernel: thunderbolt 0000:bf:00.6: allocating TX ring 0 of size 10
+Dec 16 10:57:22.077405 unit2 kernel: thunderbolt 0000:bf:00.6: allocating RX ring 0 of size 10
+Dec 16 10:57:22.077453 unit2 kernel: thunderbolt 0000:bf:00.6: control channel created
+Dec 16 10:57:22.077500 unit2 kernel: thunderbolt 0000:bf:00.6: using software connection manager
+Dec 16 10:57:22.090181 unit2 kernel: thunderbolt 0000:bf:00.6: created link from 0000:00:01.2
+Dec 16 10:57:22.090386 unit2 kernel: thunderbolt 0000:bf:00.6: NHI initialized, starting thunderbolt
+Dec 16 10:57:22.090540 unit2 kernel: thunderbolt 0000:bf:00.6: control channel starting...
+Dec 16 10:57:22.090689 unit2 kernel: thunderbolt 0000:bf:00.6: starting TX ring 0
+Dec 16 10:57:22.090836 unit2 kernel: thunderbolt 0000:bf:00.6: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 10:57:22.090980 unit2 kernel: thunderbolt 0000:bf:00.6: starting RX ring 0
+Dec 16 10:57:22.091126 unit2 kernel: thunderbolt 0000:bf:00.6: enabling interrupt at register 0x38200 bit 3 (0x1 -> 0x9)
+Dec 16 10:57:22.091276 unit2 kernel: thunderbolt 0000:bf:00.6: security level set to user
+Dec 16 10:57:22.091418 unit2 kernel: thunderbolt 0000:bf:00.6: current switch config:
+Dec 16 10:57:22.091550 unit2 kernel: thunderbolt 0000:bf:00.6:  USB4 Switch: 438:20d (Revision: 0, TB Version: 32)
+Dec 16 10:57:22.091598 unit2 kernel: thunderbolt 0000:bf:00.6:   Max Port Number: 7
+Dec 16 10:57:22.091646 unit2 kernel: thunderbolt 0000:bf:00.6:   Config:
+Dec 16 10:57:22.091693 unit2 kernel: thunderbolt 0000:bf:00.6:    Upstream Port Number: 1 Depth: 0 Route String: 0x0 Enabled: 1, PlugEventsDelay: 254ms
+Dec 16 10:57:22.091741 unit2 kernel: thunderbolt 0000:bf:00.6:    unknown1: 0x0 unknown4: 0x0
+Dec 16 10:57:22.091789 unit2 kernel: thunderbolt 0000:bf:00.6: initializing Switch at 0x0 (depth: 0, up port: 1)
+Dec 16 10:57:22.091837 unit2 kernel: thunderbolt 0000:bf:00.6: 0: credit allocation parameters:
+Dec 16 10:57:22.091886 unit2 kernel: thunderbolt 0000:bf:00.6: 0:  USB3: 24
+Dec 16 10:57:22.091932 unit2 kernel: thunderbolt 0000:bf:00.6: 0:  DP AUX: 1
+Dec 16 10:57:22.091981 unit2 kernel: thunderbolt 0000:bf:00.6: 0:  PCIe: 32
+Dec 16 10:57:22.092029 unit2 kernel: thunderbolt 0000:bf:00.6: 0:  DMA: 32
+Dec 16 10:57:22.092077 unit2 kernel: thunderbolt 0000:bf:00.6: 0: uid: 0xc950a25104387ace
+Dec 16 10:57:22.092125 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: NHI (0x2))
+Dec 16 10:57:22.092176 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 2/2
+Dec 16 10:57:22.092224 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 3
+Dec 16 10:57:22.092273 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+Dec 16 10:57:22.092321 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+Dec 16 10:57:22.092368 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 2: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.092416 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 16/16
+Dec 16 10:57:22.092463 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 10
+Dec 16 10:57:22.092511 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x88000000
+Dec 16 10:57:22.092559 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 128/2
+Dec 16 10:57:22.092607 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 3: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+Dec 16 10:57:22.092655 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 16/16
+Dec 16 10:57:22.092702 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 10
+Dec 16 10:57:22.092750 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x88000000
+Dec 16 10:57:22.092797 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 128/2
+Dec 16 10:57:22.092844 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 4: 0:0 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+Dec 16 10:57:22.092893 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.092940 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 1
+Dec 16 10:57:22.092987 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+Dec 16 10:57:22.093035 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+Dec 16 10:57:22.093082 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 5: 0:0 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+Dec 16 10:57:22.093129 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 8/8
+Dec 16 10:57:22.093178 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 1
+Dec 16 10:57:22.093226 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+Dec 16 10:57:22.093273 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+Dec 16 10:57:22.093320 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 6: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+Dec 16 10:57:22.093368 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 9/8
+Dec 16 10:57:22.093416 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 2
+Dec 16 10:57:22.093463 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+Dec 16 10:57:22.093510 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+Dec 16 10:57:22.093558 unit2 kernel: thunderbolt 0000:bf:00.6:  Port 7: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+Dec 16 10:57:22.093606 unit2 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 9/8
+Dec 16 10:57:22.093653 unit2 kernel: thunderbolt 0000:bf:00.6:   Max counters: 2
+Dec 16 10:57:22.093700 unit2 kernel: thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+Dec 16 10:57:22.093747 unit2 kernel: thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+Dec 16 10:57:22.093793 unit2 kernel: thunderbolt 0000:bf:00.6: 0: linked ports 2 <-> 3
+Dec 16 10:57:22.093841 unit2 kernel: thunderbolt 0000:bf:00.6: 0: TMU: supports uni-directional mode
+Dec 16 10:57:22.093888 unit2 kernel: thunderbolt 0000:bf:00.6: 0: TMU: current mode: bi-directional, HiFi
+Dec 16 10:57:22.093935 unit2 kernel: thunderbolt 0000:bf:00.6: 0: TMU: mode change bi-directional, HiFi -> uni-directional, LowRes requested
+Dec 16 10:57:22.093983 unit2 kernel: thunderbolt 0000:bf:00.6: 0: TMU: mode set to: uni-directional, LowRes
+Dec 16 10:57:22.094030 unit2 kernel: thunderbolt 0000:bf:00.6: 0: resetting
+Dec 16 10:57:22.102168 unit2 kernel: thunderbolt 0000:bf:00.6: 0:6: DP IN resource available
+Dec 16 10:57:22.102384 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: DP IN resource available
+Dec 16 10:57:22.289310 unit2 kernel: usb 3-1.1: new high-speed USB device number 3 using xhci_hcd
+Dec 16 10:57:22.391229 unit2 kernel: usb 3-1.1: New USB device found, idVendor=1a40, idProduct=0801, bcdDevice= 1.00
+Dec 16 10:57:22.393198 unit2 kernel: usb 3-1.1: New USB device strings: Mfr=0, Product=1, SerialNumber=<redacted>
+Dec 16 10:57:22.393319 unit2 kernel: usb 3-1.1: Product: USB 2.0 Hub
+Dec 16 10:57:22.446209 unit2 kernel: hub 3-1.1:1.0: USB hub found
+Dec 16 10:57:22.446572 unit2 kernel: hub 3-1.1:1.0: 4 ports detected
+Dec 16 10:57:22.454158 unit2 kernel: tsc: Refined TSC clocksource calibration: 2994.373 MHz
+Dec 16 10:57:22.454170 unit2 kernel: clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x2b2981a153b, max_idle_ns: 440795305653 ns
+Dec 16 10:57:22.454181 unit2 kernel: clocksource: Switched to clocksource tsc
+Dec 16 10:57:22.573261 unit2 kernel: r8169 0000:62:00.0 enp98s0: Link is Down
+Dec 16 10:57:22.596231 unit2 kernel: Realtek Internal NBASE-T PHY r8169-0-6100:00: attached PHY driver (mii_bus:phy_addr=r8169-0-6100:00, irq=MAC)
+Dec 16 10:57:22.729236 unit2 kernel: usb 3-1.1.3: new low-speed USB device number 4 using xhci_hcd
+Dec 16 10:57:22.818259 unit2 kernel: usb 3-1.1.3: New USB device found, idVendor=1a2c, idProduct=4324, bcdDevice= 1.11
+Dec 16 10:57:22.834258 unit2 kernel: usb 3-1.1.3: New USB device strings: Mfr=1, Product=2, SerialNumber=<redacted>
+Dec 16 10:57:22.834604 unit2 kernel: usb 3-1.1.3: Product: USB Keyboard
+Dec 16 10:57:22.834756 unit2 kernel: usb 3-1.1.3: Manufacturer: SEM
+Dec 16 10:57:22.945181 unit2 kernel: usbcore: registered new interface driver usbhid
+Dec 16 10:57:22.945269 unit2 kernel: usbhid: USB HID core driver
+Dec 16 10:57:22.949160 unit2 kernel: input: SEM USB Keyboard as /devices/pci0000:00/0000:00:08.1/0000:bd:00.4/usb3/3-1/3-1.1/3-1.1.3/3-1.1.3:1.0/0003:1A2C:4324.0001/input/input3
+Dec 16 10:57:23.000212 unit2 kernel: usb 3-1.1.4: new low-speed USB device number 5 using xhci_hcd
+Dec 16 10:57:23.000397 unit2 kernel: hid-generic 0003:1A2C:4324.0001: input,hidraw0: USB HID v1.10 Keyboard [SEM USB Keyboard] on usb-0000:bd:00.4-1.1.3/input0
+Dec 16 10:57:23.000652 unit2 kernel: input: SEM USB Keyboard Consumer Control as /devices/pci0000:00/0000:00:08.1/0000:bd:00.4/usb3/3-1/3-1.1/3-1.1.3/3-1.1.3:1.1/0003:1A2C:4324.0002/input/input4
+Dec 16 10:57:23.051248 unit2 kernel: input: SEM USB Keyboard System Control as /devices/pci0000:00/0000:00:08.1/0000:bd:00.4/usb3/3-1/3-1.1/3-1.1.3/3-1.1.3:1.1/0003:1A2C:4324.0002/input/input5
+Dec 16 10:57:23.051331 unit2 kernel: hid-generic 0003:1A2C:4324.0002: input,hidraw1: USB HID v1.10 Device [SEM USB Keyboard] on usb-0000:bd:00.4-1.1.3/input1
+Dec 16 10:57:23.091232 unit2 kernel: usb 3-1.1.4: New USB device found, idVendor=30fa, idProduct=0300, bcdDevice= 1.00
+Dec 16 10:57:23.102176 unit2 kernel: usb 3-1.1.4: New USB device strings: Mfr=0, Product=1, SerialNumber=<redacted>
+Dec 16 10:57:23.102482 unit2 kernel: usb 3-1.1.4: Product: USB Optical Mouse 
+Dec 16 10:57:23.155213 unit2 kernel: input: USB Optical Mouse  as /devices/pci0000:00/0000:00:08.1/0000:bd:00.4/usb3/3-1/3-1.1/3-1.1.4/3-1.1.4:1.0/0003:30FA:0300.0003/input/input6
+Dec 16 10:57:23.155300 unit2 kernel: hid-generic 0003:30FA:0300.0003: input,hidraw2: USB HID v1.11 Mouse [USB Optical Mouse ] on usb-0000:bd:00.4-1.1.4/input0
+Dec 16 10:57:23.176205 unit2 kernel: r8169 0000:61:00.0 enp97s0: Link is Down
+Dec 16 10:57:23.360176 unit2 kernel: EXT4-fs (dm-0): mounted filesystem <uuid> ro with ordered data mode. Quota mode: none.
+Dec 16 10:57:23.874161 unit2 kernel: pstore: Using crash dump compression: deflate
+Dec 16 10:57:23.875704 unit2 kernel: pstore: Registered efi_pstore as persistent store backend
+Dec 16 10:57:23.880159 unit2 kernel: EXT4-fs (dm-0): re-mounted <uuid> r/w.
+Dec 16 10:57:23.892176 unit2 kernel: Adding 8388604k swap on /swap.img.  Priority:-1 extents:32 across:104669184k SS
+Dec 16 10:57:24.032163 unit2 kernel: piix4_smbus 0000:00:14.0: SMBus Host Controller at 0xb00, revision 0
+Dec 16 10:57:24.033305 unit2 kernel: piix4_smbus 0000:00:14.0: Using register 0x02 for SMBus port selection
+Dec 16 10:57:24.046176 unit2 kernel: piix4_smbus 0000:00:14.0: Auxiliary SMBus Host Controller at 0xb20
+Dec 16 10:57:24.050174 unit2 kernel: i2c i2c-3: Successfully instantiated SPD at 0x52
+Dec 16 10:57:24.052166 unit2 kernel: i2c i2c-3: Successfully instantiated SPD at 0x55
+Dec 16 10:57:24.080168 unit2 kernel: Bluetooth: Core ver 2.22
+Dec 16 10:57:24.080244 unit2 kernel: cfg80211: Loading compiled-in X.509 certificates for regulatory database
+Dec 16 10:57:24.080614 unit2 kernel: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+Dec 16 10:57:24.080629 unit2 kernel: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+Dec 16 10:57:24.080645 unit2 kernel: RAPL PMU: API unit is 2^-32 Joules, 2 fixed counters, 163840 ms ovfl timer
+Dec 16 10:57:24.080986 unit2 kernel: RAPL PMU: hw unit of domain package 2^-16 Joules
+Dec 16 10:57:24.080997 unit2 kernel: RAPL PMU: hw unit of domain core 2^-16 Joules
+Dec 16 10:57:24.088180 unit2 kernel: NET: Registered PF_BLUETOOTH protocol family
+Dec 16 10:57:24.088249 unit2 kernel: Bluetooth: HCI device and connection manager initialized
+Dec 16 10:57:24.088286 unit2 kernel: Bluetooth: HCI socket layer initialized
+Dec 16 10:57:24.088296 unit2 kernel: Bluetooth: L2CAP socket layer initialized
+Dec 16 10:57:24.088304 unit2 kernel: Bluetooth: SCO socket layer initialized
+Dec 16 10:57:24.154161 unit2 kernel: amdxdna 0000:be:00.1: [drm] Load firmware amdnpu/17f0_11/npu_7.sbin
+Dec 16 10:57:24.154312 unit2 kernel: amdxdna 0000:be:00.1: enabling device (0000 -> 0002)
+Dec 16 10:57:24.180159 unit2 kernel: kvm_amd: TSC scaling supported
+Dec 16 10:57:24.180184 unit2 kernel: kvm_amd: Nested Virtualization enabled
+Dec 16 10:57:24.180195 unit2 kernel: kvm_amd: Nested Paging enabled
+Dec 16 10:57:24.180204 unit2 kernel: kvm_amd: LBR virtualization supported
+Dec 16 10:57:24.180215 unit2 kernel: kvm_amd: AVIC enabled
+Dec 16 10:57:24.180246 unit2 kernel: kvm_amd: x2AVIC enabled (max 512 vCPUs)
+Dec 16 10:57:24.180258 unit2 kernel: kvm_amd: Virtual VMLOAD VMSAVE supported
+Dec 16 10:57:24.180263 unit2 kernel: kvm_amd: Virtual GIF supported
+Dec 16 10:57:24.180273 unit2 kernel: kvm_amd: Virtual NMI enabled
+Dec 16 10:57:24.188159 unit2 kernel: usbcore: registered new interface driver btusb
+Dec 16 10:57:24.192159 unit2 kernel: Bluetooth: hci0: HW/SW Version: 0x00000000, Build Time: 20260605184935
+Dec 16 10:57:24.193161 unit2 kernel: snd_hda_intel 0000:bd:00.1: enabling device (0000 -> 0002)
+Dec 16 10:57:24.193281 unit2 kernel: snd_hda_intel 0000:bd:00.1: Handle vga_switcheroo audio client
+Dec 16 10:57:24.193351 unit2 kernel: snd_hda_intel 0000:bd:00.6: enabling device (0000 -> 0002)
+Dec 16 10:57:24.202159 unit2 kernel: MCE: In-kernel MCE decoding enabled.
+Dec 16 10:57:24.204162 unit2 kernel: mt7925e 0000:63:00.0: enabling device (0000 -> 0002)
+Dec 16 10:57:24.211170 unit2 kernel: mt7925e 0000:63:00.0: ASIC revision: 79250000
+Dec 16 10:57:24.214161 unit2 kernel: input: HD-Audio Generic HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.1/0000:bd:00.1/sound/card0/input7
+Dec 16 10:57:24.214181 unit2 kernel: input: HD-Audio Generic HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.1/0000:bd:00.1/sound/card0/input8
+Dec 16 10:57:24.214193 unit2 kernel: input: HD-Audio Generic HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.1/0000:bd:00.1/sound/card0/input9
+Dec 16 10:57:24.214205 unit2 kernel: input: HD-Audio Generic HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:08.1/0000:bd:00.1/sound/card0/input10
+Dec 16 10:57:24.225161 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0: autoconfig for ALC245: line_outs=1 (0x21/0x0/0x0/0x0/0x0) type:hp
+Dec 16 10:57:24.225305 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+Dec 16 10:57:24.225381 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0:    hp_outs=0 (0x0/0x0/0x0/0x0/0x0)
+Dec 16 10:57:24.225448 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0:    mono: mono_out=0x0
+Dec 16 10:57:24.225515 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0:    inputs:
+Dec 16 10:57:24.225589 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0:      Internal Mic=0x12
+Dec 16 10:57:24.225653 unit2 kernel: snd_hda_codec_alc269 hdaudioC1D0:      Mic=0x19
+Dec 16 10:57:24.279164 unit2 kernel: input: HD-Audio Generic Mic as /devices/pci0000:00/0000:00:08.1/0000:bd:00.6/sound/card1/input11
+Dec 16 10:57:24.279212 unit2 kernel: input: HD-Audio Generic Headphone as /devices/pci0000:00/0000:00:08.1/0000:bd:00.6/sound/card1/input12
+Dec 16 10:57:24.285163 unit2 kernel: intel_rapl_common: Found RAPL domain package
+Dec 16 10:57:24.285207 unit2 kernel: intel_rapl_common: Found RAPL domain core
+Dec 16 10:57:24.285219 unit2 kernel: mt7925e 0000:63:00.0: Loading firmware patch: mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin
+Dec 16 10:57:24.288158 unit2 kernel: mt7925e 0000:63:00.0: HW/SW Version: 0x8a108a10, Build Time: 20260605184651a
+Dec 16 10:57:24.295162 unit2 kernel: [drm] Initialized amdxdna_accel_driver 0.10.0 for 0000:be:00.1 on minor 0
+Dec 16 10:57:24.485217 unit2 kernel: Bluetooth: hci0: Device setup in 289375 usecs
+Dec 16 10:57:24.485262 unit2 kernel: Bluetooth: hci0: HCI Enhanced Setup Synchronous Connection command is advertised, but not supported.
+Dec 16 10:57:24.570177 unit2 kernel: Bluetooth: hci0: AOSP extensions version v1.00
+Dec 16 10:57:24.570213 unit2 kernel: Bluetooth: hci0: AOSP quality report is supported
+Dec 16 10:57:24.628182 unit2 kernel: mt7925e 0000:63:00.0: WM Firmware Version: ____000000, Build Time: 20260605184805
+Dec 16 10:57:24.895160 unit2 kernel: loop0: detected capacity change from 0 to 136816
+Dec 16 10:57:24.897163 unit2 kernel: loop1: detected capacity change from 0 to 136888
+Dec 16 10:57:24.897775 unit2 kernel: loop2: detected capacity change from 0 to 3088
+Dec 16 10:57:24.899163 unit2 kernel: loop3: detected capacity change from 0 to 102608
+Dec 16 10:57:24.900160 unit2 kernel: loop4: detected capacity change from 0 to 66584
+Dec 16 10:57:24.901158 unit2 kernel: loop5: detected capacity change from 0 to 3072
+Dec 16 10:57:24.908165 unit2 kernel: EXT4-fs (nvme0n1p2): mounted filesystem <uuid> r/w with ordered data mode. Quota mode: none.
+Dec 16 10:57:25.238217 unit2 kernel: mt7925e 0000:63:00.0 wlp99s0: renamed from wlan0
+Dec 16 10:57:25.408540 unit2 kernel: amdgpu: Virtual CRAT table created for CPU
+Dec 16 10:57:25.408559 unit2 kernel: amdgpu: Topology: Add CPU node
+Dec 16 10:57:25.408568 unit2 kernel: amdgpu 0000:bd:00.0: enabling device (0006 -> 0007)
+Dec 16 10:57:25.408663 unit2 kernel: amdgpu 0000:bd:00.0: initializing kernel modesetting (IP DISCOVERY 0x1002:0x1586 0x1F4C:0xB026 0xC1).
+Dec 16 10:57:25.408728 unit2 kernel: amdgpu 0000:bd:00.0: register mmio base: 0x90300000
+Dec 16 10:57:25.408789 unit2 kernel: amdgpu 0000:bd:00.0: register mmio size: 1048576
+Dec 16 10:57:25.408862 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 0 <common_v1_0_0> (soc21_common)
+Dec 16 10:57:25.408924 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 1 <gmc_v11_0_0> (gmc_v11_0)
+Dec 16 10:57:25.408985 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 2 <ih_v6_1_0> (ih_v6_1)
+Dec 16 10:57:25.409046 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 3 <psp_v13_0_0> (psp)
+Dec 16 10:57:25.409105 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 4 <smu_v14_0_0> (smu)
+Dec 16 10:57:25.409203 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 5 <dce_v1_0_0> (dm)
+Dec 16 10:57:25.409303 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 6 <gfx_v11_0_0> (gfx_v11_0)
+Dec 16 10:57:25.409368 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 7 <sdma_v6_0_0> (sdma_v6_0)
+Dec 16 10:57:25.409429 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 8 <vcn_v4_0_5> (vcn_v4_0_5)
+Dec 16 10:57:25.409488 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 9 <jpeg_v4_0_5> (jpeg_v4_0_5)
+Dec 16 10:57:25.409549 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 10 <mes_v11_0_0> (mes_v11_0)
+Dec 16 10:57:25.409603 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 11 <vpe_v6_1_0> (vpe_v6_1)
+Dec 16 10:57:25.409662 unit2 kernel: amdgpu 0000:bd:00.0: detected ip block number 12 <isp_v4_1_1> (isp_ip)
+Dec 16 10:57:25.409720 unit2 kernel: amdgpu 0000:bd:00.0: Fetched VBIOS from VFCT
+Dec 16 10:57:25.409777 unit2 kernel: amdgpu 0000:bd:00.0: [drm] ATOM BIOS: 113-STRXLGEN-001, build: 00107962, ver: 023.011.000.039.000001, 2024/06/17
+Dec 16 10:57:25.419164 unit2 kernel: amdgpu 0000:bd:00.0: VPE: collaborate mode true
+Dec 16 10:57:25.424991 unit2 kernel: amdgpu 0000:bd:00.0: AMD-Vi: PerfOpt armed on IOMMU0
+Dec 16 10:57:25.434177 unit2 kernel: Console: switching to colour dummy device 80x25
+Dec 16 10:57:25.434204 unit2 kernel: amdgpu 0000:bd:00.0: Trusted Memory Zone (TMZ) feature disabled as experimental (default)
+Dec 16 10:57:25.434393 unit2 kernel: amdgpu 0000:bd:00.0: vm size is 262144 GB, 4 levels, block size is 9-bit, fragment size is 9-bit
+Dec 16 10:57:25.434549 unit2 kernel: amdgpu 0000:bd:00.0: VRAM: 2048M 0x0000008000000000 - 0x000000807FFFFFFF (2048M used)
+Dec 16 10:57:25.434719 unit2 kernel: amdgpu 0000:bd:00.0: GART: 512M 0x00007FFF00000000 - 0x00007FFF1FFFFFFF
+Dec 16 10:57:25.434883 unit2 kernel: amdgpu 0000:bd:00.0: [drm] Detected VRAM RAM=2048M, BAR=2048M
+Dec 16 10:57:25.435061 unit2 kernel: amdgpu 0000:bd:00.0: [drm] RAM width 256bits LPDDR5
+Dec 16 10:57:25.435233 unit2 kernel: amdgpu 0000:bd:00.0:  2048M of VRAM memory ready
+Dec 16 10:57:25.435396 unit2 kernel: amdgpu 0000:bd:00.0: [drm] Configuring gttsize via module parameter is deprecated, please use ttm.pages_limit
+Dec 16 10:57:25.435568 unit2 kernel: amdgpu 0000:bd:00.0:  114688M of GTT memory ready.
+Dec 16 10:57:25.435666 unit2 kernel: amdgpu 0000:bd:00.0: [drm] GART: num cpu pages 131072, num gpu pages 131072
+Dec 16 10:57:25.435724 unit2 kernel: amdgpu 0000:bd:00.0: [drm] PCIE GART of 512M enabled (table at 0x0000008000300000).
+Dec 16 10:57:25.436179 unit2 kernel: amdgpu 0000:bd:00.0: [drm] USB controller 0000:bd:00.4 D0 power state depends on 0000:bd:00.0
+Dec 16 10:57:25.436255 unit2 kernel: amdgpu 0000:bd:00.0: [drm] Loading DMUB firmware via PSP: version=0x09003F00
+Dec 16 10:57:25.437182 unit2 kernel: amdgpu 0000:bd:00.0: [VCN instance 0] Found VCN firmware Version ENC: 1.24 DEC: 9 VEP: 0 Revision: 16
+Dec 16 10:57:25.437398 unit2 kernel: amdgpu 0000:bd:00.0: [VCN instance 1] Found VCN firmware Version ENC: 1.24 DEC: 9 VEP: 0 Revision: 16
+Dec 16 10:57:25.437574 unit2 kernel: amdgpu 0000:bd:00.0: MES: vmid_mask_mmhub 0x0000ff00, vmid_mask_gfxhub 0x0000ff00
+Dec 16 10:57:25.437725 unit2 kernel: amdgpu 0000:bd:00.0: MES: gfx_hqd_mask 0x00000002, compute_hqd_mask 0x0000000c, sdma_hqd_mask 0x000000fc
+Dec 16 10:57:25.460175 unit2 kernel: amdgpu 0000:bd:00.0: reserve 0x8c00000 from 0x8060000000 for PSP TMR
+Dec 16 10:57:25.614218 unit2 kernel: r8169 0000:61:00.0 enp97s0: Link is Up - 1Gbps/Full - flow control rx/tx
+Dec 16 10:57:25.896161 unit2 kernel: audit: type=1400 audit(1797418645.894:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="epiphany" pid=1639 comm="apparmor_parser"
+Dec 16 10:57:25.896194 unit2 kernel: audit: type=1400 audit(1797418645.894:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="chromium" pid=1631 comm="apparmor_parser"
+Dec 16 10:57:25.896208 unit2 kernel: audit: type=1400 audit(1797418645.894:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="chrome" pid=1630 comm="apparmor_parser"
+Dec 16 10:57:25.896216 unit2 kernel: audit: type=1400 audit(1797418645.894:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="flatpak" pid=1643 comm="apparmor_parser"
+Dec 16 10:57:25.896224 unit2 kernel: audit: type=1400 audit(1797418645.894:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="firefox" pid=1642 comm="apparmor_parser"
+Dec 16 10:57:25.896233 unit2 kernel: audit: type=1400 audit(1797418645.894:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-checkns" pid=1628 comm="apparmor_parser"
+Dec 16 10:57:25.974175 unit2 kernel: amdgpu 0000:bd:00.0: RAS: optional ras ta ucode is not available
+Dec 16 10:57:25.978177 unit2 kernel: amdgpu 0000:bd:00.0: RAP: optional rap ta ucode is not available
+Dec 16 10:57:25.978407 unit2 kernel: amdgpu 0000:bd:00.0: SECUREDISPLAY: optional securedisplay ta ucode is not available
+Dec 16 10:57:25.978585 unit2 kernel: amdgpu 0000:bd:00.0: smu driver if version = 0x00000006, smu fw if version = 0x00000006, smu fw program = 10, smu fw version = 0x0a640900 (100.9.0)
+Dec 16 10:57:26.014165 unit2 kernel: amdgpu 0000:bd:00.0: SMU is initialized successfully!
+Dec 16 10:57:26.016181 unit2 kernel: amdgpu 0000:bd:00.0: [drm] Display Core v3.2.392 initialized on DCN 3.5.1
+Dec 16 10:57:26.016402 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-HDMI FRL PCON supported
+Dec 16 10:57:26.018165 unit2 kernel: thunderbolt 0000:bf:00.5: acking hot unplug event on 0:6
+Dec 16 10:57:26.018403 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: DP IN resource unavailable: adapter unplug
+Dec 16 10:57:26.018493 unit2 kernel: thunderbolt 0000:bf:00.5: bandwidth consumption changed, re-calculating estimated bandwidth
+Dec 16 10:57:26.018554 unit2 kernel: thunderbolt 0000:bf:00.5: bandwidth re-calculation done
+Dec 16 10:57:26.018612 unit2 kernel: thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:26.018669 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: DP IN available
+Dec 16 10:57:26.018728 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:26.018787 unit2 kernel: thunderbolt 0000:bf:00.5: acking hot unplug event on 0:7
+Dec 16 10:57:26.018844 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: DP IN resource unavailable: adapter unplug
+Dec 16 10:57:26.018901 unit2 kernel: thunderbolt 0000:bf:00.5: bandwidth consumption changed, re-calculating estimated bandwidth
+Dec 16 10:57:26.018957 unit2 kernel: thunderbolt 0000:bf:00.5: bandwidth re-calculation done
+Dec 16 10:57:26.019014 unit2 kernel: thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:26.019089 unit2 kernel: thunderbolt 0000:bf:00.5: no suitable DP IN adapter available, not tunneling
+Dec 16 10:57:26.019147 unit2 kernel: thunderbolt 0000:bf:00.6: acking hot unplug event on 0:6
+Dec 16 10:57:26.019218 unit2 kernel: thunderbolt 0000:bf:00.6: 0:6: DP IN resource unavailable: adapter unplug
+Dec 16 10:57:26.019293 unit2 kernel: thunderbolt 0000:bf:00.6: bandwidth consumption changed, re-calculating estimated bandwidth
+Dec 16 10:57:26.019348 unit2 kernel: thunderbolt 0000:bf:00.6: bandwidth re-calculation done
+Dec 16 10:57:26.019400 unit2 kernel: thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:26.019460 unit2 kernel: thunderbolt 0000:bf:00.6: acking hot unplug event on 0:7
+Dec 16 10:57:26.019514 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: DP IN available
+Dec 16 10:57:26.019571 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:26.019626 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: DP IN resource unavailable: adapter unplug
+Dec 16 10:57:26.019680 unit2 kernel: thunderbolt 0000:bf:00.6: bandwidth consumption changed, re-calculating estimated bandwidth
+Dec 16 10:57:26.019744 unit2 kernel: thunderbolt 0000:bf:00.6: bandwidth re-calculation done
+Dec 16 10:57:26.019799 unit2 kernel: thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:26.019854 unit2 kernel: thunderbolt 0000:bf:00.6: no suitable DP IN adapter available, not tunneling
+Dec 16 10:57:26.020018 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DMUB hardware initialized: version=0x09003F00
+Dec 16 10:57:26.023163 unit2 kernel: snd_hda_intel 0000:bd:00.1: bound 0000:bd:00.0 (ops amdgpu_dm_audio_component_bind_ops [amdgpu])
+Dec 16 10:57:26.023344 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-1: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.023516 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-2: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.023681 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-3: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.023832 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-4: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.052189 unit2 kernel: amdgpu 0000:bd:00.0: [drm] HDMI-A-1: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.052279 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-5: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.052344 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-6: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.052403 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-7: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.052463 unit2 kernel: amdgpu 0000:bd:00.0: [drm] DP-8: PSR support 0, DC PSR ver -1, sink PSR ver 0 DPCD caps 0x0 su_y_granularity 0
+Dec 16 10:57:26.063187 unit2 kernel: kfd kfd: Allocated 3969056 bytes on gart
+Dec 16 10:57:26.063461 unit2 kernel: kfd kfd: Total number of KFD nodes to be created: 1
+Dec 16 10:57:26.064175 unit2 kernel: amdgpu: Virtual CRAT table created for GPU
+Dec 16 10:57:26.065267 unit2 kernel: amdgpu: Topology: Add GPU node [0x1002:0x1586]
+Dec 16 10:57:26.065296 unit2 kernel: kfd kfd: added device 1002:1586
+Dec 16 10:57:26.065441 unit2 kernel: amdgpu 0000:bd:00.0: SE 2, SH per SE 2, CU per SH 10, active_cu_number 40
+Dec 16 10:57:26.065629 unit2 kernel: amdgpu 0000:bd:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+Dec 16 10:57:26.065810 unit2 kernel: amdgpu 0000:bd:00.0: ring gfx_0.1.0 uses VM inv eng 1 on hub 0
+Dec 16 10:57:26.065949 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.0.0 uses VM inv eng 4 on hub 0
+Dec 16 10:57:26.066002 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.1.0 uses VM inv eng 6 on hub 0
+Dec 16 10:57:26.066077 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.2.0 uses VM inv eng 7 on hub 0
+Dec 16 10:57:26.066186 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.3.0 uses VM inv eng 8 on hub 0
+Dec 16 10:57:26.066243 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.0.1 uses VM inv eng 9 on hub 0
+Dec 16 10:57:26.066295 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.1.1 uses VM inv eng 10 on hub 0
+Dec 16 10:57:26.066351 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.2.1 uses VM inv eng 11 on hub 0
+Dec 16 10:57:26.066405 unit2 kernel: amdgpu 0000:bd:00.0: ring comp_1.3.1 uses VM inv eng 12 on hub 0
+Dec 16 10:57:26.066479 unit2 kernel: amdgpu 0000:bd:00.0: ring sdma0 uses VM inv eng 13 on hub 0
+Dec 16 10:57:26.066533 unit2 kernel: amdgpu 0000:bd:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+Dec 16 10:57:26.066588 unit2 kernel: amdgpu 0000:bd:00.0: ring vcn_unified_1 uses VM inv eng 1 on hub 8
+Dec 16 10:57:26.066657 unit2 kernel: amdgpu 0000:bd:00.0: ring jpeg_dec_0 uses VM inv eng 4 on hub 8
+Dec 16 10:57:26.066713 unit2 kernel: amdgpu 0000:bd:00.0: ring jpeg_dec_1 uses VM inv eng 6 on hub 8
+Dec 16 10:57:26.066765 unit2 kernel: amdgpu 0000:bd:00.0: ring mes_kiq_3.1.0 uses VM inv eng 14 on hub 0
+Dec 16 10:57:26.066818 unit2 kernel: amdgpu 0000:bd:00.0: ring vpe uses VM inv eng 7 on hub 8
+Dec 16 10:57:26.068158 unit2 kernel: amdgpu 0000:bd:00.0: Runtime PM not available
+Dec 16 10:57:26.068217 unit2 kernel: amdgpu 0000:bd:00.0: [drm] Registered 4 planes with drm panic
+Dec 16 10:57:26.068274 unit2 kernel: [drm] Initialized amdgpu 3.64.0 for 0000:bd:00.0 on minor 1
+Dec 16 10:57:26.075158 unit2 kernel: amdgpu 0000:bd:00.0: [drm] Failed to setup vendor infoframe on connector HDMI-A-1: -22
+Dec 16 10:57:26.076162 unit2 kernel: fbcon: amdgpudrmfb (fb0) is primary device
+Dec 16 10:57:26.076187 unit2 kernel: [drm] pre_validate_dsc:1797 MST_DSC dsc precompute is not needed
+Dec 16 10:57:26.240212 unit2 kernel: Console: switching to colour frame buffer device 240x67
+Dec 16 10:57:26.258174 unit2 kernel: amdgpu 0000:bd:00.0: [drm] fb0: amdgpudrmfb frame buffer device
+Dec 16 10:57:26.258494 unit2 kernel: Lockdown: (udev-worker): direct PCI access is restricted; see man kernel_lockdown.7
+Dec 16 10:57:26.258534 unit2 kernel: amdgpu 0000:bd:00.0: [drm] amdgpu: HW debugfs nodes disabled (kernel lockdown)
+Dec 16 10:57:26.502193 unit2 kernel: kauditd_printk_skb: 177 callbacks suppressed
+Dec 16 10:57:26.502227 unit2 kernel: audit: type=1400 audit(1797418646.500:188): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap-update-ns.hwctl" pid=1914 comm="apparmor_parser"
+Dec 16 10:57:26.503175 unit2 kernel: audit: type=1400 audit(1797418646.501:189): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/snap/snapd/27710/usr/lib/snapd/snap-confine" pid=1912 comm="apparmor_parser"
+Dec 16 10:57:26.503186 unit2 kernel: audit: type=1400 audit(1797418646.501:190): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.hwctl.hook.configure" pid=1915 comm="apparmor_parser"
+Dec 16 10:57:26.503194 unit2 kernel: audit: type=1400 audit(1797418646.501:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.hwctl.hwctl" pid=1916 comm="apparmor_parser"
+Dec 16 10:57:26.503202 unit2 kernel: audit: type=1400 audit(1797418646.501:192): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/snap/snapd/28332/usr/lib/snapd/snap-confine" pid=1913 comm="apparmor_parser"
+Dec 16 10:57:26.504160 unit2 kernel: audit: type=1400 audit(1797418646.502:193): apparmor="STATUS" operation="profile_load" profile="unconfined" name="snap.hwctl.hwctl-daemon" pid=1917 comm="apparmor_parser"
+Dec 16 10:57:26.553722 unit2 kernel: audit: type=1400 audit(1797418646.549:194): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=2014 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+Dec 16 10:57:26.554091 unit2 kernel: audit: type=1400 audit(1797418646.549:195): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=2014 comm="systemd-detect-" capability=38  capname="perfmon"
+Dec 16 10:57:26.554533 unit2 kernel: audit: type=1400 audit(1797418646.549:196): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=2014 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+Dec 16 10:57:26.565167 unit2 kernel: audit: type=1400 audit(1797418646.563:197): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1968 comm="apparmor_parser"
+Dec 16 10:57:26.639174 unit2 kernel: NET: Registered PF_QIPCRTR protocol family
+Dec 16 10:57:26.717174 unit2 kernel: loop6: detected capacity change from 0 to 8
+Dec 16 10:57:29.019213 unit2 kernel: thunderbolt 0000:bf:00.5: acking hot plug event on 0:6
+Dec 16 10:57:29.019707 unit2 kernel: thunderbolt 0000:bf:00.6: acking hot plug event on 0:7
+Dec 16 10:57:29.019876 unit2 kernel: thunderbolt 0000:bf:00.6: acking hot plug event on 0:6
+Dec 16 10:57:29.020032 unit2 kernel: thunderbolt 0000:bf:00.5: acking hot plug event on 0:7
+Dec 16 10:57:29.020128 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: DP IN resource available after hotplug
+Dec 16 10:57:29.020232 unit2 kernel: thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:29.020318 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: DP IN resource available after hotplug
+Dec 16 10:57:29.020397 unit2 kernel: thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:29.020476 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: DP IN available
+Dec 16 10:57:29.020556 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:29.020635 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: DP IN available
+Dec 16 10:57:29.020719 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:29.020805 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: DP IN resource available after hotplug
+Dec 16 10:57:29.020885 unit2 kernel: thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:29.020963 unit2 kernel: thunderbolt 0000:bf:00.6: 0:6: DP IN resource available after hotplug
+Dec 16 10:57:29.021048 unit2 kernel: thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+Dec 16 10:57:29.021126 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: DP IN available
+Dec 16 10:57:29.021227 unit2 kernel: thunderbolt 0000:bf:00.5: 0:6: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:29.021305 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: DP IN available
+Dec 16 10:57:29.021384 unit2 kernel: thunderbolt 0000:bf:00.6: 0:7: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:29.021466 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: DP IN available
+Dec 16 10:57:29.021550 unit2 kernel: thunderbolt 0000:bf:00.5: 0:7: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:29.021627 unit2 kernel: thunderbolt 0000:bf:00.6: 0:6: DP IN available
+Dec 16 10:57:29.021708 unit2 kernel: thunderbolt 0000:bf:00.6: 0:6: no suitable DP OUT adapter available, not tunneling
+Dec 16 10:57:40.345439 unit2 kernel: thunderbolt 0000:67:00.0: 0: suspending switch
+Dec 16 10:57:40.346363 unit2 kernel: thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+Dec 16 10:57:40.346475 unit2 kernel: thunderbolt 0000:67:00.0: stopping RX ring 0
+Dec 16 10:57:40.346577 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+Dec 16 10:57:40.346667 unit2 kernel: thunderbolt 0000:67:00.0: stopping TX ring 0
+Dec 16 10:57:40.346782 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 10:57:40.346880 unit2 kernel: thunderbolt 0000:67:00.0: control channel stopped
+Dec 16 10:57:46.982242 unit2 kernel: thunderbolt 0000:bf:00.5: 0: suspending switch
+Dec 16 10:57:46.983036 unit2 kernel: thunderbolt 0000:bf:00.6: 0: suspending switch
+Dec 16 10:57:46.983174 unit2 kernel: thunderbolt 0000:bf:00.5: 0: enabling wakeup: 0x3f
+Dec 16 10:57:46.983286 unit2 kernel: thunderbolt 0000:bf:00.6: 0: enabling wakeup: 0x3f
+Dec 16 10:57:46.983371 unit2 kernel: thunderbolt 0000:bf:00.5: stopping RX ring 0
+Dec 16 10:57:46.983458 unit2 kernel: thunderbolt 0000:bf:00.6: stopping RX ring 0
+Dec 16 10:57:46.983551 unit2 kernel: thunderbolt 0000:bf:00.6: disabling interrupt at register 0x38200 bit 3 (0x9 -> 0x1)
+Dec 16 10:57:46.983631 unit2 kernel: thunderbolt 0000:bf:00.5: disabling interrupt at register 0x38200 bit 3 (0x9 -> 0x1)
+Dec 16 10:57:46.983713 unit2 kernel: thunderbolt 0000:bf:00.5: stopping TX ring 0
+Dec 16 10:57:46.983792 unit2 kernel: thunderbolt 0000:bf:00.6: stopping TX ring 0
+Dec 16 10:57:46.983875 unit2 kernel: thunderbolt 0000:bf:00.5: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 10:57:46.983958 unit2 kernel: thunderbolt 0000:bf:00.6: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 10:57:46.984048 unit2 kernel: thunderbolt 0000:bf:00.5: control channel stopped
+Dec 16 10:57:46.984124 unit2 kernel: thunderbolt 0000:bf:00.6: control channel stopped
+Dec 16 10:59:27.219285 unit2 kernel: audit: type=1400 audit(1797418767.217:198): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2365 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 10:59:27.219406 unit2 kernel: audit: type=1400 audit(1797418767.217:199): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2365 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 10:59:27.219448 unit2 kernel: audit: type=1400 audit(1797418767.217:200): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2365 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 10:59:27.219471 unit2 kernel: audit: type=1400 audit(1797418767.217:201): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2365 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:14:28.050233 unit2 kernel: thunderbolt 0000:67:00.0: control channel starting...
+Dec 16 11:14:28.050801 unit2 kernel: thunderbolt 0000:67:00.0: starting TX ring 0
+Dec 16 11:14:28.050928 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 11:14:28.051023 unit2 kernel: thunderbolt 0000:67:00.0: starting RX ring 0
+Dec 16 11:14:28.051115 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+Dec 16 11:14:28.051210 unit2 kernel: thunderbolt 0000:67:00.0: 0: resuming switch
+Dec 16 11:14:28.051298 unit2 kernel: thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+Dec 16 11:14:28.051393 unit2 kernel: thunderbolt 0000:67:00.0: 0: disabling wakeup
+Dec 16 11:14:28.051483 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+Dec 16 11:14:28.051572 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+Dec 16 11:14:28.051656 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+Dec 16 11:14:28.051741 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+Dec 16 11:14:28.051830 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+Dec 16 11:14:28.070255 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+Dec 16 11:14:28.070947 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+Dec 16 11:14:28.071056 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+Dec 16 11:14:28.074747 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+Dec 16 11:14:28.075229 unit2 kernel: thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+Dec 16 11:14:28.075406 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN available
+Dec 16 11:14:28.075501 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+Dec 16 11:14:28.075594 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+Dec 16 11:14:28.075680 unit2 kernel: thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+Dec 16 11:14:28.075768 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN available
+Dec 16 11:14:28.075852 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+Dec 16 11:14:28.075934 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: DP IN available
+Dec 16 11:14:28.076023 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+Dec 16 11:14:28.134245 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+Dec 16 11:14:28.134950 unit2 kernel: thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+Dec 16 11:14:28.135067 unit2 kernel: thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+Dec 16 11:14:28.136175 unit2 kernel: thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+Dec 16 11:14:28.252180 unit2 kernel: thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+Dec 16 11:14:28.738177 unit2 kernel: thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+Dec 16 11:14:29.239168 unit2 kernel: thunderbolt 0-1: local UUID <uuid>
+Dec 16 11:14:29.239279 unit2 kernel: thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+Dec 16 11:14:29.239395 unit2 kernel: thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
+Dec 16 11:14:47.827291 unit2 kernel: thunderbolt 0000:67:00.0: 0: suspending switch
+Dec 16 11:14:47.828029 unit2 kernel: thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+Dec 16 11:14:47.828148 unit2 kernel: thunderbolt 0000:67:00.0: stopping RX ring 0
+Dec 16 11:14:47.828283 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+Dec 16 11:14:47.828390 unit2 kernel: thunderbolt 0000:67:00.0: stopping TX ring 0
+Dec 16 11:14:47.828491 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 11:14:47.828598 unit2 kernel: thunderbolt 0000:67:00.0: control channel stopped
+Dec 16 11:14:47.851222 unit2 kernel: audit: type=1400 audit(1797419687.849:202): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2716 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:14:47.851374 unit2 kernel: audit: type=1400 audit(1797419687.849:203): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2716 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:14:47.851400 unit2 kernel: audit: type=1400 audit(1797419687.849:204): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2716 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:14:47.851426 unit2 kernel: audit: type=1400 audit(1797419687.849:205): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2716 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:14:48.138213 unit2 kernel: thunderbolt 0000:67:00.0: control channel starting...
+Dec 16 11:14:48.138566 unit2 kernel: thunderbolt 0000:67:00.0: starting TX ring 0
+Dec 16 11:14:48.138765 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 11:14:48.138946 unit2 kernel: thunderbolt 0000:67:00.0: starting RX ring 0
+Dec 16 11:14:48.139069 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+Dec 16 11:14:48.139162 unit2 kernel: thunderbolt 0000:67:00.0: 0: resuming switch
+Dec 16 11:14:48.139250 unit2 kernel: thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+Dec 16 11:14:48.139336 unit2 kernel: thunderbolt 0000:67:00.0: 0: disabling wakeup
+Dec 16 11:14:48.139427 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+Dec 16 11:14:48.139514 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+Dec 16 11:14:48.139601 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+Dec 16 11:14:48.139687 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+Dec 16 11:14:48.139770 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+Dec 16 11:14:48.157180 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+Dec 16 11:14:48.157512 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+Dec 16 11:14:48.157716 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+Dec 16 11:14:48.157877 unit2 kernel: thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+Dec 16 11:14:48.158032 unit2 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+Dec 16 11:14:48.158200 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN available
+Dec 16 11:14:48.158349 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+Dec 16 11:14:48.158474 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+Dec 16 11:14:48.158565 unit2 kernel: thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+Dec 16 11:14:48.158653 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: DP IN available
+Dec 16 11:14:48.158741 unit2 kernel: thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+Dec 16 11:14:48.158835 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: DP IN available
+Dec 16 11:14:48.161868 unit2 kernel: thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+Dec 16 11:15:06.446211 unit2 kernel: thunderbolt 0000:67:00.0: 0: suspending switch
+Dec 16 11:15:06.451419 unit2 kernel: thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+Dec 16 11:15:06.451541 unit2 kernel: thunderbolt 0000:67:00.0: stopping RX ring 0
+Dec 16 11:15:06.451636 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+Dec 16 11:15:06.451724 unit2 kernel: thunderbolt 0000:67:00.0: stopping TX ring 0
+Dec 16 11:15:06.451817 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 11:15:06.451909 unit2 kernel: thunderbolt 0000:67:00.0: control channel stopped
+Dec 16 11:15:07.291228 unit2 kernel: thunderbolt 0000:67:00.0: control channel starting...
+Dec 16 11:15:07.291983 unit2 kernel: thunderbolt 0000:67:00.0: starting TX ring 0
+Dec 16 11:15:07.292124 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 11:15:07.292243 unit2 kernel: thunderbolt 0000:67:00.0: starting RX ring 0
+Dec 16 11:15:07.292354 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+Dec 16 11:15:07.292463 unit2 kernel: thunderbolt 0000:67:00.0: 0: resuming switch
+Dec 16 11:15:07.292561 unit2 kernel: thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+Dec 16 11:15:07.292660 unit2 kernel: thunderbolt 0000:67:00.0: 0: disabling wakeup
+Dec 16 11:15:07.294159 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+Dec 16 11:15:07.294272 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+Dec 16 11:15:07.294359 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: current mode: bi-directional, HiFi
+Dec 16 11:15:25.390379 unit2 kernel: thunderbolt 0000:67:00.0: 0: suspending switch
+Dec 16 11:15:25.391055 unit2 kernel: thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+Dec 16 11:15:25.391183 unit2 kernel: thunderbolt 0000:67:00.0: stopping RX ring 0
+Dec 16 11:15:25.391277 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+Dec 16 11:15:25.391379 unit2 kernel: thunderbolt 0000:67:00.0: stopping TX ring 0
+Dec 16 11:15:25.391470 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 11:15:25.391561 unit2 kernel: thunderbolt 0000:67:00.0: control channel stopped
+Dec 16 11:15:26.235238 unit2 kernel: thunderbolt 0000:67:00.0: control channel starting...
+Dec 16 11:15:26.236031 unit2 kernel: thunderbolt 0000:67:00.0: starting TX ring 0
+Dec 16 11:15:26.236247 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 11:15:26.236440 unit2 kernel: thunderbolt 0000:67:00.0: starting RX ring 0
+Dec 16 11:15:26.236533 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+Dec 16 11:15:26.236628 unit2 kernel: thunderbolt 0000:67:00.0: 0: resuming switch
+Dec 16 11:15:26.236723 unit2 kernel: thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+Dec 16 11:15:26.236823 unit2 kernel: thunderbolt 0000:67:00.0: 0: disabling wakeup
+Dec 16 11:15:26.236915 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+Dec 16 11:15:26.237010 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+Dec 16 11:15:26.237108 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: current mode: bi-directional, HiFi
+Dec 16 11:15:44.118207 unit2 kernel: thunderbolt 0000:67:00.0: 0: suspending switch
+Dec 16 11:15:44.118988 unit2 kernel: thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+Dec 16 11:15:44.119227 unit2 kernel: thunderbolt 0000:67:00.0: stopping RX ring 0
+Dec 16 11:15:44.119416 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+Dec 16 11:15:44.119554 unit2 kernel: thunderbolt 0000:67:00.0: stopping TX ring 0
+Dec 16 11:15:44.119655 unit2 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+Dec 16 11:15:44.119747 unit2 kernel: thunderbolt 0000:67:00.0: control channel stopped
+Dec 16 11:15:44.963238 unit2 kernel: thunderbolt 0000:67:00.0: control channel starting...
+Dec 16 11:15:44.966704 unit2 kernel: thunderbolt 0000:67:00.0: starting TX ring 0
+Dec 16 11:15:44.966840 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+Dec 16 11:15:44.966937 unit2 kernel: thunderbolt 0000:67:00.0: starting RX ring 0
+Dec 16 11:15:44.967028 unit2 kernel: thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+Dec 16 11:15:44.967174 unit2 kernel: thunderbolt 0000:67:00.0: 0: resuming switch
+Dec 16 11:15:44.967348 unit2 kernel: thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+Dec 16 11:15:44.967519 unit2 kernel: thunderbolt 0000:67:00.0: 0: disabling wakeup
+Dec 16 11:15:44.967687 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+Dec 16 11:15:44.967857 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+Dec 16 11:15:44.968020 unit2 kernel: thunderbolt 0000:67:00.0: 0: TMU: current mode: bi-directional, HiFi
+Dec 16 11:15:56.571196 unit2 kernel: audit: type=1400 audit(1797419756.569:206): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2964 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:15:56.571338 unit2 kernel: audit: type=1400 audit(1797419756.569:207): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2964 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:15:56.571361 unit2 kernel: audit: type=1400 audit(1797419756.569:208): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2964 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+Dec 16 11:15:56.571393 unit2 kernel: audit: type=1400 audit(1797419756.569:209): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2964 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
