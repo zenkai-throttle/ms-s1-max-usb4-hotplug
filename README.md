@@ -97,6 +97,21 @@ Both machines were booted with no cable between them, stock distro driver (`7.3.
 
 One run only. Full kernel logs of both machines: [logs/first-plug-20261216/](logs/first-plug-20261216/) (kernel messages only; MAC addresses, serial numbers and UUIDs redacted; `unit1` timestamps are JST, `unit2` timestamps are UTC).
 
+## Same-machine loop and another cable (2026-12-16)
+
+Two more cold-plug tests, each booted with nothing on the rear ports, stock distro driver, `thunderbolt.dyndbg=+p`. In both the link dropped shortly after the plug and no XDomain appeared. One run each.
+
+| Test | Cable | Hot unplug after hot plug |
+|---|---|---|
+| unit1 rear port to unit1 rear port | 80 Gb/s Thunderbolt 5 | about 147 ms, both ports (`0:1` and `0:3`) |
+| unit1 to unit2, rear to rear | 40 Gb/s USB4 (UGREEN) | about 133 ms (unit1), 135 ms (unit2) |
+
+In the loop test `0:3` dropped too, although the driver had not started handling it yet (its `hotplug: scanning` only comes later).
+
+NVM version reads 61.83 on both machines. System BIOS is 1.09 on unit1 and 1.12 on unit2.
+
+Full kernel logs: [logs/cable-tests-20261216/](logs/cable-tests-20261216/) (MAC addresses, serial numbers, UUIDs, IP addresses and user/host names redacted or replaced; `unit1` timestamps are JST, `unit2` timestamps are UTC).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
