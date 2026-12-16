@@ -112,6 +112,30 @@ NVM version reads 61.83 on both machines. System BIOS is 1.09 on unit1 and 1.12 
 
 Full kernel logs: [logs/cable-tests-20261216/](logs/cable-tests-20261216/) (MAC addresses, serial numbers, UUIDs, IP addresses and user/host names redacted or replaced; `unit1` timestamps are JST, `unit2` timestamps are UTC).
 
+## With a 1000 ms delay, the first plug works (2026-12-17)
+
+Same cold-plug flow as above (both machines booted with no cable, then one 80 Gb/s cable, rear to rear), with the [test patch](xdomain-retimer-delay.diff) and `thunderbolt.xdomain_retimer_delay_ms=1000` on both machines.
+
+The first plug worked: 80 Gb/s, XDomain found. unit1 (unit2 shows the same sequence):
+
+```
+00:07:12.376543 hot plug event on 0:1
+00:07:12.377671 host scan: delay 1000 ms
+00:07:12.939435 hot unplug event on 0:1     <- during the delay
+00:07:13.103418 hot plug event on 0:1
+00:07:13.430402 reading NVM authentication status of retimers
+00:07:13.734449 hotplug: no switch found
+00:07:13.735169 host scan: delay 1000 ms
+00:07:14.773401 reading NVM authentication status of retimers
+00:07:16.310595 0-1: new host found
+```
+
+The link drops once about 560 ms after the plug, before the driver has started the retimer scan, and comes back about 160 ms later. With the stock driver the unplug came 85-150 ms after `reading NVM authentication status of retimers` and the link never came back. Our reading is that the sideband access collides with the link while it is still settling; this is not proven.
+
+Replugging afterwards recovered every time (6 disconnects, 6 times `new host found`).
+
+One boot only. Full kernel logs: [logs/delay-first-plug-20261217/](logs/delay-first-plug-20261217/) (same redaction as above; `unit1` timestamps are JST, `unit2` timestamps are UTC).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
