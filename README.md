@@ -136,12 +136,28 @@ Replugging afterwards recovered every time (6 disconnects, 6 times `new host fou
 
 One boot only. Full kernel logs: [logs/delay-first-plug-20261217/](logs/delay-first-plug-20261217/) (same redaction as above; `unit1` timestamps are JST, `unit2` timestamps are UTC).
 
+## Without the retimer scan, the link still drops once but comes back (2026-12-17)
+
+Same cold-plug flow, with the [test patch](xdomain-retimer-delay.diff), `thunderbolt.xdomain_retimer_delay_ms=0` and `thunderbolt.xdomain_skip_retimer=Y` on both machines (no delay, `tb_retimer_scan()` not called in the XDomain path).
+
+The first plug and then 6 replugs all ended with `new host found` on both machines (no failures). unit1, first plug:
+
+```
+22:26:17.736481 hot plug event on 0:1
+22:26:17.737401 host scan: delay 0 ms, skip retimer 1
+22:26:17.849549 hot unplug event on 0:1
+22:26:18.014509 hot plug event on 0:1
+22:26:19.282140 0-1: new host found
+```
+
+In all 7 plugs the link dropped once, 40-128 ms after the hot plug, and came back 164-169 ms later. One boot only. Full kernel logs: [logs/skip-retimer-20261217/](logs/skip-retimer-20261217/) (same redaction as above; `unit1` timestamps are JST, `unit2` timestamps are UTC).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
 
 - `thunderbolt.xdomain_retimer_delay_ms` — wait before reading retimers when the other end is another host (0 = original behaviour)
-- `thunderbolt.xdomain_skip_retimer` — do not read them at all (**untested**)
+- `thunderbolt.xdomain_skip_retimer` — do not read them at all
 
 It sleeps while holding `tb->lock`. It is a diagnostic aid, not a proper fix. With Secure Boot the rebuilt module must be signed with an enrolled key. Replacing your Thunderbolt driver is at your own risk.
 
