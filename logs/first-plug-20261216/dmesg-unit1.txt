@@ -1170,7 +1170,7 @@ Dec 16 19:57:18.009918 unit1 kernel: thunderbolt 0000:67:00.0: 0:  DP main: 6
 Dec 16 19:57:18.009978 unit1 kernel: thunderbolt 0000:67:00.0: 0:  PCIe: 80
 Dec 16 19:57:18.010035 unit1 kernel: thunderbolt 0000:67:00.0: 0:  DMA: 40
 Dec 16 19:57:18.010091 unit1 kernel: thunderbolt 0000:67:00.0: 0: DROM version: 3
-Dec 16 19:57:18.010151 unit1 kernel: thunderbolt 0000:67:00.0: 0: uid: 0xa2da570000006f47
+Dec 16 19:57:18.010151 unit1 kernel: thunderbolt 0000:67:00.0: 0: uid: <redacted>
 Dec 16 19:57:18.010209 unit1 kernel: thunderbolt 0000:67:00.0:  Port 1: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
 Dec 16 19:57:18.010267 unit1 kernel: thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
 Dec 16 19:57:18.010327 unit1 kernel: thunderbolt 0000:67:00.0:   Max counters: 4
@@ -1326,7 +1326,7 @@ Dec 16 19:57:18.026610 unit1 kernel: thunderbolt 0000:bf:00.5: 0:  USB3: 24
 Dec 16 19:57:18.026658 unit1 kernel: thunderbolt 0000:bf:00.5: 0:  DP AUX: 1
 Dec 16 19:57:18.026706 unit1 kernel: thunderbolt 0000:bf:00.5: 0:  PCIe: 32
 Dec 16 19:57:18.026755 unit1 kernel: thunderbolt 0000:bf:00.5: 0:  DMA: 32
-Dec 16 19:57:18.027548 unit1 kernel: thunderbolt 0000:bf:00.5: 0: uid: 0x684006d00438ee4f
+Dec 16 19:57:18.027548 unit1 kernel: thunderbolt 0000:bf:00.5: 0: uid: <redacted>
 Dec 16 19:57:18.027598 unit1 kernel: thunderbolt 0000:bf:00.5:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: NHI (0x2))
 Dec 16 19:57:18.027647 unit1 kernel: thunderbolt 0000:bf:00.5:   Max hop id (in/out): 2/2
 Dec 16 19:57:18.027695 unit1 kernel: thunderbolt 0000:bf:00.5:   Max counters: 3
@@ -1396,7 +1396,7 @@ Dec 16 19:57:18.052454 unit1 kernel: thunderbolt 0000:bf:00.6: 0:  USB3: 24
 Dec 16 19:57:18.052502 unit1 kernel: thunderbolt 0000:bf:00.6: 0:  DP AUX: 1
 Dec 16 19:57:18.052555 unit1 kernel: thunderbolt 0000:bf:00.6: 0:  PCIe: 32
 Dec 16 19:57:18.052602 unit1 kernel: thunderbolt 0000:bf:00.6: 0:  DMA: 32
-Dec 16 19:57:18.052649 unit1 kernel: thunderbolt 0000:bf:00.6: 0: uid: 0x684006d10438ee4f
+Dec 16 19:57:18.052649 unit1 kernel: thunderbolt 0000:bf:00.6: 0: uid: <redacted>
 Dec 16 19:57:18.052696 unit1 kernel: thunderbolt 0000:bf:00.6:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: NHI (0x2))
 Dec 16 19:57:18.052744 unit1 kernel: thunderbolt 0000:bf:00.6:   Max hop id (in/out): 2/2
 Dec 16 19:57:18.052792 unit1 kernel: thunderbolt 0000:bf:00.6:   Max counters: 3
