@@ -2,13 +2,18 @@
 
 Notes, logs and a small test patch for a hotplug problem between two **MINISFORUM MS-S1 MAX (AMD Ryzen AI Max+ 395)** boxes connected through their rear **Intel JHL9580** USB4 v2 ports on Linux.
 
-**Short version:** unplug a cable, plug it back in, and the port often stays dead until reboot. Waiting a moment before the driver runs its retimer scan avoided it in every trial we ran with the delay.
+**Short version:** plug a cable between the two boxes (again, or for the first time after boot) and the port often stays dead until reboot. In our logs the link drops once shortly after the plug even when the driver does not touch the retimers, and then comes back by itself. With the stock driver the drop arrives while the retimer scan is using the sideband, and the link does not come back. Delaying the scan, or skipping it, avoided the dead port in every run we tried that way. This is our reading from a small number of runs, not a proven cause.
 
 This is a measurement log by one person with an AI coding assistant (Claude Code). A human operated the machines and did the replugging. We do **not** claim to know the root cause.
 
 ## 日本語の要約
 
-2台を USB4 v2（背面・80Gbps）で直接つなぐと、抜き差しの後に口が戻らなくなることがありました（再起動するまで）。ドライバがリタイマー（信号の中継部品）を探しに行く処理の前に **0.3〜1 秒待つ**と、試した 40 回はすべて戻りました。背面の口ではリタイマーは1つも見つかりませんが、探す処理は動いています。前面の USB4（AMD）では起きていません。原因は特定していません。
+2 台を USB4 v2（背面・80 Gbps）で直接つなぐと、口が戻らなくなることがあります（再起動するまで）。抜き差しだけでなく、起動してから最初に挿したときにも起きました。
+
+- 挿した直後に接続が一度切れます。ドライバがリタイマー（信号の中継部品）を読まないようにしても切れますが、その場合は自分で戻ります。
+- 標準のドライバは、リタイマーを読んでいる最中に切れて、そのまま戻りません。
+- 読む前に 0.3〜1 秒待つか、読まないようにすると、その方法で試した回はすべて戻りました。
+- 前面の USB4（AMD）では起きていません。原因は特定していません。試した回数は少なく、2 台 1 組の結果です。
 
 ## Setup
 
@@ -26,13 +31,25 @@ This is a measurement log by one person with an AI coding assistant (Claude Code
 | JHL9580 (rear) | none | 6 | **6** | 6-45 s |
 | JHL9580 (rear) | 300 ms | 10 | 0 | about 5 s |
 | JHL9580 (rear) | 1000 ms | 30 | 0 | 9-37 s |
+| JHL9580 (rear) | 1000 ms, 2026-12-17 | 6 | 0 | not recorded |
+| JHL9580 (rear) | no delay, retimer scan skipped, 2026-12-17 | 6 | 0 | about 7-8 s |
 | AMD USB4 (front) | none | 8 | 0 | about 5 s |
 | JHL9580 (rear) | none, stock driver, `pcie_aspm.policy=performance` | 3 | **3** | about 7.5-8.7 s |
 | JHL9580 (rear) | none, stock driver, freshly reinstalled Ubuntu on one box (ASPM `default`) | 1 | **1** | about 6 s |
 
-The last two rows were run on 2026-12-01, after the other rows. `pcie_aspm.policy=performance` (confirmed in `/sys/module/pcie_aspm/parameters/policy`) did not change the result. In each trial the unplug notification came about 0.14-0.17 s after the plug notification, as in the log below.
-
 One of the "none" trials used a 6 s unplug, the same timing as the 300 ms and front rows, and the port stayed dead.
+
+The two `pcie_aspm` / reinstalled rows were run on 2026-12-01. `pcie_aspm.policy=performance` (confirmed in `/sys/module/pcie_aspm/parameters/policy`) did not change the result. In each of those trials the unplug notification came about 0.14-0.17 s after the plug notification, as in the log below. Keeping the host router, the NHI and the bridges above it out of runtime suspend did not help either (6 of 6 stayed dead, see [Runtime PM check](#runtime-pm-check-2026-12-16)).
+
+First plug after booting with nothing connected (one run each):
+
+| Cable | Retimer scan | Result |
+|---|---|---|
+| unit1 to unit2, 80 Gb/s | stock driver | failed |
+| unit1 to unit2, 40 Gb/s | stock driver | failed |
+| unit1 to itself, 80 Gb/s | stock driver | failed |
+| unit1 to unit2, 80 Gb/s | 1000 ms delay | worked |
+| unit1 to unit2, 80 Gb/s | no delay, skipped | worked |
 
 - "none": 2 trials with the unmodified distro driver, 4 with modified builds whose discovery path was unchanged (two of them the same module with the delay set to 0).
 - The 300 ms trials all used the same cable/port.
@@ -43,6 +60,8 @@ One of the "none" trials used a 6 s unplug, the same timing as the 300 ms and fr
 Without the delay ([logs/stock-driver-port-stays-down.txt](logs/stock-driver-port-stays-down.txt)): an unplug event arrives about 150 ms after the plug, while the retimer scan is using the sideband, and no further plug event ever comes.
 
 With the delay ([logs/delay-1000ms-link-comes-back.txt](logs/delay-1000ms-link-comes-back.txt)): the same unplug arrives, then a plug event follows, and the host is found a few seconds later.
+
+With the retimer scan skipped ([logs/skip-retimer-20261217/](logs/skip-retimer-20261217/)): the same drop still happens, 40-128 ms after the plug, and the link comes back 164-169 ms later. So the drop itself does not depend on the scan.
 
 ## Things that did not recover a dead port
 
