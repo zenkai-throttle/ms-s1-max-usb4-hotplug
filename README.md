@@ -171,6 +171,32 @@ The first plug and then 6 replugs all ended with `new host found` on both machin
 
 In all 7 plugs the link dropped once, 40-128 ms after the hot plug, and came back 164-169 ms later. One boot only. Full kernel logs: [logs/skip-retimer-20261217/](logs/skip-retimer-20261217/) (same redaction as above; `unit1` timestamps are JST, `unit2` timestamps are UTC).
 
+## Maintainer's retimer.c bail-out patch, same-machine loop, stock vs patched (2026-12-18)
+
+Mika Westerberg suggested a test patch that makes `tb_retimer_scan()` return as soon as a retimer sideband transaction times out (`-ETIMEDOUT`) instead of going on. Applied to Ubuntu `linux-oem-7.3 7.3.0-1004.4` as [mika-retimer-timeout-bailout.diff](mika-retimer-timeout-bailout.diff) (one change from the original: `tb_retimer_nvm_authenticate_status()` has no `status_len` argument in this tree, so the same logic is applied without it).
+
+Setup: unit1 only, rear port `0:1` to rear port `0:3` with one 80 Gb/s cable, booted with nothing connected, `thunderbolt.dyndbg=+p`, `tbtrace` enabled, one plug, then unplug one end and plug it again. Same procedure for both drivers, one run each:
+
+| | First plug after boot | Replug (cable out for) |
+|---|---|---|
+| Patched | came up (both ports Gen 4, x2, CL0) | failed (6.6 s) |
+| Stock | came up | failed (9.3 s) |
+
+Replug, patched (ms after the hot plug event): unplug event at 92 (`0:1`) and 95 (`0:3`); `0:1` `no switch found` at about 500; `0:3` `link is not up (state: 1), retrying...` 7 times, then `is unplugged (state: 7)` at about 1230. Both ports stay at `link=none`, adapter state 1.
+
+Replug, stock: unplug event at 107; `disabling sideband transactions` at about 604; `no switch found` at about 1100; `0:3` retries twice, then `is unplugged (state: 7)`. Both ports stay at `link=none`, adapter state 1.
+
+Registers read after the failure (`tbdump -r 0 -a N -N 1 -vv`), about 40 s later and again about a minute later with the same values:
+
+| | `PORT_CS_1` adapter 1 | `PORT_CS_1` adapter 3 | `LANE_ADP_CS_1` |
+|---|---|---|---|
+| Patched | `0x80120408` (Pending=1, retimer index 1) | `0x03220008` (Pending=0, No Response=1) | adapter state 1 (Training), Gen 4, x2 |
+| Stock | `0x81220408` (Pending=1, retimer index 2) | `0x03220008` | adapter state 1 (Training), Gen 4, x2 |
+
+What this shows, and what it does not: the patch makes the scan give up earlier (about 500 ms instead of about 1.1 s) but the port does not come back in either case, and the Pending bit on adapter 1 stays set. The unplug about 100 ms after the plug also happens with no second host. The first plug did not drop in these two runs, unlike the 2026-12-16 loop test above (147 ms), so the first-plug behaviour of the loop is not consistent between boots and we do not know why. One run each; this is not statistics.
+
+The trace of the first plug lost its first ~20 ms (the buffer was drained by mistake while dumping), so only the replug traces are included. Full kernel logs and traces: [logs/mika-patch-20261218/](logs/mika-patch-20261218/) (MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted, UFW lines removed; times are seconds since boot).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
@@ -178,7 +204,7 @@ In all 7 plugs the link dropped once, 40-128 ms after the hot plug, and came bac
 - `thunderbolt.xdomain_retimer_delay_ms` — wait before reading retimers when the other end is another host (0 = original behaviour)
 - `thunderbolt.xdomain_skip_retimer` — do not read them at all
 
-It sleeps while holding `tb->lock`. It is a diagnostic aid, not a proper fix. With Secure Boot the rebuilt module must be signed with an enrolled key. Replacing your Thunderbolt driver is at your own risk.
+It sleeps while holding `tb->lock`. It is a diagnostic aid, not a proper fix. The diff for the maintainer's retimer.c bail-out is a separate file, see the section above. With Secure Boot the rebuilt module must be signed with an enrolled key. Replacing your Thunderbolt driver is at your own risk.
 
 ## License
 

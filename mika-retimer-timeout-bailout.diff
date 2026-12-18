@@ -1,0 +1,79 @@
+--- a/drivers/thunderbolt/retimer.c
++++ b/drivers/thunderbolt/retimer.c
+@@ -194,9 +194,9 @@
+ 	return ret;
+ }
+ 
+-static void tb_retimer_nvm_authenticate_status(struct tb_port *port, u32 *status)
++static int tb_retimer_nvm_authenticate_status(struct tb_port *port, u32 *status)
+ {
+-	int i;
++	int i, ret = 0;
+ 
+ 	tb_port_dbg(port, "reading NVM authentication status of retimers\n");
+ 
+@@ -206,9 +206,12 @@
+ 	 * device instance.
+ 	 */
+ 	for (i = 1; i <= TB_MAX_RETIMER_INDEX; i++) {
+-		if (usb4_port_retimer_nvm_authenticate_status(port, i, &status[i]))
++		ret = usb4_port_retimer_nvm_authenticate_status(port, i, &status[i]);
++		if (ret)
+ 			break;
+ 	}
++
++	return ret;
+ }
+ 
+ static void tb_retimer_set_inbound_sbtx(struct tb_port *port)
+@@ -524,7 +527,9 @@
+ 	 * Immediately after sending enumerate retimers read the
+ 	 * authentication status of each retimer.
+ 	 */
+-	tb_retimer_nvm_authenticate_status(port, status);
++	ret = tb_retimer_nvm_authenticate_status(port, status);
++	if (ret == -ETIMEDOUT)
++		return ret;
+ 
+ 	/*
+ 	 * Enable sideband channel for each retimer. We can do this
+@@ -539,10 +544,13 @@
+ 		 * port).
+ 		 */
+ 		ret = usb4_port_retimer_is_last(port, i);
+-		if (ret > 0)
++		if (ret > 0) {
+ 			last_idx = i;
+-		else if (ret < 0)
++		} else if (ret < 0) {
++			if (ret == -ETIMEDOUT)
++				return ret;
+ 			break;
++		}
+ 
+ 		max = i;
+ 	}
+@@ -554,9 +562,13 @@
+ 	/* Add retimers if they do not exist already */
+ 	for (i = 1; i <= max; i++) {
+ 		struct tb_retimer *rt;
++		int cable;
+ 
+ 		/* Skip cable retimers */
+-		if (usb4_port_retimer_is_cable(port, i))
++		cable = usb4_port_retimer_is_cable(port, i);
++		if (cable == -ETIMEDOUT)
++			return cable;
++		if (cable)
+ 			continue;
+ 
+ 		rt = tb_port_find_retimer(port, i);
+@@ -564,6 +576,8 @@
+ 			put_device(&rt->dev);
+ 		} else if (add) {
+ 			ret = tb_retimer_add(port, i, status[i], i <= last_idx);
++			if (ret == -ETIMEDOUT)
++				return ret;
+ 			if (ret && ret != -EOPNOTSUPP)
+ 				break;
+ 		}
