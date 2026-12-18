@@ -32,7 +32,7 @@ hot unplug event on 0:1          <- about 90-150 ms after the plug, nobody pulle
 0:1: hotplug: no switch found          (about 1.1 s)
 ```
 
-After that no further hot plug event arrives and the port stays at `link=none`, adapter state 1 (Training). `PORT_CS_1` on adapter 1 keeps `Pending=1` and does not clear (`0x81220408` with the stock driver, `0x80120408` with the bail-out patch). A reboot always recovered a dead port. Replug, NHI unbind/bind, `PORT_CS_19.DPR` port reset and runtime-PM changes did not. A `LANE_ADP_CS_1.LD` toggle revived a port that was dead after the first plug after boot (2 of 2), but not one that was dead after a replug (0 of 4); see README.
+After that no further hot plug event arrives and the port stays at `link=none`, adapter state 1 (Training). `PORT_CS_1` on adapter 1 keeps `Pending=1` and does not clear (`0x81220408` with the stock driver, `0x80120408` with the bail-out patch). A reboot always recovered a dead port. Replug, NHI unbind/bind, `PORT_CS_19.DPR` port reset and runtime-PM changes did not. A `LANE_ADP_CS_1.LD` toggle revived a port that was dead after the first plug after boot (3 of 3), and rarely one that was dead after a replug (1 of 8); see README.
 
 ## Results so far
 
@@ -46,8 +46,8 @@ After that no further hot plug event arrives and the port stays at `link=none`, 
 | 300 ms / 1000 ms delay before the retimer scan | 10 / 36 | none |
 | Retimer scan skipped (link still drops once, then comes back) | 7 | none |
 | Front USB4 (AMD) ports, stock driver | 8 | none |
-| `LANE_ADP_CS_1.LD` 1 s toggle on a port that is dead after the first plug (needs a `lane_disable` sysfs file, see README) | 2 | revived 2 |
-| Same toggle on a port that is dead after a replug | 4 | revived 0 |
+| `LANE_ADP_CS_1.LD` 1 s toggle on a port that is dead after the first plug (needs a `lane_disable` sysfs file, see README) | 3 | revived 3 |
+| Same toggle on a port that is dead after a replug | 8 | revived 1 |
 
 The drop about 100 ms after the plug is **not** caused by the retimer read: with the scan skipped it still happens, and recovers 164-169 ms later. With the stock driver the drop lands while a sideband transaction is pending, and the port does not recover. It also happens without a second host (loopback). We do not know what causes the drop (PD firmware has not been checked).
 

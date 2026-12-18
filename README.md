@@ -207,15 +207,15 @@ Setup: unit1 only, rear port `0:1` to rear port `0:3` with one 80 Gb/s cable, st
 
 | Dead port after | Trials | Revived by the toggle |
 |---|---|---|
-| the first plug after boot | 2 | **2** |
-| a replug (the link had been up) | 4 | **0** |
+| the first plug after boot | 3 | **3** |
+| a replug (the link had been up) | 8 | **1** |
 
-- In 2 of the 4 boots the first plug came up (no toggle needed there).
+- In 5 of the 8 boots the first plug came up (no toggle needed there).
 - When it revived (about 0.17 s after `LD=0`): `hotplug: scanning`, `link is up (state: 2)`, the retimer read (`disabling sideband transactions`, `no switch found` as in every run), and about 1.9 s after the `LD=0` write `new host found` on both `0-1` and `0-3`. No reboot.
-- In the 4 replug cases `PORT_CS_1` on adapter 1 was `0x00000000` in two and `0x81220408` (Pending=1) in two; neither revived. On the first of them we also tried a second identical toggle, a toggle on adapter 3, and both adapters with `LD=1` for 3 s: no effect.
+- In the 8 replug cases `PORT_CS_1` on adapter 1 was `0x00000000` in two (neither revived) and `0x81220408` (Pending=1) in six. The one that revived (boot 7) had Pending=1; afterwards `PORT_CS_1` read `0x03220008`. On the first replug case we also tried a second identical toggle, a toggle on adapter 3, and both adapters with `LD=1` for 3 s: no effect.
 - Small numbers, one machine. We do not know why the two kinds of dead port differ.
 
-Kernel logs (full boot logs; MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted, UFW lines removed; times are seconds since boot): [logs/ld-20261219/](logs/ld-20261219/). `boot1` is the first boot of the series (first plug dead, revived, then a replug that stayed dead, then the variants); `boot2` to `boot4` are one boot each.
+Kernel logs (full boot logs; MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted, UFW lines removed; times are seconds since boot): [logs/ld-20261219/](logs/ld-20261219/). `boot1` is the first boot of the series (first plug dead, revived, then a replug that stayed dead, then the variants); `boot2` to `boot8` are one boot each.
 
 ## Test patch
 
