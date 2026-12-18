@@ -1572,7 +1572,7 @@ Dec 17 22:22:43.847166 unit1 systemd[1]: Mounted sys-fs-fuse-connections.mount -
 Dec 17 22:22:43.847171 unit1 systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
 Dec 17 22:22:43.847176 unit1 systemd[1]: Finished systemd-modules-load.service - Load Kernel Modules.
 Dec 17 22:22:43.847201 unit1 systemd-journald[833]: Collecting audit messages is disabled.
-Dec 17 22:22:43.847214 unit1 systemd[1]: Starting watchdog.service - Load sp5100_tco watchdog (Ubuntu deny-lists watchdog drivers; W-245)...
+Dec 17 22:22:43.847214 unit1 systemd[1]: Starting watchdog.service - Load sp5100_tco watchdog (Ubuntu deny-lists watchdog drivers)...
 Dec 17 22:22:43.847220 unit1 systemd[1]: Starting systemd-sysctl.service - Apply Kernel Variables...
 Dec 17 22:22:43.847225 unit1 systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
 Dec 17 22:22:43.847551 unit1 systemd[1]: Started systemd-journald.service - Journal Service.
@@ -1851,7 +1851,6 @@ Dec 17 22:22:57.343271 unit1 kernel: thunderbolt 0000:67:00.0: disabling interru
 Dec 17 22:22:57.343447 unit1 kernel: thunderbolt 0000:67:00.0: stopping TX ring 0
 Dec 17 22:22:57.343629 unit1 kernel: thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
 Dec 17 22:22:57.343711 unit1 kernel: thunderbolt 0000:67:00.0: control channel stopped
-Dec 17 22:22:58.350119 unit1 kernel: [UFW BLOCK] IN=enp97s0 OUT= MAC=xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:08:00 SRC=0.0.0.0 DST=224.0.0.1 LEN=32 TOS=0x00 PREC=0xC0 TTL=1 ID=0 DF PROTO=2 
 Dec 17 22:23:04.901496 unit1 kernel: audit: type=1400 audit(1797513784.899:196): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2750 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:23:04.901571 unit1 kernel: audit: type=1400 audit(1797513784.899:197): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=2750 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:23:04.901591 unit1 kernel: audit: type=1400 audit(1797513784.899:198): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=2750 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
@@ -1870,7 +1869,6 @@ Dec 17 22:23:07.051584 unit1 kernel: thunderbolt 0000:bf:00.6: control channel s
 Dec 17 22:23:07.051640 unit1 kernel: thunderbolt 0000:bf:00.5: stopping TX ring 0
 Dec 17 22:23:07.051698 unit1 kernel: thunderbolt 0000:bf:00.5: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
 Dec 17 22:23:07.051754 unit1 kernel: thunderbolt 0000:bf:00.5: control channel stopped
-Dec 17 22:25:03.796486 unit1 kernel: [UFW BLOCK] IN=enp97s0 OUT= MAC=xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:08:00 SRC=0.0.0.0 DST=224.0.0.1 LEN=32 TOS=0x00 PREC=0xC0 TTL=1 ID=0 DF PROTO=2 
 Dec 17 22:25:26.347446 unit1 kernel: audit: type=1400 audit(1797513926.345:200): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=3123 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:25:26.347562 unit1 kernel: audit: type=1400 audit(1797513926.345:201): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=3123 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:25:26.347599 unit1 kernel: audit: type=1400 audit(1797513926.345:202): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=3123 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
@@ -1934,7 +1932,6 @@ Dec 17 22:26:55.108435 unit1 kernel: audit: type=1400 audit(1797514015.107:204):
 Dec 17 22:26:55.108601 unit1 kernel: audit: type=1400 audit(1797514015.107:205): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=3308 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:26:55.108627 unit1 kernel: audit: type=1400 audit(1797514015.107:206): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=3308 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:26:55.108648 unit1 kernel: audit: type=1400 audit(1797514015.107:207): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=3308 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
-Dec 17 22:27:09.234607 unit1 kernel: [UFW BLOCK] IN=enp97s0 OUT= MAC=xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:08:00 SRC=0.0.0.0 DST=224.0.0.1 LEN=32 TOS=0x00 PREC=0xC0 TTL=1 ID=0 DF PROTO=2 
 Dec 17 22:28:12.975835 unit1 kernel: thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
 Dec 17 22:28:12.976979 unit1 kernel: thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
 Dec 17 22:28:12.977355 unit1 kernel: thunderbolt 0-1: host disconnected
@@ -2014,7 +2011,6 @@ Dec 17 22:28:57.745695 unit1 kernel: audit: type=1400 audit(1797514137.744:211):
 Dec 17 22:29:09.154487 unit1 kernel: thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
 Dec 17 22:29:09.155310 unit1 kernel: thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
 Dec 17 22:29:09.155520 unit1 kernel: thunderbolt 0-1: host disconnected
-Dec 17 22:29:14.673534 unit1 kernel: [UFW BLOCK] IN=enp97s0 OUT= MAC=xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:08:00 SRC=0.0.0.0 DST=224.0.0.1 LEN=32 TOS=0x00 PREC=0xC0 TTL=1 ID=0 DF PROTO=2 
 Dec 17 22:29:17.378505 unit1 kernel: thunderbolt 0000:67:00.0: acking hot plug event on 0:1
 Dec 17 22:29:17.379336 unit1 kernel: thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
 Dec 17 22:29:17.379506 unit1 kernel: thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
@@ -2142,4 +2138,3 @@ Dec 17 22:31:03.064514 unit1 kernel: audit: type=1400 audit(1797514263.063:212):
 Dec 17 22:31:03.064612 unit1 kernel: audit: type=1400 audit(1797514263.063:213): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=3777 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:31:03.064624 unit1 kernel: audit: type=1400 audit(1797514263.063:214): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/nsswitch.conf" pid=3777 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
 Dec 17 22:31:03.064641 unit1 kernel: audit: type=1400 audit(1797514263.063:215): apparmor="DENIED" operation="open" class="file" profile="who" name="/etc/passwd" pid=3777 comm="who" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
-Dec 17 22:31:20.115428 unit1 kernel: [UFW BLOCK] IN=enp97s0 OUT= MAC=xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:08:00 SRC=0.0.0.0 DST=224.0.0.1 LEN=32 TOS=0x00 PREC=0xC0 TTL=1 ID=0 DF PROTO=2 
