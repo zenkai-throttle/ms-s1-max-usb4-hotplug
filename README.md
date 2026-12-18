@@ -4,6 +4,8 @@ Notes, logs and a small test patch for a hotplug problem between two **MINISFORU
 
 **Short version:** plug a cable between the two boxes (again, or for the first time after boot) and the port often stays dead until reboot. In our logs the link drops once shortly after the plug even when the driver does not touch the retimers, and then comes back by itself. With the stock driver the drop arrives while the retimer scan is using the sideband, and the link does not come back. Delaying the scan, or skipping it, avoided the dead port in every run we tried that way. This is our reading from a small number of runs, not a proven cause.
 
+**Reproduction steps and a one-page summary: [REPRODUCE.md](REPRODUCE.md).**
+
 This is a measurement log by one person with an AI coding assistant (Claude Code). A human operated the machines and did the replugging. We do **not** claim to know the root cause.
 
 ## 日本語の要約
