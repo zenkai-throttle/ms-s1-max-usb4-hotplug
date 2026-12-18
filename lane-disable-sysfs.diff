@@ -1,0 +1,64 @@
+--- a/drivers/thunderbolt/usb4_port.c
++++ b/drivers/thunderbolt/usb4_port.c
+@@ -64,8 +64,61 @@
+ }
+ static DEVICE_ATTR_RO(link);
+ 
++/* lane_disable: 1 = set LANE_ADP_CS_1.LD, 0 = clear it (W-317 experiment) */
++static ssize_t lane_disable_store(struct device *dev,
++	struct device_attribute *attr, const char *buf, size_t count)
++{
++	struct usb4_port *usb4 = tb_to_usb4_port_device(dev);
++	struct tb_port *port = usb4->port;
++	struct tb *tb = port->sw->tb;
++	unsigned int val;
++	u32 data;
++	int ret;
++
++	ret = kstrtouint(buf, 0, &val);
++	if (ret)
++		return ret;
++	if (val > 1)
++		return -EINVAL;
++
++	pm_runtime_get_sync(&usb4->dev);
++
++	if (mutex_lock_interruptible(&tb->lock)) {
++		ret = -ERESTARTSYS;
++		goto out_rpm;
++	}
++
++	if (tb_is_upstream_port(port) || !port->cap_phy) {
++		ret = -EBUSY;
++		goto out_unlock;
++	}
++
++	ret = tb_port_read(port, &data, TB_CFG_PORT,
++			   port->cap_phy + LANE_ADP_CS_1, 1);
++	if (ret)
++		goto out_unlock;
++	tb_port_info(port, "lane_disable: LANE_ADP_CS_1 before %#x\n", data);
++	if (val)
++		data |= LANE_ADP_CS_1_LD;
++	else
++		data &= ~LANE_ADP_CS_1_LD;
++	ret = tb_port_write(port, &data, TB_CFG_PORT,
++			    port->cap_phy + LANE_ADP_CS_1, 1);
++	tb_port_info(port, "lane_disable: LD=%u written (%#x): %d\n", val, data, ret);
++
++out_unlock:
++	mutex_unlock(&tb->lock);
++out_rpm:
++	pm_runtime_mark_last_busy(&usb4->dev);
++	pm_runtime_put_autosuspend(&usb4->dev);
++
++	return ret ? ret : count;
++}
++static DEVICE_ATTR_WO(lane_disable);
++
+ static struct attribute *common_attrs[] = {
+ 	&dev_attr_link.attr,
++	&dev_attr_lane_disable.attr,
+ 	NULL
+ };
+ 

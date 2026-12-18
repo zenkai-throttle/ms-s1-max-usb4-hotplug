@@ -199,6 +199,24 @@ What this shows, and what it does not: the patch makes the scan give up earlier 
 
 The trace of the first plug lost its first ~20 ms (the buffer was drained by mistake while dumping), so only the replug traces are included. Full kernel logs and traces: [logs/mika-patch-20261218/](logs/mika-patch-20261218/) (MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted, UFW lines removed; times are seconds since boot).
 
+## Reviving a dead port with a lane-disable toggle (2026-12-19)
+
+Mika Westerberg suggested toggling `LANE_ADP_CS_1.LD` on the dead port (`LD=1`, wait 1 s, `LD=0`). `tbset` could not be used here: the distro kernel has `CONFIG_USB4_DEBUGFS_WRITE` off, and when it is enabled Secure Boot lockdown makes the writable debugfs files unopenable, even for reading (`tbdump` then fails with `Operation not permitted`). So the same read-modify-write of `LANE_ADP_CS_1` is done from a root-only sysfs file `usb4_portN/lane_disable` added to the module: [lane-disable-sysfs.diff](lane-disable-sysfs.diff) (GPL-2.0, against `linux-oem-7.3 7.3.0-1004.4`, `usb4_port.c`; no other change). `ldtrial.sh` is the small script used to record the state and run the toggle.
+
+Setup: unit1 only, rear port `0:1` to rear port `0:3` with one 80 Gb/s cable, stock driver plus that sysfs file, `thunderbolt.dyndbg=+p`. Each trial: reboot with nothing connected, plug in; if the link came up, unplug one end and plug it again after 6-9 s. If the port was dead, toggle `LD` on adapter 1.
+
+| Dead port after | Trials | Revived by the toggle |
+|---|---|---|
+| the first plug after boot | 2 | **2** |
+| a replug (the link had been up) | 4 | **0** |
+
+- In 2 of the 4 boots the first plug came up (no toggle needed there).
+- When it revived (about 0.17 s after `LD=0`): `hotplug: scanning`, `link is up (state: 2)`, the retimer read (`disabling sideband transactions`, `no switch found` as in every run), and about 1.9 s after the `LD=0` write `new host found` on both `0-1` and `0-3`. No reboot.
+- In the 4 replug cases `PORT_CS_1` on adapter 1 was `0x00000000` in two and `0x81220408` (Pending=1) in two; neither revived. On the first of them we also tried a second identical toggle, a toggle on adapter 3, and both adapters with `LD=1` for 3 s: no effect.
+- Small numbers, one machine. We do not know why the two kinds of dead port differ.
+
+Kernel logs (full boot logs; MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted, UFW lines removed; times are seconds since boot): [logs/ld-20261219/](logs/ld-20261219/). `boot1` is the first boot of the series (first plug dead, revived, then a replug that stayed dead, then the variants); `boot2` to `boot4` are one boot each.
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
