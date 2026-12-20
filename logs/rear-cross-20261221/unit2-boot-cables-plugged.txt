@@ -1,0 +1,471 @@
+[    0.000000] Command line: BOOT_IMAGE=/vmlinuz-7.3.0-1004-oem root=/dev/mapper/ubuntu--vg-ubuntu--lv ro amdgpu.gttsize=114688 ttm.pages_limit=29360128 thunderbolt.dyndbg=+p crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+[    0.069031] Kernel command line: BOOT_IMAGE=/vmlinuz-7.3.0-1004-oem root=/dev/mapper/ubuntu--vg-ubuntu--lv ro amdgpu.gttsize=114688 ttm.pages_limit=29360128 thunderbolt.dyndbg=+p crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+[    0.885334] ACPI: bus type thunderbolt registered
+[    0.885370] thunderbolt 0000:67:00.0: enabling device (0000 -> 0002)
+[    0.885456] thunderbolt 0000:67:00.0: IOMMU DMA protection is disabled
+[    0.885461] thunderbolt 0000:67:00.0: total paths: 12
+[    0.988461] thunderbolt 0000:67:00.0: host router reset successful
+[    0.989093] thunderbolt 0000:67:00.0: allocating TX ring 0 of size 10
+[    0.989139] thunderbolt 0000:67:00.0: allocating RX ring 0 of size 10
+[    0.989179] thunderbolt 0000:67:00.0: control channel created
+[    0.989180] thunderbolt 0000:67:00.0: using software connection manager
+[    1.001574] thunderbolt 0000:67:00.0: created link from 0000:66:01.0
+[    1.013565] thunderbolt 0000:67:00.0: created link from 0000:66:03.0
+[    1.013713] thunderbolt 0000:67:00.0: NHI initialized, starting thunderbolt
+[    1.013714] thunderbolt 0000:67:00.0: control channel starting...
+[    1.013715] thunderbolt 0000:67:00.0: starting TX ring 0
+[    1.013736] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[    1.013738] thunderbolt 0000:67:00.0: starting RX ring 0
+[    1.013744] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[    1.013749] thunderbolt 0000:67:00.0: security level set to user
+[    1.013811] thunderbolt 0000:67:00.0: current switch config:
+[    1.013818] thunderbolt 0000:67:00.0:  USB4 Switch: 8087:5781 (Revision: 132, TB Version: 64)
+[    1.013822] thunderbolt 0000:67:00.0:   Max Port Number: 23
+[    1.013823] thunderbolt 0000:67:00.0:   Config:
+[    1.013824] thunderbolt 0000:67:00.0:    Upstream Port Number: 15 Depth: 0 Route String: 0x0 Enabled: 0, PlugEventsDelay: 10ms
+[    1.013828] thunderbolt 0000:67:00.0:    unknown1: 0x0 unknown4: 0x0
+[    1.014094] thunderbolt 0000:67:00.0: initializing Switch at 0x0 (depth: 0, up port: 15)
+[    1.014822] thunderbolt 0000:67:00.0: 0: credit allocation parameters:
+[    1.014823] thunderbolt 0000:67:00.0: 0:  USB3: 20
+[    1.014823] thunderbolt 0000:67:00.0: 0:  DP AUX: 1
+[    1.014824] thunderbolt 0000:67:00.0: 0:  DP main: 6
+[    1.014824] thunderbolt 0000:67:00.0: 0:  PCIe: 80
+[    1.014825] thunderbolt 0000:67:00.0: 0:  DMA: 40
+[    1.015457] thunderbolt 0000:67:00.0: 0: DROM version: 3
+[    1.015498] thunderbolt 0000:67:00.0: 0: uid: <redacted>
+[    1.015583] thunderbolt 0000:67:00.0:  Port 1: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.015584] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.015585] thunderbolt 0000:67:00.0:   Max counters: 4
+[    1.015585] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.015586] thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+[    1.015662] thunderbolt 0000:67:00.0:  Port 2: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.015662] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.015663] thunderbolt 0000:67:00.0:   Max counters: 0
+[    1.015663] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.015664] thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+[    1.015747] thunderbolt 0000:67:00.0:  Port 3: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.015748] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.015748] thunderbolt 0000:67:00.0:   Max counters: 4
+[    1.015749] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.015749] thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+[    1.015824] thunderbolt 0000:67:00.0:  Port 4: 0:5780 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.015825] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.015825] thunderbolt 0000:67:00.0:   Max counters: 0
+[    1.015825] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.015826] thunderbolt 0000:67:00.0:   Credits (total/control): 160/2
+[    1.015918] thunderbolt 0000:67:00.0:  Port 5: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.015919] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.015919] thunderbolt 0000:67:00.0:   Max counters: 4
+[    1.015920] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.015920] thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+[    1.015980] thunderbolt 0000:67:00.0:  Port 6: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.015980] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.015981] thunderbolt 0000:67:00.0:   Max counters: 0
+[    1.015981] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.015981] thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+[    1.016074] thunderbolt 0000:67:00.0:  Port 7: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.016075] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.016075] thunderbolt 0000:67:00.0:   Max counters: 4
+[    1.016075] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.016076] thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+[    1.016135] thunderbolt 0000:67:00.0:  Port 8: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.016135] thunderbolt 0000:67:00.0:   Max hop id (in/out): 31/31
+[    1.016136] thunderbolt 0000:67:00.0:   Max counters: 0
+[    1.016136] thunderbolt 0000:67:00.0:   NFC Credits: 0x8a000000
+[    1.016136] thunderbolt 0000:67:00.0:   Credits (total/control): 160/0
+[    1.016157] thunderbolt 0000:67:00.0:  Port 9: 0:5780 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+[    1.016157] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016158] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016158] thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+[    1.016159] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016179] thunderbolt 0000:67:00.0:  Port 10: 0:5780 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+[    1.016180] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016180] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016181] thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+[    1.016181] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016217] thunderbolt 0000:67:00.0:  Port 11: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0102))
+[    1.016217] thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+[    1.016218] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016218] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016218] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016254] thunderbolt 0000:67:00.0:  Port 12: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0102))
+[    1.016255] thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+[    1.016256] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016256] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016256] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016277] thunderbolt 0000:67:00.0:  Port 13: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+[    1.016277] thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+[    1.016278] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016278] thunderbolt 0000:67:00.0:   NFC Credits: 0x100000d
+[    1.016279] thunderbolt 0000:67:00.0:   Credits (total/control): 16/0
+[    1.016299] thunderbolt 0000:67:00.0:  Port 14: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+[    1.016300] thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+[    1.016300] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016300] thunderbolt 0000:67:00.0:   NFC Credits: 0x100000d
+[    1.016301] thunderbolt 0000:67:00.0:   Credits (total/control): 16/0
+[    1.016352] thunderbolt 0000:67:00.0:  Port 15: 0:5780 (Revision: 0, TB Version: 1, Type: NHI (0x2))
+[    1.016353] thunderbolt 0000:67:00.0:   Max hop id (in/out): 11/11
+[    1.016353] thunderbolt 0000:67:00.0:   Max counters: 4
+[    1.016354] thunderbolt 0000:67:00.0:   NFC Credits: 0x41c00000
+[    1.016354] thunderbolt 0000:67:00.0:   Credits (total/control): 28/0
+[    1.016354] thunderbolt 0000:67:00.0: 0:16: disabled by eeprom
+[    1.016375] thunderbolt 0000:67:00.0:  Port 17: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.016376] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016377] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016377] thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+[    1.016377] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016398] thunderbolt 0000:67:00.0:  Port 18: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.016398] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016399] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016399] thunderbolt 0000:67:00.0:   NFC Credits: 0x40800000
+[    1.016400] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016436] thunderbolt 0000:67:00.0:  Port 19: 0:5780 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0102))
+[    1.016437] thunderbolt 0000:67:00.0:   Max hop id (in/out): 9/9
+[    1.016437] thunderbolt 0000:67:00.0:   Max counters: 2
+[    1.016437] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016438] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016460] thunderbolt 0000:67:00.0:  Port 20: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.016460] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016461] thunderbolt 0000:67:00.0:   Max counters: 1
+[    1.016461] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016462] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016482] thunderbolt 0000:67:00.0:  Port 21: 0:5780 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+[    1.016482] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016483] thunderbolt 0000:67:00.0:   Max counters: 1
+[    1.016483] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016484] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016504] thunderbolt 0000:67:00.0:  Port 22: 0:5780 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+[    1.016504] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016505] thunderbolt 0000:67:00.0:   Max counters: 1
+[    1.016505] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016506] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016526] thunderbolt 0000:67:00.0:  Port 23: 0:5780 (Revision: 0, TB Version: 1, Type: Inactive (0x0))
+[    1.016526] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[    1.016527] thunderbolt 0000:67:00.0:   Max counters: 1
+[    1.016527] thunderbolt 0000:67:00.0:   NFC Credits: 0x800000
+[    1.016527] thunderbolt 0000:67:00.0:   Credits (total/control): 8/0
+[    1.016528] thunderbolt 0000:67:00.0: 0: running quirk_usb3_maximum_bandwidth [thunderbolt]
+[    1.016554] thunderbolt 0000:67:00.0: 0:21: USB3 maximum bandwidth limited to 16376 Mb/s
+[    1.016554] thunderbolt 0000:67:00.0: 0:22: USB3 maximum bandwidth limited to 16376 Mb/s
+[    1.016555] thunderbolt 0000:67:00.0: 0: running quirk_block_rpm_in_redrive [thunderbolt]
+[    1.016562] thunderbolt 0000:67:00.0: 0: preventing runtime PM in DP redrive mode
+[    1.016562] thunderbolt 0000:67:00.0: 0: linked ports 1 <-> 2
+[    1.016563] thunderbolt 0000:67:00.0: 0: linked ports 3 <-> 4
+[    1.017054] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[    1.017054] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[    1.017063] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[    1.017460] thunderbolt 0000:67:00.0: 0: NVM version 61.83
+[    1.017521] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> uni-directional, LowRes requested
+[    1.017627] thunderbolt 0000:67:00.0: 0: TMU: mode set to: uni-directional, LowRes
+[    1.017791] thunderbolt 0000:67:00.0: 0:13: DP IN resource available
+[    1.017939] thunderbolt 0000:67:00.0: 0:14: DP IN resource available
+[    1.018320] thunderbolt 0000:bf:00.5: IOMMU DMA protection is disabled
+[    1.018322] thunderbolt 0000:bf:00.5: total paths: 3
+[    1.018782] thunderbolt 0000:bf:00.5: allocating TX ring 0 of size 10
+[    1.018833] thunderbolt 0000:bf:00.5: allocating RX ring 0 of size 10
+[    1.018870] thunderbolt 0000:bf:00.5: control channel created
+[    1.018871] thunderbolt 0000:bf:00.5: using software connection manager
+[    1.025063] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[    1.025073] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[    1.025081] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[    1.030742] thunderbolt 0000:bf:00.5: created link from 0000:00:01.1
+[    1.030781] thunderbolt 0000:bf:00.5: NHI initialized, starting thunderbolt
+[    1.030782] thunderbolt 0000:bf:00.5: control channel starting...
+[    1.030782] thunderbolt 0000:bf:00.5: starting TX ring 0
+[    1.030796] thunderbolt 0000:bf:00.5: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[    1.030797] thunderbolt 0000:bf:00.5: starting RX ring 0
+[    1.030802] thunderbolt 0000:bf:00.5: enabling interrupt at register 0x38200 bit 3 (0x1 -> 0x9)
+[    1.030806] thunderbolt 0000:bf:00.5: security level set to user
+[    1.030853] thunderbolt 0000:bf:00.5: current switch config:
+[    1.030854] thunderbolt 0000:bf:00.5:  USB4 Switch: 438:20d (Revision: 0, TB Version: 32)
+[    1.030854] thunderbolt 0000:bf:00.5:   Max Port Number: 7
+[    1.030855] thunderbolt 0000:bf:00.5:   Config:
+[    1.030855] thunderbolt 0000:bf:00.5:    Upstream Port Number: 1 Depth: 0 Route String: 0x0 Enabled: 1, PlugEventsDelay: 254ms
+[    1.030856] thunderbolt 0000:bf:00.5:    unknown1: 0x0 unknown4: 0x0
+[    1.030954] thunderbolt 0000:bf:00.5: initializing Switch at 0x0 (depth: 0, up port: 1)
+[    1.031053] thunderbolt 0000:bf:00.5: 0: credit allocation parameters:
+[    1.031054] thunderbolt 0000:bf:00.5: 0:  USB3: 24
+[    1.031054] thunderbolt 0000:bf:00.5: 0:  DP AUX: 1
+[    1.031055] thunderbolt 0000:bf:00.5: 0:  PCIe: 32
+[    1.031055] thunderbolt 0000:bf:00.5: 0:  DMA: 32
+[    1.031184] thunderbolt 0000:bf:00.5: 0: uid: <redacted>
+[    1.031200] thunderbolt 0000:bf:00.5:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: NHI (0x2))
+[    1.031201] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 2/2
+[    1.031201] thunderbolt 0000:bf:00.5:   Max counters: 3
+[    1.031202] thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+[    1.031202] thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+[    1.031278] thunderbolt 0000:bf:00.5:  Port 2: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.031279] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 16/16
+[    1.031279] thunderbolt 0000:bf:00.5:   Max counters: 10
+[    1.031280] thunderbolt 0000:bf:00.5:   NFC Credits: 0x88000000
+[    1.031280] thunderbolt 0000:bf:00.5:   Credits (total/control): 128/2
+[    1.031349] thunderbolt 0000:bf:00.5:  Port 3: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.031349] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 16/16
+[    1.031350] thunderbolt 0000:bf:00.5:   Max counters: 10
+[    1.031350] thunderbolt 0000:bf:00.5:   NFC Credits: 0x88000000
+[    1.031350] thunderbolt 0000:bf:00.5:   Credits (total/control): 128/2
+[    1.031366] thunderbolt 0000:bf:00.5:  Port 4: 0:0 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+[    1.031367] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 8/8
+[    1.031367] thunderbolt 0000:bf:00.5:   Max counters: 1
+[    1.031368] thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+[    1.031368] thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+[    1.031385] thunderbolt 0000:bf:00.5:  Port 5: 0:0 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+[    1.031386] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 8/8
+[    1.031386] thunderbolt 0000:bf:00.5:   Max counters: 1
+[    1.031386] thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+[    1.031387] thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+[    1.031405] thunderbolt 0000:bf:00.5:  Port 6: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+[    1.031405] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 9/8
+[    1.031406] thunderbolt 0000:bf:00.5:   Max counters: 2
+[    1.031406] thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+[    1.031407] thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+[    1.031424] thunderbolt 0000:bf:00.5:  Port 7: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+[    1.031425] thunderbolt 0000:bf:00.5:   Max hop id (in/out): 9/8
+[    1.031425] thunderbolt 0000:bf:00.5:   Max counters: 2
+[    1.031426] thunderbolt 0000:bf:00.5:   NFC Credits: 0x0
+[    1.031426] thunderbolt 0000:bf:00.5:   Credits (total/control): 0/0
+[    1.031427] thunderbolt 0000:bf:00.5: 0: linked ports 2 <-> 3
+[    1.031556] thunderbolt 0000:bf:00.5: 0: TMU: supports uni-directional mode
+[    1.031562] thunderbolt 0000:bf:00.5: 0: TMU: current mode: bi-directional, HiFi
+[    1.031660] thunderbolt 0000:bf:00.5: 0: TMU: mode change bi-directional, HiFi -> uni-directional, LowRes requested
+[    1.031689] thunderbolt 0000:bf:00.5: 0: TMU: mode set to: uni-directional, LowRes
+[    1.031706] thunderbolt 0000:bf:00.5: 0: resetting
+[    1.042832] thunderbolt 0000:bf:00.5: 0:6: DP IN resource available
+[    1.042998] thunderbolt 0000:bf:00.5: 0:7: DP IN resource available
+[    1.043039] thunderbolt 0000:bf:00.6: IOMMU DMA protection is disabled
+[    1.043040] thunderbolt 0000:bf:00.6: total paths: 3
+[    1.043491] thunderbolt 0000:bf:00.6: allocating TX ring 0 of size 10
+[    1.043532] thunderbolt 0000:bf:00.6: allocating RX ring 0 of size 10
+[    1.043569] thunderbolt 0000:bf:00.6: control channel created
+[    1.043570] thunderbolt 0000:bf:00.6: using software connection manager
+[    1.047169] thunderbolt 0000:67:00.0: acking hot plug event on 0:3
+[    1.047190] thunderbolt 0000:67:00.0: 0:3: hotplug: scanning
+[    1.047210] thunderbolt 0000:67:00.0: 0:3: is connected, link is up (state: 2)
+[    1.048484] thunderbolt 0000:67:00.0: 0:3: reading NVM authentication status of retimers
+[    1.052227] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[    1.056074] thunderbolt 0000:bf:00.6: created link from 0000:00:01.2
+[    1.056106] thunderbolt 0000:bf:00.6: NHI initialized, starting thunderbolt
+[    1.056106] thunderbolt 0000:bf:00.6: control channel starting...
+[    1.056107] thunderbolt 0000:bf:00.6: starting TX ring 0
+[    1.056127] thunderbolt 0000:bf:00.6: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[    1.056129] thunderbolt 0000:bf:00.6: starting RX ring 0
+[    1.056134] thunderbolt 0000:bf:00.6: enabling interrupt at register 0x38200 bit 3 (0x1 -> 0x9)
+[    1.056139] thunderbolt 0000:bf:00.6: security level set to user
+[    1.056191] thunderbolt 0000:bf:00.6: current switch config:
+[    1.056191] thunderbolt 0000:bf:00.6:  USB4 Switch: 438:20d (Revision: 0, TB Version: 32)
+[    1.056192] thunderbolt 0000:bf:00.6:   Max Port Number: 7
+[    1.056192] thunderbolt 0000:bf:00.6:   Config:
+[    1.056193] thunderbolt 0000:bf:00.6:    Upstream Port Number: 1 Depth: 0 Route String: 0x0 Enabled: 1, PlugEventsDelay: 254ms
+[    1.056193] thunderbolt 0000:bf:00.6:    unknown1: 0x0 unknown4: 0x0
+[    1.056298] thunderbolt 0000:bf:00.6: initializing Switch at 0x0 (depth: 0, up port: 1)
+[    1.056403] thunderbolt 0000:bf:00.6: 0: credit allocation parameters:
+[    1.056404] thunderbolt 0000:bf:00.6: 0:  USB3: 24
+[    1.056404] thunderbolt 0000:bf:00.6: 0:  DP AUX: 1
+[    1.056405] thunderbolt 0000:bf:00.6: 0:  PCIe: 32
+[    1.056405] thunderbolt 0000:bf:00.6: 0:  DMA: 32
+[    1.056549] thunderbolt 0000:bf:00.6: 0: uid: <redacted>
+[    1.056565] thunderbolt 0000:bf:00.6:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: NHI (0x2))
+[    1.056567] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 2/2
+[    1.056567] thunderbolt 0000:bf:00.6:   Max counters: 3
+[    1.056568] thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+[    1.056568] thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+[    1.056648] thunderbolt 0000:bf:00.6:  Port 2: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.056649] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 16/16
+[    1.056649] thunderbolt 0000:bf:00.6:   Max counters: 10
+[    1.056650] thunderbolt 0000:bf:00.6:   NFC Credits: 0x88000000
+[    1.056650] thunderbolt 0000:bf:00.6:   Credits (total/control): 128/2
+[    1.056722] thunderbolt 0000:bf:00.6:  Port 3: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[    1.056723] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 16/16
+[    1.056723] thunderbolt 0000:bf:00.6:   Max counters: 10
+[    1.056724] thunderbolt 0000:bf:00.6:   NFC Credits: 0x88000000
+[    1.056724] thunderbolt 0000:bf:00.6:   Credits (total/control): 128/2
+[    1.056741] thunderbolt 0000:bf:00.6:  Port 4: 0:0 (Revision: 0, TB Version: 1, Type: USB (0x200101))
+[    1.056741] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 8/8
+[    1.056742] thunderbolt 0000:bf:00.6:   Max counters: 1
+[    1.056742] thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+[    1.056742] thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+[    1.056759] thunderbolt 0000:bf:00.6:  Port 5: 0:0 (Revision: 0, TB Version: 1, Type: PCIe (0x100101))
+[    1.056759] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 8/8
+[    1.056760] thunderbolt 0000:bf:00.6:   Max counters: 1
+[    1.056760] thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+[    1.056761] thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+[    1.056778] thunderbolt 0000:bf:00.6:  Port 6: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+[    1.056779] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 9/8
+[    1.056779] thunderbolt 0000:bf:00.6:   Max counters: 2
+[    1.056780] thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+[    1.056780] thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+[    1.056798] thunderbolt 0000:bf:00.6:  Port 7: 0:0 (Revision: 0, TB Version: 1, Type: DP/HDMI (0xe0101))
+[    1.056799] thunderbolt 0000:bf:00.6:   Max hop id (in/out): 9/8
+[    1.056799] thunderbolt 0000:bf:00.6:   Max counters: 2
+[    1.056800] thunderbolt 0000:bf:00.6:   NFC Credits: 0x0
+[    1.056800] thunderbolt 0000:bf:00.6:   Credits (total/control): 0/0
+[    1.056800] thunderbolt 0000:bf:00.6: 0: linked ports 2 <-> 3
+[    1.056944] thunderbolt 0000:bf:00.6: 0: TMU: supports uni-directional mode
+[    1.056953] thunderbolt 0000:bf:00.6: 0: TMU: current mode: bi-directional, HiFi
+[    1.057073] thunderbolt 0000:bf:00.6: 0: TMU: mode change bi-directional, HiFi -> uni-directional, LowRes requested
+[    1.057111] thunderbolt 0000:bf:00.6: 0: TMU: mode set to: uni-directional, LowRes
+[    1.057135] thunderbolt 0000:bf:00.6: 0: resetting
+[    1.068057] thunderbolt 0000:bf:00.6: 0:6: DP IN resource available
+[    1.068225] thunderbolt 0000:bf:00.6: 0:7: DP IN resource available
+[    1.249798] thunderbolt 0000:67:00.0: 0:3: disabling sideband transactions
+[    1.351107] thunderbolt 0-3: local UUID <uuid>
+[    1.351140] thunderbolt 0000:67:00.0: 0:3: hotplug: no switch found
+[    1.351143] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[    1.351154] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[    1.352477] thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+[    1.555433] thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+[    1.657111] thunderbolt 0-1: local UUID <uuid>
+[    1.657146] thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+[    1.657149] thunderbolt 0-3: running state INIT
+[    1.764796] thunderbolt 0-3: running state UUID
+[    1.764808] thunderbolt 0-3: requesting remote UUID
+[    2.018994] thunderbolt 0-3: got remote UUID <uuid>
+[    2.019015] thunderbolt 0-1: running state INIT
+[    2.120888] thunderbolt 0000:67:00.0: 3: received XDomain UUID request
+[    2.124780] thunderbolt 0-1: running state UUID
+[    2.124791] thunderbolt 0-1: requesting remote UUID
+[    2.124895] thunderbolt 0-1: got remote UUID <uuid>
+[    2.124908] thunderbolt 0-3: sending properties changed notification
+[    2.224588] thunderbolt 0000:67:00.0: 1: received XDomain UUID request
+[    2.224723] thunderbolt 0000:67:00.0: 3: received XDomain properties changed request
+[    2.228796] thunderbolt 0-1: sending properties changed notification
+[    2.328866] thunderbolt 0000:67:00.0: 1: received XDomain properties changed request
+[    3.045477] thunderbolt 0-3: running state PROPERTIES
+[    3.045485] thunderbolt 0-3: requesting remote properties
+[    3.045619] thunderbolt 0-3: current link speed 40.0 Gb/s
+[    3.045623] thunderbolt 0-3: current link width symmetric, dual lanes
+[    3.045657] thunderbolt 0-3: new host found, vendor=0x1d6b device=0x4
+[    3.045658] thunderbolt 0-3: Linux unit2
+[    3.136547] thunderbolt 0000:67:00.0: 3: received XDomain properties request
+[    3.172463] thunderbolt 0-1: running state PROPERTIES
+[    3.172467] thunderbolt 0-1: requesting remote properties
+[    3.172599] thunderbolt 0-1: current link speed 40.0 Gb/s
+[    3.172607] thunderbolt 0-1: current link width symmetric, dual lanes
+[    3.172661] thunderbolt 0-1: new host found, vendor=0x1d6b device=0x4
+[    3.172664] thunderbolt 0-1: Linux unit2
+[    3.263523] thunderbolt 0000:67:00.0: 1: received XDomain properties request
+[    5.296227] thunderbolt 0000:bf:00.5: acking hot unplug event on 0:6
+[    5.296273] thunderbolt 0000:bf:00.5: 0:6: DP IN resource unavailable: adapter unplug
+[    5.296278] thunderbolt 0000:bf:00.5: bandwidth consumption changed, re-calculating estimated bandwidth
+[    5.296281] thunderbolt 0000:bf:00.5: bandwidth re-calculation done
+[    5.296283] thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+[    5.296316] thunderbolt 0000:bf:00.5: acking hot unplug event on 0:7
+[    5.296341] thunderbolt 0000:bf:00.5: 0:7: DP IN available
+[    5.296345] thunderbolt 0000:bf:00.5: 0:7: no suitable DP OUT adapter available, not tunneling
+[    5.296359] thunderbolt 0000:bf:00.5: 0:7: DP IN resource unavailable: adapter unplug
+[    5.296361] thunderbolt 0000:bf:00.5: bandwidth consumption changed, re-calculating estimated bandwidth
+[    5.296363] thunderbolt 0000:bf:00.5: bandwidth re-calculation done
+[    5.296364] thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+[    5.296365] thunderbolt 0000:bf:00.5: no suitable DP IN adapter available, not tunneling
+[    5.296412] thunderbolt 0000:bf:00.6: acking hot unplug event on 0:6
+[    5.296450] thunderbolt 0000:bf:00.6: 0:6: DP IN resource unavailable: adapter unplug
+[    5.296454] thunderbolt 0000:bf:00.6: bandwidth consumption changed, re-calculating estimated bandwidth
+[    5.296456] thunderbolt 0000:bf:00.6: bandwidth re-calculation done
+[    5.296457] thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+[    5.296477] thunderbolt 0000:bf:00.6: 0:7: DP IN available
+[    5.296478] thunderbolt 0000:bf:00.6: 0:7: no suitable DP OUT adapter available, not tunneling
+[    5.296484] thunderbolt 0000:bf:00.6: acking hot unplug event on 0:7
+[    5.296495] thunderbolt 0000:bf:00.6: 0:7: DP IN resource unavailable: adapter unplug
+[    5.296497] thunderbolt 0000:bf:00.6: bandwidth consumption changed, re-calculating estimated bandwidth
+[    5.296498] thunderbolt 0000:bf:00.6: bandwidth re-calculation done
+[    5.296499] thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+[    5.296500] thunderbolt 0000:bf:00.6: no suitable DP IN adapter available, not tunneling
+[    8.297645] thunderbolt 0000:bf:00.5: acking hot plug event on 0:6
+[    8.297645] thunderbolt 0000:bf:00.6: acking hot plug event on 0:7
+[    8.297671] thunderbolt 0000:bf:00.6: acking hot plug event on 0:6
+[    8.297671] thunderbolt 0000:bf:00.5: acking hot plug event on 0:7
+[    8.297744] thunderbolt 0000:bf:00.6: 0:7: DP IN resource available after hotplug
+[    8.297756] thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+[    8.297777] thunderbolt 0000:bf:00.6: 0:7: DP IN available
+[    8.297780] thunderbolt 0000:bf:00.6: 0:7: no suitable DP OUT adapter available, not tunneling
+[    8.297792] thunderbolt 0000:bf:00.5: 0:6: DP IN resource available after hotplug
+[    8.297801] thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+[    8.297818] thunderbolt 0000:bf:00.5: 0:6: DP IN available
+[    8.297819] thunderbolt 0000:bf:00.5: 0:6: no suitable DP OUT adapter available, not tunneling
+[    8.297820] thunderbolt 0000:bf:00.6: 0:6: DP IN resource available after hotplug
+[    8.297822] thunderbolt 0000:bf:00.6: looking for DP IN <-> DP OUT pairs:
+[    8.297837] thunderbolt 0000:bf:00.6: 0:7: DP IN available
+[    8.297838] thunderbolt 0000:bf:00.6: 0:7: no suitable DP OUT adapter available, not tunneling
+[    8.297846] thunderbolt 0000:bf:00.5: 0:7: DP IN resource available after hotplug
+[    8.297847] thunderbolt 0000:bf:00.5: looking for DP IN <-> DP OUT pairs:
+[    8.297853] thunderbolt 0000:bf:00.6: 0:6: DP IN available
+[    8.297854] thunderbolt 0000:bf:00.6: 0:6: no suitable DP OUT adapter available, not tunneling
+[    8.297865] thunderbolt 0000:bf:00.5: 0:6: DP IN available
+[    8.297867] thunderbolt 0000:bf:00.5: 0:6: no suitable DP OUT adapter available, not tunneling
+[    8.297882] thunderbolt 0000:bf:00.5: 0:7: DP IN available
+[    8.297884] thunderbolt 0000:bf:00.5: 0:7: no suitable DP OUT adapter available, not tunneling
+[   26.833025] thunderbolt 0000:bf:00.6: 0: enabling wakeup: 0x3f
+[   26.833041] thunderbolt 0000:bf:00.5: 0: enabling wakeup: 0x3f
+[   26.833141] thunderbolt 0000:bf:00.5: stopping RX ring 0
+[   26.833148] thunderbolt 0000:bf:00.5: disabling interrupt at register 0x38200 bit 3 (0x9 -> 0x1)
+[   26.833167] thunderbolt 0000:bf:00.5: stopping TX ring 0
+[   26.833171] thunderbolt 0000:bf:00.6: stopping RX ring 0
+[   26.833172] thunderbolt 0000:bf:00.5: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[   26.833178] thunderbolt 0000:bf:00.6: disabling interrupt at register 0x38200 bit 3 (0x9 -> 0x1)
+[   26.833180] thunderbolt 0000:bf:00.5: control channel stopped
+[   26.833212] thunderbolt 0000:bf:00.6: stopping TX ring 0
+[   26.833224] thunderbolt 0000:bf:00.6: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[   26.833234] thunderbolt 0000:bf:00.6: control channel stopped
+[  157.860977] thunderbolt 0000:67:00.0: 1: received XDomain properties changed request
+[  157.861217] thunderbolt 0000:67:00.0: 3: received XDomain properties changed request
+[  157.968994] thunderbolt 0-3: running state ENUMERATED
+[  157.969008] thunderbolt 0-1: running state ENUMERATED
+[  159.000974] thunderbolt 0-1: running state PROPERTIES
+[  159.000982] thunderbolt 0-1: requesting remote properties
+[  159.001982] thunderbolt 0-3: running state PROPERTIES
+[  159.001986] thunderbolt 0-3: requesting remote properties
+[  159.029227] thunderbolt 0000:67:00.0: allocating TX ring -1 of size 256
+[  159.029285] thunderbolt 0000:67:00.0: allocating RX ring -1 of size 256
+[  159.030647] thunderbolt 0000:67:00.0: allocating TX ring -1 of size 256
+[  159.030678] thunderbolt 0000:67:00.0: allocating RX ring -1 of size 256
+[  159.071948] thunderbolt 0-1: sending properties changed notification
+[  159.072339] thunderbolt 0-3: sending properties changed notification
+[  160.227917] thunderbolt 0000:67:00.0: 1: received XDomain properties request
+[  160.228350] thunderbolt 0000:67:00.0: 1: received XDomain properties request
+[  160.229488] thunderbolt 0000:67:00.0: 3: received XDomain properties request
+[  160.229585] thunderbolt 0000:67:00.0: 3: received XDomain properties request
+[  165.529824] thunderbolt 0000:67:00.0: starting TX ring 2
+[  165.529851] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 2 (0x1001 -> 0x1005)
+[  165.529861] thunderbolt 0000:67:00.0: starting RX ring 2
+[  165.529864] thunderbolt 0000:67:00.0: enabling E2E for RX ring 2 with TX HopID 2
+[  165.529868] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 14 (0x1005 -> 0x5005)
+[  165.530215] thunderbolt 0000:67:00.0: 0:15 <-> 0:3 (DMA): activating
+[  165.530217] thunderbolt 0000:67:00.0: activating DMA RX path from 0:3 to 0:15
+[  165.530232] thunderbolt 0000:67:00.0: starting TX ring 1
+[  165.530238] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 1 (0x5005 -> 0x5007)
+[  165.530243] thunderbolt 0000:67:00.0: starting RX ring 1
+[  165.530246] thunderbolt 0000:67:00.0: enabling E2E for RX ring 1 with TX HopID 1
+[  165.530251] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 13 (0x5007 -> 0x7007)
+[  165.532817] thunderbolt 0000:67:00.0: 0:3: Writing hop 0
+[  165.532818] thunderbolt 0000:67:00.0: 0:3:  In HopID: 8 => Out port: 15 Out HopID: 2
+[  165.532819] thunderbolt 0000:67:00.0: 0:3:   Weight: 1 Priority: 5 Credits: 14 Drop: 0 PM: 0
+[  165.532820] thunderbolt 0000:67:00.0: 0:3:    Counter enabled: 0 Counter index: 2047
+[  165.532821] thunderbolt 0000:67:00.0: 0:3:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[  165.532822] thunderbolt 0000:67:00.0: 0:3:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  165.533815] thunderbolt 0000:67:00.0: DMA RX path activation complete
+[  165.533816] thunderbolt 0000:67:00.0: activating DMA TX path from 0:15 to 0:3
+[  165.534828] thunderbolt 0000:67:00.0: 0:15: Writing hop 0
+[  165.534829] thunderbolt 0000:67:00.0: 0:15:  In HopID: 2 => Out port: 3 Out HopID: 8
+[  165.534829] thunderbolt 0000:67:00.0: 0:15:   Weight: 1 Priority: 5 Credits: 16 Drop: 0 PM: 0
+[  165.534830] thunderbolt 0000:67:00.0: 0:15:    Counter enabled: 0 Counter index: 2047
+[  165.534831] thunderbolt 0000:67:00.0: 0:15:   Flow Control (In/Eg): 1/1 Shared Buffer (In/Eg): 1/0
+[  165.534831] thunderbolt 0000:67:00.0: 0:15:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  165.535815] thunderbolt 0000:67:00.0: DMA TX path activation complete
+[  165.535851] thunderbolt 0000:67:00.0: 0:15 <-> 0:1 (DMA): activating
+[  165.535852] thunderbolt 0000:67:00.0: activating DMA RX path from 0:1 to 0:15
+[  165.537817] thunderbolt 0000:67:00.0: 0:1: Writing hop 0
+[  165.537820] thunderbolt 0000:67:00.0: 0:1:  In HopID: 8 => Out port: 15 Out HopID: 1
+[  165.537822] thunderbolt 0000:67:00.0: 0:1:   Weight: 1 Priority: 5 Credits: 14 Drop: 0 PM: 0
+[  165.537823] thunderbolt 0000:67:00.0: 0:1:    Counter enabled: 0 Counter index: 2047
+[  165.537823] thunderbolt 0000:67:00.0: 0:1:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[  165.537824] thunderbolt 0000:67:00.0: 0:1:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  165.538817] thunderbolt 0000:67:00.0: DMA RX path activation complete
+[  165.538818] thunderbolt 0000:67:00.0: activating DMA TX path from 0:15 to 0:1
+[  165.540817] thunderbolt 0000:67:00.0: 0:15: Writing hop 0
+[  165.540819] thunderbolt 0000:67:00.0: 0:15:  In HopID: 1 => Out port: 1 Out HopID: 8
+[  165.540820] thunderbolt 0000:67:00.0: 0:15:   Weight: 1 Priority: 5 Credits: 16 Drop: 0 PM: 0
+[  165.540821] thunderbolt 0000:67:00.0: 0:15:    Counter enabled: 0 Counter index: 2047
+[  165.540821] thunderbolt 0000:67:00.0: 0:15:   Flow Control (In/Eg): 1/1 Shared Buffer (In/Eg): 1/0
+[  165.540822] thunderbolt 0000:67:00.0: 0:15:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  165.541816] thunderbolt 0000:67:00.0: DMA TX path activation complete
+[  187.924622] TCP: thunderbolt0: Driver has suspect GRO implementation, TCP performance may be compromised.

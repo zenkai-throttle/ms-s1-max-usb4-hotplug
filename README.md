@@ -217,6 +217,16 @@ Setup: unit1 only, rear port `0:1` to rear port `0:3` with one 80 Gb/s cable, st
 
 Kernel logs (full boot logs; MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted, UFW lines removed; times are seconds since boot): [logs/ld-20261219/](logs/ld-20261219/). `boot1` is the first boot of the series (first plug dead, revived, then a replug that stayed dead, then the variants); `boot2` to `boot8` are one boot each.
 
+## Two machines, two cables crossed, rear ports only (2026-12-21)
+
+Both machines have the JHL9580. Rear upper port of unit1 to rear lower port of unit2, and rear lower of unit1 to rear upper of unit2 (two 80 Gb/s cables), stock driver, `thunderbolt.dyndbg=+p`.
+
+- Reboot with **nothing connected**, then plug both cables: **both first plugs failed** (the link came up, an unplug event arrived about 0.1 s later during the retimer read, then `link=none`). 2 of 2. Toggling `LD` on the unit1 side (the only side with the sysfs file) revived neither port.
+- Reboot with **both cables already plugged**: **both links were up from boot** (`new host found`, 40 Gb/s x 2 lanes each), 2 of 2. One of them dropped and was re-detected about 6 s into boot on unit1 (see the log).
+- With both links up, `thunderbolt_net`, TCP: one link 16-29 Gbit/s (varies by run), both links at the same time 22.5 + 23.2 = 45.7 Gbit/s. 20 KB round trip about 50 µs per link.
+
+Two runs per condition, same pair of machines. We do not know why "plugged at boot" works. Boot logs (thunderbolt lines only; MAC addresses, UUIDs, uids redacted): [logs/rear-cross-20261221/](logs/rear-cross-20261221/).
+
 ## Test patch
 
 [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
