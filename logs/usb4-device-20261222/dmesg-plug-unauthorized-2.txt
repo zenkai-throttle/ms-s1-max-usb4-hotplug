@@ -1,0 +1,267 @@
+[  244.820108] thunderbolt 0000:67:00.0: control channel starting...
+[  244.820155] thunderbolt 0000:67:00.0: starting TX ring 0
+[  244.820172] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  244.820177] thunderbolt 0000:67:00.0: starting RX ring 0
+[  244.820186] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  244.820201] thunderbolt 0000:67:00.0: 0: resuming switch
+[  244.820203] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  244.820662] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  244.821843] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  244.821855] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  244.821868] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  244.821875] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  244.821936] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  244.839485] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  244.839519] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  244.839544] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  244.839946] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  244.839961] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  244.839982] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  244.839985] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  244.840033] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  244.840035] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  244.840060] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  244.840063] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  244.840086] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  244.840088] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  245.216629] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[  245.217173] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[  245.217294] thunderbolt 0000:67:00.0: acking hot plug event on 0:2
+[  245.217336] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[  245.218091] thunderbolt 0000:67:00.0: current switch config:
+[  245.218102] thunderbolt 0000:67:00.0:  USB4 Switch: 174c:2463 (Revision: 0, TB Version: 32)
+[  245.218105] thunderbolt 0000:67:00.0:   Max Port Number: 4
+[  245.218107] thunderbolt 0000:67:00.0:   Config:
+[  245.218108] thunderbolt 0000:67:00.0:    Upstream Port Number: 1 Depth: 0 Route String: 0x0 Enabled: 0, PlugEventsDelay: 10ms
+[  245.218111] thunderbolt 0000:67:00.0:    unknown1: 0x0 unknown4: 0x0
+[  245.219171] thunderbolt 0000:67:00.0: initializing Switch at 0x1 (depth: 1, up port: 1)
+[  245.219341] thunderbolt 0000:67:00.0: 1: link: USB4
+[  245.219342] thunderbolt 0000:67:00.0: 1: TBT3 support: yes, xHCI: no
+[  245.224849] thunderbolt 0000:67:00.0: 1: credit allocation parameters:
+[  245.224851] thunderbolt 0000:67:00.0: 1:  PCIe: 64
+[  245.225611] thunderbolt 0000:67:00.0: 1: DROM version: 1
+[  245.225692] thunderbolt 0000:67:00.0: 1: uid: <redacted>
+[  245.225981] thunderbolt 0000:67:00.0:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[  245.225983] thunderbolt 0000:67:00.0:   Max hop id (in/out): 27/27
+[  245.225984] thunderbolt 0000:67:00.0:   Max counters: 7
+[  245.225984] thunderbolt 0000:67:00.0:   NFC Credits: 0x44200000
+[  245.225985] thunderbolt 0000:67:00.0:   Credits (total/control): 66/2
+[  245.226241] thunderbolt 0000:67:00.0:  Port 2: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[  245.226242] thunderbolt 0000:67:00.0:   Max hop id (in/out): 27/27
+[  245.226242] thunderbolt 0000:67:00.0:   Max counters: 7
+[  245.226243] thunderbolt 0000:67:00.0:   NFC Credits: 0x44200000
+[  245.226243] thunderbolt 0000:67:00.0:   Credits (total/control): 66/2
+[  245.226295] thunderbolt 0000:67:00.0:  Port 3: 0:0 (Revision: 0, TB Version: 1, Type: PCIe (0x100102))
+[  245.226296] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[  245.226297] thunderbolt 0000:67:00.0:   Max counters: 1
+[  245.226298] thunderbolt 0000:67:00.0:   NFC Credits: 0x0
+[  245.226298] thunderbolt 0000:67:00.0:   Credits (total/control): 0/0
+[  245.226299] thunderbolt 0000:67:00.0: 1:4: disabled by eeprom
+[  245.226361] thunderbolt 0000:67:00.0: 1: current link speed 20.0 Gb/s
+[  245.226362] thunderbolt 0000:67:00.0: 1: current link width symmetric, single lane
+[  245.226426] thunderbolt 0000:67:00.0: 0:1: total credits changed 160 -> 160
+[  245.226438] thunderbolt 0000:67:00.0: 0:2: total credits changed 160 -> 160
+[  245.226470] thunderbolt 0000:67:00.0: 1: CLx: current mode: disabled
+[  245.226688] thunderbolt 0000:67:00.0: 1: TMU: supports uni-directional mode
+[  245.226748] thunderbolt 0000:67:00.0: 1: TMU: current mode: off
+[  245.227170] thunderbolt 0-1: new device found, vendor=0xb8 device=0x2463
+[  245.227171] thunderbolt 0-1: Ugreen Ugreen Storage Device
+[  245.227342] thunderbolt 0000:67:00.0: 0:2: is connected, link is up (state: 2)
+[  245.227736] thunderbolt 0000:67:00.0: acking hot unplug event on 0:2
+[  245.228051] thunderbolt 0000:67:00.0: 1: link width set to symmetric, dual lanes
+[  245.229473] thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+[  245.433661] thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+[  245.535978] thunderbolt 0000:67:00.0: 1:1: CLx: CL0s/CL1 not supported
+[  245.535980] thunderbolt 0000:67:00.0: 0:1: CLx: CL0s/CL1 supported
+[  245.535982] thunderbolt 0000:67:00.0: 1: TMU: mode change off -> bi-directional, HiFi requested
+[  245.535998] thunderbolt 0000:67:00.0: 0: TMU: local_time[0]=0xe8900000
+[  245.535999] thunderbolt 0000:67:00.0: 0: TMU: local_time[1]=0x00002b69
+[  245.536000] thunderbolt 0000:67:00.0: 0: TMU: local_time[2]=0x00100000
+[  245.536213] thunderbolt 0000:67:00.0: 1: TMU: updated local time to 0x2b69e890
+[  245.536591] thunderbolt 0000:67:00.0: 1: TMU: mode set to: bi-directional, HiFi
+[  245.536915] thunderbolt 0000:67:00.0: 1:1: reading NVM authentication status of retimers
+[  245.740416] thunderbolt 0000:67:00.0: 1:1: disabling sideband transactions
+[  245.841725] thunderbolt 0000:67:00.0: 0:2: got plug event for connected port, ignoring
+[  245.841727] thunderbolt 0000:67:00.0: 0:2: got unplug event for disconnected port, ignoring
+[  255.243437] thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+[  255.243857] thunderbolt 0000:67:00.0: 0:1: switch unplugged
+[  255.244141] thunderbolt 0-1: device disconnected
+[  255.244462] thunderbolt 0000:67:00.0: bandwidth consumption changed, re-calculating estimated bandwidth
+[  255.244466] thunderbolt 0000:67:00.0: bandwidth re-calculation done
+[  255.244468] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  255.245150] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  255.245154] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  255.245189] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  255.245191] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  257.113378] usb 5-1: new high-speed USB device number 3 using xhci_hcd
+[  257.241469] usb 5-1: New USB device found: idVendor=174c, idProduct=2463, bcdDevice=1.00
+[  257.246371] usb 5-1: New USB device strings: Mfr=2, Product=3, SerialNumber=1
+[  257.246381] usb 5-1: Product: Ugreen Storage Device
+[  257.246382] usb 5-1: Manufacturer: Ugreen
+[  257.246383] usb 5-1: SerialNumber: <redacted>
+[  273.834974] thunderbolt 0000:67:00.0: 0: suspending switch
+[  273.834999] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  273.836342] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  273.836367] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  273.836398] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  273.836412] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  273.836420] thunderbolt 0000:67:00.0: control channel stopped
+[  274.147781] thunderbolt 0000:67:00.0: control channel starting...
+[  274.147801] thunderbolt 0000:67:00.0: starting TX ring 0
+[  274.147821] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  274.147826] thunderbolt 0000:67:00.0: starting RX ring 0
+[  274.147835] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  274.147849] thunderbolt 0000:67:00.0: 0: resuming switch
+[  274.147852] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  274.148109] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  274.149580] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  274.149587] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  274.149607] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  274.149613] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  274.149694] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  274.167600] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  274.167638] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  274.167663] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  274.168046] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  274.168060] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  274.168164] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  274.168173] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  274.168296] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  274.168305] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  274.168403] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  274.168411] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  274.168498] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  274.168507] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  292.729341] thunderbolt 0000:67:00.0: 0: suspending switch
+[  292.729364] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  292.730267] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  292.730289] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  292.730318] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  292.730324] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  292.730332] thunderbolt 0000:67:00.0: control channel stopped
+[  293.036485] thunderbolt 0000:67:00.0: control channel starting...
+[  293.036507] thunderbolt 0000:67:00.0: starting TX ring 0
+[  293.036526] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  293.036532] thunderbolt 0000:67:00.0: starting RX ring 0
+[  293.036540] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  293.036554] thunderbolt 0000:67:00.0: 0: resuming switch
+[  293.036557] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  293.037049] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  293.038904] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  293.038911] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  293.038930] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  293.038936] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  293.039014] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  293.056312] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  293.056359] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  293.056385] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  293.056788] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  293.056814] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  293.056952] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  293.056965] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  293.057147] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  293.057158] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  293.057193] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  293.057195] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  293.057344] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  293.057365] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  311.757198] thunderbolt 0000:67:00.0: 0: suspending switch
+[  311.757222] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  311.758502] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  311.758525] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  311.758560] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  311.758571] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  311.758581] thunderbolt 0000:67:00.0: control channel stopped
+[  312.069150] thunderbolt 0000:67:00.0: control channel starting...
+[  312.069171] thunderbolt 0000:67:00.0: starting TX ring 0
+[  312.069185] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  312.069191] thunderbolt 0000:67:00.0: starting RX ring 0
+[  312.069199] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  312.069213] thunderbolt 0000:67:00.0: 0: resuming switch
+[  312.069216] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  312.069488] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  312.071035] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  312.071042] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  312.071063] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  312.071068] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  312.071146] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  312.088885] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  312.088943] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  312.088962] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  312.089005] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  312.089014] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  312.089048] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  312.089051] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  312.089122] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  312.089129] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  312.089190] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  312.089197] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  312.089288] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  312.089297] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  328.753210] thunderbolt 0000:67:00.0: 0: suspending switch
+[  328.753225] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  328.753652] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  328.753662] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  328.753684] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  328.753689] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  328.753697] thunderbolt 0000:67:00.0: control channel stopped
+[  329.069949] thunderbolt 0000:67:00.0: control channel starting...
+[  329.069970] thunderbolt 0000:67:00.0: starting TX ring 0
+[  329.069985] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  329.069990] thunderbolt 0000:67:00.0: starting RX ring 0
+[  329.069999] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  329.070013] thunderbolt 0000:67:00.0: 0: resuming switch
+[  329.070015] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  329.070490] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  329.072088] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  329.072096] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  329.072116] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  329.072122] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  329.072205] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  329.089671] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  329.089710] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  329.089733] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  329.089775] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  329.089785] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  329.089802] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  329.089805] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  329.089858] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  329.089860] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  329.089877] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  329.089878] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  329.089894] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  329.089895] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  346.391046] thunderbolt 0000:67:00.0: 0: suspending switch
+[  346.391071] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  346.391695] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  346.391719] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  346.391748] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  346.391753] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  346.391760] thunderbolt 0000:67:00.0: control channel stopped
+[  346.701878] thunderbolt 0000:67:00.0: control channel starting...
+[  346.701898] thunderbolt 0000:67:00.0: starting TX ring 0
+[  346.701919] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  346.701925] thunderbolt 0000:67:00.0: starting RX ring 0
+[  346.701933] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  346.701947] thunderbolt 0000:67:00.0: 0: resuming switch
+[  346.701950] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  346.702408] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  346.703966] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  346.703969] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  346.703992] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  346.703998] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  346.704083] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  346.721826] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  346.721869] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  346.721891] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  346.721934] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  346.721944] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  346.721966] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  346.721969] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  346.722040] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  346.722046] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  346.722092] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  346.722094] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  346.722130] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  346.722137] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  359.202750] thunderbolt 0000:67:00.0: 0:2: invalid config space (0) or offset

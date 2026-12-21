@@ -11,14 +11,16 @@ Two **MINISFORUM MS-S1 MAX (AMD Ryzen AI Max+ 395)** boxes, connected through th
 
 This is a measurement log by one person with an AI coding assistant (Claude Code). A human operated the machines and did the replugging. We do **not** claim to know the root cause.
 
-## Status of the suggested tests (2026-12-21)
+## Status of the suggested tests (2026-12-22)
 
 | Suggested | Status | Outcome |
 |---|---|---|
 | `retimer.c` bail-out patch (same-machine loop) | done 2026-12-18 | the scan gives up earlier, but the replugged port stays dead. [Details](docs/LOG.md#maintainers-retimerc-bail-out-patch-same-machine-loop-stock-vs-patched-2026-12-18) |
 | `LANE_ADP_CS_1.LD` toggle | done 2026-12-19 | revives a port dead after the first plug (3 of 3), rarely one dead after a replug (1 of 8). [Details](docs/LOG.md#reviving-a-dead-port-with-a-lane-disable-toggle-2026-12-19) |
-| Mainline kernel | Done with v7.4: the replug and the first plug after boot fail the same way ([log](docs/LOG.md#mainline-v74-2026-12-21)) |
-| A USB4 device instead of the other host | Done with a USB4 SSD enclosure: no unplug during the retimer read on a first plug or a replug ([log](docs/LOG.md#a-usb4-device-instead-of-a-host-2026-12-21)) |
+| Mainline kernel | done 2026-12-21 (v7.4) | the replug and the first plug after boot fail the same way. [Details](docs/LOG.md#mainline-v74-2026-12-21) |
+| A USB4 device instead of the other host | done 2026-12-21 | no unplug during the retimer read. [Details](docs/LOG.md#a-usb4-device-instead-of-a-host-2026-12-21) |
+| Same device, no PCIe tunnel, hands off | done 2026-12-22 | reproduced: unplug 10.027 s after the plug, both times. It looks like the enclosure itself. [Details](docs/LOG.md#the-usb4-device-again-no-pcie-tunnel-2026-12-22) |
+| Gen 4 vs Gen 3 link (hosts are v2, the device is v1) | done 2026-12-22 | two hosts on a Gen 3 link drop as well. [Details](docs/LOG.md#two-hosts-on-a-gen-3-link-2026-12-22) |
 | Retimer / PD firmware (BIOS) | asked the vendor | no answer yet |
 
 New since then: two machines with two crossed cables ([details](docs/LOG.md#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)). **Both links come up when the cables are already in at boot (5 of 5 boots)**; plugged in after boot, both failed with the stock driver (one boot). With a 1000 ms delay before the retimer scan, both came up when plugged after boot, and 4 of 4 replugs recovered ([details](docs/LOG.md#two-crossed-cables-with-the-1000-ms-delay-2026-12-21)).
@@ -36,7 +38,7 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 
 1. **What fails.** Shortly after a plug (about 90-150 ms) an unplug event arrives although nobody pulled the cable. With the stock driver it lands while the retimer scan is using the sideband, and the port stays at `link=none`, adapter state 1.
 2. **The drop itself is not caused by the scan.** With the scan skipped the link still drops once, then comes back 164-169 ms later.
-3. **Delaying or skipping the scan avoided the dead port** in every run tried that way (diagnostic patch, not a fix).
+3. **With 80 Gb/s cables, delaying or skipping the scan avoided the dead port** in every run tried that way (diagnostic patch, not a fix). With a 40 Gb/s cable (Gen 3 link) the 1000 ms delay did not help: 2 of 2 dead.
 4. **It does not need a second host.** It also happens with one box, rear port to rear port.
 5. **Cables already plugged at boot come up.** In the two-cable setup: both links up in 5 of 5 boots.
 
@@ -54,6 +56,7 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 | First plug after boot, two machines, one cable | 2 | 2 dead |
 | First plug after boot, two machines, two crossed cables | 1 boot | both cables dead |
 | Two crossed cables up, then replug one | 1 | dead (the untouched link dropped briefly and recovered) |
+| Two machines, 40 Gb/s cable (Gen 3), **with** the 1000 ms delay: plug after boot / replug | 1 / 1 | both dead |
 | Loopback (one box), first plug after boot | 10 boots | 4 dead, 6 up |
 | Loopback, replug after the link had been up | 9 | 9 dead |
 | Loopback with the maintainer's `retimer.c` bail-out patch | first plug 1 / replug 1 | up / dead |
@@ -63,9 +66,10 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 | Situation | Runs | Result |
 |---|---|---|
 | Two crossed cables, plugged **before** boot | 5 boots | both links up |
+| One 40 Gb/s cable (Gen 3), plugged **before** boot, 1000 ms delay | 1 boot | link up, 20 Gb/s x 2 |
 | Two crossed cables, 1000 ms delay: plugged after boot | 1 boot | both links up |
 | Same, then replug (upper and lower, twice each) | 4 | all came back |
-| 300 ms / 1000 ms delay before the retimer scan | 10 / 36 | no dead port |
+| 300 ms / 1000 ms delay before the retimer scan, 80 Gb/s cables | 10 / 36 | no dead port |
 | Retimer scan skipped | 7 | no dead port |
 | Front USB4 (AMD) ports | 8 | no dead port |
 

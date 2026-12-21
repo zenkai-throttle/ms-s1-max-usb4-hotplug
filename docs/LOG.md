@@ -19,6 +19,8 @@ The short overview is in [../README.md](../README.md). All numbers are from a sm
 - [Mainline v7.4 (2026-12-21)](#mainline-v74-2026-12-21)
 - [A USB4 device instead of a host (2026-12-21)](#a-usb4-device-instead-of-a-host-2026-12-21)
 - [Two crossed cables with the 1000 ms delay (2026-12-21)](#two-crossed-cables-with-the-1000-ms-delay-2026-12-21)
+- [The USB4 device again, no PCIe tunnel (2026-12-22)](#the-usb4-device-again-no-pcie-tunnel-2026-12-22)
+- [Two hosts on a Gen 3 link (2026-12-22)](#two-hosts-on-a-gen-3-link-2026-12-22)
 
 ## Results (one unplug/replug per trial)
 
@@ -275,3 +277,36 @@ Same two machines and cables. `7.3.0-1004-oem` with the [test patch](../xdomain-
 The drop still happens: on each first plug an unplug event arrived 83-123 ms after the plug, followed by a new plug event about 160 ms later. The scan had not read the retimers yet. The host was found about 4 s after the first plug. In the replugs, `new host found` came 10-13 s after `host disconnected` (this includes the time the cable was out), and the link on the other port did not drop.
 
 Logs: [logs/delay-cross-20261221/](../logs/delay-cross-20261221/) (thunderbolt lines of both machines, whole boot).
+
+## The USB4 device again, no PCIe tunnel (2026-12-22)
+
+Question: was the unplug 10 s after the plug in the [first device test](#a-usb4-device-instead-of-a-host-2026-12-21) done by hand? No. We repeated it: unit1, mainline v7.4, booted with nothing connected, same enclosure on rear port `0:1`, not authorized (no PCIe tunnel), nobody touching it after the plug.
+
+| Run | Plug event on `0:1` | Unplug event on `0:1` | Difference |
+|---|---|---|---|
+| 2026-12-21 | 187.988 | 198.015 | 10.027 s |
+| 2026-12-22 | 245.217 | 255.243 | 10.027 s |
+
+- In the second run the trace shows no control traffic at all for the 9.4 s before the unplug event. About 2 s after the unplug the enclosure comes back as a USB 2.0 device.
+- In earlier tests (November, kernel 7.0) the same enclosure also disconnected after 10 s on the front ports (AMD USB4) of these boxes and on another AMD machine.
+- With the PCIe tunnel (authorized) it stayed connected (one run).
+
+So this looks like the behaviour of the enclosure (it gives up USB4 when no tunnel is set up), not of the JHL9580. We have no second USB4 device to compare.
+
+Logs and trace: [logs/usb4-device-20261222/](../logs/usb4-device-20261222/) (UUID, UID and serial number redacted).
+
+## Two hosts on a Gen 3 link (2026-12-22)
+
+Question: the two hosts are USB4 v2 and link at Gen 4, the enclosure is v1 and links at Gen 3. Is the early unplug specific to Gen 4? We connected the two machines with the enclosure's 40 Gb/s cable (one cable, unit1 `0:1` to unit2 `0:3`). `7.3.0-1004-oem` with the [test patch](../xdomain-retimer-delay.diff), 1000 ms delay.
+
+| Case (one run each) | Result |
+|---|---|
+| Plugged after boot | unplug event 69-71 ms after the plug, no new plug event, `link=none` |
+| Both machines rebooted with the cable in | link up, 20.0 Gb/s x 2 lanes (Gen 3) on both |
+| Then replug | unplug event 85-88 ms after the plug, no new plug event, `link=none` |
+
+- After the first failure `LANE_ADP_CS_1` read `0x5c14001e` on the failed port of both machines (current speed field = Gen 3, adapter state 7).
+- So the drop is not specific to Gen 4. The difference is what follows: with the 80 Gb/s cables a new plug event came about 160 ms later, here it did not, although the driver was still waiting and had not started the retimer scan. The delay therefore does not help with this cable.
+- `PORT_CS_1` read `0x00000000` here (Pending not set).
+
+The stock driver failed with a 40 Gb/s cable too ([2026-12-16](../logs/cable-tests-20261216/)). Logs: [logs/gen3-hosts-20261222/](../logs/gen3-hosts-20261222/).
