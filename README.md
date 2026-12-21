@@ -17,7 +17,7 @@ This is a measurement log by one person with an AI coding assistant (Claude Code
 2. **The drop itself is not caused by the scan.** With the scan skipped the link still drops once, then comes back 164-169 ms later.
 3. **Delaying or skipping the scan avoided the dead port** in every run tried that way (diagnostic patch, not a fix).
 4. **It does not need a second host.** It also happens with one box, rear port to rear port.
-5. **Cables already plugged at boot come up.** In the two-cable setup: both links up in 2 of 2 boots.
+5. **Cables already plugged at boot come up.** In the two-cable setup: both links up in 5 of 5 boots.
 
 ## Results
 
@@ -41,7 +41,7 @@ This is a measurement log by one person with an AI coding assistant (Claude Code
 
 | Situation | Runs | Result |
 |---|---|---|
-| Two crossed cables, plugged **before** boot | 2 boots | both links up |
+| Two crossed cables, plugged **before** boot | 5 boots | both links up |
 | 300 ms / 1000 ms delay before the retimer scan | 10 / 36 | no dead port |
 | Retimer scan skipped | 7 | no dead port |
 | Front USB4 (AMD) ports | 8 | no dead port |
@@ -63,7 +63,7 @@ With two links up, `thunderbolt_net` gave 45.7 Gbit/s over both at once (16-29 G
 
 - 挿した直後に接続が一度切れます。標準のドライバは、リタイマー（信号の中継部品）を読んでいる最中に切れて、戻りません。
 - 読む前に 0.3〜1 秒待つか、読まないようにすると、試した回はすべて戻りました。
-- **ケーブルを挿したまま起動すると、立ちました**（2 本の構成で起動 2 回中 2 回）。
+- **ケーブルを挿したまま起動すると、立ちました**（2 本の構成で起動 5 回中 5 回）。
 - 2 本のうち 1 本を挿し直すと、その線は戻らず、触っていない線も一瞬切れました（1 回）。
 - 前面の USB4（AMD）では起きていません。原因は特定していません。試した回数は少なく、2 台 1 組の結果です。
 

@@ -228,3 +228,7 @@ Same setup as the section above, both links up. The cable on the rear upper port
 - Rebooting both machines with both cables left in brought both links up again.
 
 Logs: [../logs/rear-cross-20261221/](../logs/rear-cross-20261221/) (`*-replug-one-cable.txt`).
+
+### Three more boots with both cables left in (2026-12-21)
+
+Both machines were rebooted three more times with the cables untouched. All three boots ended with both links up and `new host found` twice on both machines, so 5 of 5 boots in total. On unit1 only, both links dropped once (`xdomain unplugged`) during each of these boots before coming up; unit2 showed no drop. We do not know why. Logs: `*-boot-cables-plugged-repeat1.txt` to `repeat3.txt` in the same directory.
