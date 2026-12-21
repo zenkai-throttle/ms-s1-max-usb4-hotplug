@@ -1,0 +1,217 @@
+[  329.933332] usb 5-1: USB disconnect, device number 3
+[  331.023567] thunderbolt 0000:67:00.0: 0: suspending switch
+[  331.023625] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  331.024083] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  331.024092] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  331.024110] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  331.024115] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  331.024124] thunderbolt 0000:67:00.0: control channel stopped
+[  331.337321] thunderbolt 0000:67:00.0: control channel starting...
+[  331.337334] thunderbolt 0000:67:00.0: starting TX ring 0
+[  331.337344] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  331.337349] thunderbolt 0000:67:00.0: starting RX ring 0
+[  331.337355] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  331.337365] thunderbolt 0000:67:00.0: 0: resuming switch
+[  331.337367] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  331.337746] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  331.338668] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  331.338670] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  331.338684] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  331.338687] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  331.338741] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  331.357494] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  331.357534] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  331.357547] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  331.357624] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  331.357634] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  331.357652] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  331.357654] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  331.357688] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  331.357689] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  331.357704] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  331.357705] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  331.357720] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  331.357721] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  345.955340] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[  345.955441] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[  345.955548] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[  345.955848] thunderbolt 0000:67:00.0: current switch config:
+[  345.955862] thunderbolt 0000:67:00.0:  USB4 Switch: 174c:2463 (Revision: 0, TB Version: 32)
+[  345.955869] thunderbolt 0000:67:00.0:   Max Port Number: 4
+[  345.955872] thunderbolt 0000:67:00.0:   Config:
+[  345.955873] thunderbolt 0000:67:00.0:    Upstream Port Number: 1 Depth: 0 Route String: 0x0 Enabled: 0, PlugEventsDelay: 10ms
+[  345.955875] thunderbolt 0000:67:00.0:    unknown1: 0x0 unknown4: 0x0
+[  345.956787] thunderbolt 0000:67:00.0: acking hot plug event on 0:2
+[  345.957616] thunderbolt 0000:67:00.0: initializing Switch at 0x1 (depth: 1, up port: 1)
+[  345.957790] thunderbolt 0000:67:00.0: 1: link: USB4
+[  345.957793] thunderbolt 0000:67:00.0: 1: TBT3 support: yes, xHCI: no
+[  345.963200] thunderbolt 0000:67:00.0: 1: credit allocation parameters:
+[  345.963202] thunderbolt 0000:67:00.0: 1:  PCIe: 64
+[  345.963928] thunderbolt 0000:67:00.0: 1: DROM version: 1
+[  345.964004] thunderbolt 0000:67:00.0: 1: uid: <redacted>
+[  345.964280] thunderbolt 0000:67:00.0:  Port 1: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[  345.964282] thunderbolt 0000:67:00.0:   Max hop id (in/out): 27/27
+[  345.964284] thunderbolt 0000:67:00.0:   Max counters: 7
+[  345.964285] thunderbolt 0000:67:00.0:   NFC Credits: 0x44200000
+[  345.964285] thunderbolt 0000:67:00.0:   Credits (total/control): 66/2
+[  345.964521] thunderbolt 0000:67:00.0:  Port 2: 0:0 (Revision: 0, TB Version: 1, Type: Port (0x1))
+[  345.964523] thunderbolt 0000:67:00.0:   Max hop id (in/out): 27/27
+[  345.964524] thunderbolt 0000:67:00.0:   Max counters: 7
+[  345.964525] thunderbolt 0000:67:00.0:   NFC Credits: 0x44200000
+[  345.964526] thunderbolt 0000:67:00.0:   Credits (total/control): 66/2
+[  345.964575] thunderbolt 0000:67:00.0:  Port 3: 0:0 (Revision: 0, TB Version: 1, Type: PCIe (0x100102))
+[  345.964577] thunderbolt 0000:67:00.0:   Max hop id (in/out): 8/8
+[  345.964577] thunderbolt 0000:67:00.0:   Max counters: 1
+[  345.964578] thunderbolt 0000:67:00.0:   NFC Credits: 0x0
+[  345.964579] thunderbolt 0000:67:00.0:   Credits (total/control): 0/0
+[  345.964580] thunderbolt 0000:67:00.0: 1:4: disabled by eeprom
+[  345.964638] thunderbolt 0000:67:00.0: 1: current link speed 20.0 Gb/s
+[  345.964639] thunderbolt 0000:67:00.0: 1: current link width symmetric, single lane
+[  345.964735] thunderbolt 0000:67:00.0: 1: CLx: current mode: disabled
+[  345.964937] thunderbolt 0000:67:00.0: 1: TMU: supports uni-directional mode
+[  345.964990] thunderbolt 0000:67:00.0: 1: TMU: current mode: off
+[  345.965393] thunderbolt 0-1: new device found, vendor=0xb8 device=0x2463
+[  345.965395] thunderbolt 0-1: Ugreen Ugreen Storage Device
+[  345.965574] thunderbolt 0000:67:00.0: 0:2: is connected, link is up (state: 2)
+[  345.965927] thunderbolt 0000:67:00.0: acking hot unplug event on 0:2
+[  345.966244] thunderbolt 0000:67:00.0: 1: link width set to symmetric, dual lanes
+[  345.967646] thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+[  346.169392] thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+[  346.271291] thunderbolt 0000:67:00.0: 1:1: CLx: CL0s/CL1 not supported
+[  346.271293] thunderbolt 0000:67:00.0: 0:1: CLx: CL0s/CL1 supported
+[  346.271295] thunderbolt 0000:67:00.0: 1: TMU: mode change off -> bi-directional, HiFi requested
+[  346.271309] thunderbolt 0000:67:00.0: 0: TMU: local_time[0]=0xc9300000
+[  346.271310] thunderbolt 0000:67:00.0: 0: TMU: local_time[1]=0x00037ad7
+[  346.271311] thunderbolt 0000:67:00.0: 0: TMU: local_time[2]=0x00100000
+[  346.271514] thunderbolt 0000:67:00.0: 1: TMU: updated local time to 0x37ad7c930
+[  346.271871] thunderbolt 0000:67:00.0: 1: TMU: mode set to: bi-directional, HiFi
+[  346.272181] thunderbolt 0000:67:00.0: 1:1: reading NVM authentication status of retimers
+[  346.473555] thunderbolt 0000:67:00.0: 1:1: disabling sideband transactions
+[  346.574916] thunderbolt 0000:67:00.0: 0:9 <-> 1:3 (PCI): activating
+[  346.574996] thunderbolt 0000:67:00.0: activating PCIe Down path from 0:9 to 1:3
+[  346.575032] thunderbolt 0000:67:00.0: 0:9: Writing hop 0
+[  346.575034] thunderbolt 0000:67:00.0: 0:9:  In HopID: 8 => Out port: 1 Out HopID: 8
+[  346.575035] thunderbolt 0000:67:00.0: 0:9:   Weight: 1 Priority: 3 Credits: 7 Drop: 0 PM: 0
+[  346.575036] thunderbolt 0000:67:00.0: 0:9:    Counter enabled: 0 Counter index: 2047
+[  346.575037] thunderbolt 0000:67:00.0: 0:9:   Flow Control (In/Eg): 1/1 Shared Buffer (In/Eg): 0/0
+[  346.575038] thunderbolt 0000:67:00.0: 0:9:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  346.575111] thunderbolt 0000:67:00.0: 1:1: Writing hop 1
+[  346.575112] thunderbolt 0000:67:00.0: 1:1:  In HopID: 8 => Out port: 3 Out HopID: 8
+[  346.575113] thunderbolt 0000:67:00.0: 1:1:   Weight: 1 Priority: 3 Credits: 64 Drop: 0 PM: 0
+[  346.575114] thunderbolt 0000:67:00.0: 1:1:    Counter enabled: 0 Counter index: 2047
+[  346.575115] thunderbolt 0000:67:00.0: 1:1:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[  346.575116] thunderbolt 0000:67:00.0: 1:1:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  346.575149] thunderbolt 0000:67:00.0: PCIe Down path activation complete
+[  346.575149] thunderbolt 0000:67:00.0: activating PCIe Up path from 1:3 to 0:9
+[  346.575207] thunderbolt 0000:67:00.0: 1:3: Writing hop 0
+[  346.575208] thunderbolt 0000:67:00.0: 1:3:  In HopID: 8 => Out port: 1 Out HopID: 8
+[  346.575208] thunderbolt 0000:67:00.0: 1:3:   Weight: 1 Priority: 3 Credits: 0 Drop: 0 PM: 0
+[  346.575209] thunderbolt 0000:67:00.0: 1:3:    Counter enabled: 0 Counter index: 2047
+[  346.575210] thunderbolt 0000:67:00.0: 1:3:   Flow Control (In/Eg): 0/1 Shared Buffer (In/Eg): 0/0
+[  346.575211] thunderbolt 0000:67:00.0: 1:3:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  346.575270] thunderbolt 0000:67:00.0: 0:1: Writing hop 1
+[  346.575271] thunderbolt 0000:67:00.0: 0:1:  In HopID: 8 => Out port: 9 Out HopID: 8
+[  346.575271] thunderbolt 0000:67:00.0: 0:1:   Weight: 1 Priority: 3 Credits: 80 Drop: 0 PM: 0
+[  346.575272] thunderbolt 0000:67:00.0: 0:1:    Counter enabled: 0 Counter index: 2047
+[  346.575273] thunderbolt 0000:67:00.0: 0:1:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[  346.575273] thunderbolt 0000:67:00.0: 0:1:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  346.575289] thunderbolt 0000:67:00.0: PCIe Up path activation complete
+[  346.575375] thunderbolt 0000:67:00.0: 0:2: got plug event for connected port, ignoring
+[  346.575378] thunderbolt 0000:67:00.0: 0:2: got unplug event for disconnected port, ignoring
+[  364.895116] thunderbolt 0000:67:00.0: 0: suspending switch
+[  364.895141] thunderbolt 0000:67:00.0: 1: suspending switch
+[  364.895145] thunderbolt 0000:67:00.0: 1: enabling wakeup: 0x3f
+[  364.896090] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[  364.896565] thunderbolt 0000:67:00.0: stopping RX ring 0
+[  364.896584] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[  364.896613] thunderbolt 0000:67:00.0: stopping TX ring 0
+[  364.896618] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[  364.896626] thunderbolt 0000:67:00.0: control channel stopped
+[  365.208928] thunderbolt 0000:67:00.0: control channel starting...
+[  365.208948] thunderbolt 0000:67:00.0: starting TX ring 0
+[  365.208963] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[  365.208969] thunderbolt 0000:67:00.0: starting RX ring 0
+[  365.208978] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[  365.208991] thunderbolt 0000:67:00.0: 0: resuming switch
+[  365.208993] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[  365.209765] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[  365.211305] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[  365.211307] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[  365.211328] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[  365.211353] thunderbolt 0000:67:00.0: 0:1: is unplugged (state: 7), retrying...
+[  365.228898] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[  365.228950] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[  365.228979] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[  365.259972] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[  365.261861] thunderbolt 0000:67:00.0: acking hot plug event on 0:2
+[  365.316157] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[  365.316551] thunderbolt 0000:67:00.0: 1: resuming switch
+[  365.316982] thunderbolt 0000:67:00.0: restoring Switch at 0x1 (depth: 1, up port: 1)
+[  365.317338] thunderbolt 0000:67:00.0: 1: link: USB4
+[  365.317347] thunderbolt 0000:67:00.0: 1: TBT3 support: yes, xHCI: no
+[  365.322262] thunderbolt 0000:67:00.0: 1: disabling wakeup
+[  365.322613] thunderbolt 0000:67:00.0: 1: TMU: supports uni-directional mode
+[  365.322672] thunderbolt 0000:67:00.0: 1: TMU: current mode: off
+[  365.322678] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[  365.322734] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[  365.322844] thunderbolt 0000:67:00.0: 0:2: is connected, link is up (state: 2)
+[  365.323247] thunderbolt 0000:67:00.0: acking hot unplug event on 0:2
+[  365.323562] thunderbolt 0000:67:00.0: 1: link width set to symmetric, dual lanes
+[  365.323814] thunderbolt 0000:67:00.0: 1:1: CLx: CL0s/CL1 not supported
+[  365.323816] thunderbolt 0000:67:00.0: 0:1: CLx: CL0s/CL1 supported
+[  365.323817] thunderbolt 0000:67:00.0: 1: TMU: mode change off -> bi-directional, HiFi requested
+[  365.323832] thunderbolt 0000:67:00.0: 0: TMU: local_time[0]=0xdb080000
+[  365.323833] thunderbolt 0000:67:00.0: 0: TMU: local_time[1]=0x0000078f
+[  365.323834] thunderbolt 0000:67:00.0: 0: TMU: local_time[2]=0x00100000
+[  365.324042] thunderbolt 0000:67:00.0: 1: TMU: updated local time to 0x78fdb08
+[  365.324400] thunderbolt 0000:67:00.0: 1: TMU: mode set to: bi-directional, HiFi
+[  365.324551] thunderbolt 0000:67:00.0: 0:9 <-> 1:3 (PCI): activating
+[  365.324553] thunderbolt 0000:67:00.0: deactivating PCIe Down path from 0:9 to 1:3
+[  365.324593] thunderbolt 0000:67:00.0: deactivating PCIe Up path from 1:3 to 0:9
+[  365.324671] thunderbolt 0000:67:00.0: activating PCIe Down path from 0:9 to 1:3
+[  365.324696] thunderbolt 0000:67:00.0: 0:9: Writing hop 0
+[  365.324698] thunderbolt 0000:67:00.0: 0:9:  In HopID: 8 => Out port: 1 Out HopID: 8
+[  365.324699] thunderbolt 0000:67:00.0: 0:9:   Weight: 1 Priority: 3 Credits: 7 Drop: 0 PM: 0
+[  365.324701] thunderbolt 0000:67:00.0: 0:9:    Counter enabled: 0 Counter index: 2047
+[  365.324702] thunderbolt 0000:67:00.0: 0:9:   Flow Control (In/Eg): 1/1 Shared Buffer (In/Eg): 0/0
+[  365.324703] thunderbolt 0000:67:00.0: 0:9:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  365.324770] thunderbolt 0000:67:00.0: 1:1: Writing hop 1
+[  365.324771] thunderbolt 0000:67:00.0: 1:1:  In HopID: 8 => Out port: 3 Out HopID: 8
+[  365.324772] thunderbolt 0000:67:00.0: 1:1:   Weight: 1 Priority: 3 Credits: 64 Drop: 0 PM: 0
+[  365.324773] thunderbolt 0000:67:00.0: 1:1:    Counter enabled: 0 Counter index: 2047
+[  365.324773] thunderbolt 0000:67:00.0: 1:1:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[  365.324774] thunderbolt 0000:67:00.0: 1:1:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  365.324806] thunderbolt 0000:67:00.0: PCIe Down path activation complete
+[  365.324807] thunderbolt 0000:67:00.0: activating PCIe Up path from 1:3 to 0:9
+[  365.324861] thunderbolt 0000:67:00.0: 1:3: Writing hop 0
+[  365.324862] thunderbolt 0000:67:00.0: 1:3:  In HopID: 8 => Out port: 1 Out HopID: 8
+[  365.324862] thunderbolt 0000:67:00.0: 1:3:   Weight: 1 Priority: 3 Credits: 0 Drop: 0 PM: 0
+[  365.324863] thunderbolt 0000:67:00.0: 1:3:    Counter enabled: 0 Counter index: 2047
+[  365.324864] thunderbolt 0000:67:00.0: 1:3:   Flow Control (In/Eg): 0/1 Shared Buffer (In/Eg): 0/0
+[  365.324865] thunderbolt 0000:67:00.0: 1:3:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  365.324920] thunderbolt 0000:67:00.0: 0:1: Writing hop 1
+[  365.324921] thunderbolt 0000:67:00.0: 0:1:  In HopID: 8 => Out port: 9 Out HopID: 8
+[  365.324921] thunderbolt 0000:67:00.0: 0:1:   Weight: 1 Priority: 3 Credits: 80 Drop: 0 PM: 0
+[  365.324922] thunderbolt 0000:67:00.0: 0:1:    Counter enabled: 0 Counter index: 2047
+[  365.324923] thunderbolt 0000:67:00.0: 0:1:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[  365.324923] thunderbolt 0000:67:00.0: 0:1:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[  365.324937] thunderbolt 0000:67:00.0: PCIe Up path activation complete
+[  365.325310] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[  365.325318] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  365.325335] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  365.325337] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  365.325364] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[  365.325366] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[  365.325382] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[  365.325384] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[  365.325400] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[  365.325401] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[  365.325406] thunderbolt 0000:67:00.0: 0:1: got plug event for connected port, ignoring
+[  365.325410] thunderbolt 0000:67:00.0: 0:2: got plug event for connected port, ignoring
+[  365.325413] thunderbolt 0000:67:00.0: 0:2: got unplug event for disconnected port, ignoring
+[  365.465774] nvme 0000:6a:00.0: platform quirk: setting simple suspend
+[  365.465983] nvme nvme1: pci function 0000:6a:00.0
+[  365.466004] nvme 0000:6a:00.0: enabling device (0000 -> 0002)
+[  365.695754] nvme nvme1: passthrough uses implicit buffer lengths
+[  365.696924] nvme nvme1: allocated 64 MiB host memory buffer (1 segment).
+[  365.712588] nvme nvme1: 8/0/0 default/read/poll queues

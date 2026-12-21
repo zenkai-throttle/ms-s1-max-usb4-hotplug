@@ -17,6 +17,7 @@ The short overview is in [../README.md](../README.md). All numbers are from a sm
 - [Two machines, two cables crossed, rear ports only (2026-12-21)](#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)
 - [Two cables crossed: pulling one of them (2026-12-21)](#two-cables-crossed-pulling-one-of-them-2026-12-21)
 - [Mainline v7.4 (2026-12-21)](#mainline-v74-2026-12-21)
+- [A USB4 device instead of a host (2026-12-21)](#a-usb4-device-instead-of-a-host-2026-12-21)
 
 ## Results (one unplug/replug per trial)
 
@@ -247,3 +248,16 @@ Both machines booted the kernel.ubuntu.com mainline build `7.4.0-070400-generic`
 In the failing cases an unplug event arrived 121-164 ms after the plug, during the retimer read, followed by `no switch found` and `link=none`. `PORT_CS_1` of the failed adapters read `0x81220408` (Pending set) on both ends after the replug, and on unit1 after the first plug; unit2 read `0x03220408` (Pending clear) after the first plug.
 
 Logs: [logs/mainline-v7.4-20261221/](../logs/mainline-v7.4-20261221/) (thunderbolt lines and port registers).
+
+## A USB4 device instead of a host (2026-12-21)
+
+unit1, mainline `7.4.0-070400-generic`, booted with nothing connected. A UGREEN USB4 SSD enclosure (ASMedia, `174c:2463`) with its own cable on rear port `0:1`. The link to the enclosure is 20 Gb/s x 2 lanes (the failing host-to-host case also happens with a 40 Gb/s cable, see the first-plug table).
+
+| Plug | Unplug during the retimer read | Retimer reads | What followed (security level `user`) |
+|---|---|---|---|
+| First plug after boot, device not authorized | none | completed, about 0.2 s each | `0:1` unplug 10 s after the plug, then the enclosure came back as a USB 2.0 device |
+| Replug, device authorized as soon as it appeared | none | completed, about 0.2 s each | stayed USB4; the SSD showed up as an NVMe drive |
+
+One run each. In the authorized run the NVMe drive appeared about 19 s after the plug: the host router went into runtime suspend, and on resume the driver logged `0:1: is unplugged (state: 7), retrying...`, followed by new plug events; the link was back within about 0.1 s. The adapter `0:2` (second lane) unplug events are the normal lane bonding messages.
+
+Logs and `tbtrace` dumps: [logs/usb4-device-20261221/](../logs/usb4-device-20261221/) (kernel lines for Thunderbolt/USB/NVMe only; device UUID, UID and serial number redacted).

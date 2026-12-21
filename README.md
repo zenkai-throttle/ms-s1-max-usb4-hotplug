@@ -18,6 +18,7 @@ This is a measurement log by one person with an AI coding assistant (Claude Code
 | `retimer.c` bail-out patch (same-machine loop) | done 2026-12-18 | the scan gives up earlier, but the replugged port stays dead. [Details](docs/LOG.md#maintainers-retimerc-bail-out-patch-same-machine-loop-stock-vs-patched-2026-12-18) |
 | `LANE_ADP_CS_1.LD` toggle | done 2026-12-19 | revives a port dead after the first plug (3 of 3), rarely one dead after a replug (1 of 8). [Details](docs/LOG.md#reviving-a-dead-port-with-a-lane-disable-toggle-2026-12-19) |
 | Mainline kernel | Done with v7.4: the replug and the first plug after boot fail the same way ([log](docs/LOG.md#mainline-v74-2026-12-21)) |
+| A USB4 device instead of the other host | Done with a USB4 SSD enclosure: no unplug during the retimer read on a first plug or a replug ([log](docs/LOG.md#a-usb4-device-instead-of-a-host-2026-12-21)) |
 | Retimer / PD firmware (BIOS) | asked the vendor | no answer yet |
 
 New since then: two machines with two crossed cables ([details](docs/LOG.md#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)). **Both links come up when the cables are already in at boot (5 of 5 boots)**; plugged in after boot, both failed (one boot).
