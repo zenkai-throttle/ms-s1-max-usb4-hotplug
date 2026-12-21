@@ -21,7 +21,7 @@ This is a measurement log by one person with an AI coding assistant (Claude Code
 | A USB4 device instead of the other host | Done with a USB4 SSD enclosure: no unplug during the retimer read on a first plug or a replug ([log](docs/LOG.md#a-usb4-device-instead-of-a-host-2026-12-21)) |
 | Retimer / PD firmware (BIOS) | asked the vendor | no answer yet |
 
-New since then: two machines with two crossed cables ([details](docs/LOG.md#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)). **Both links come up when the cables are already in at boot (5 of 5 boots)**; plugged in after boot, both failed (one boot).
+New since then: two machines with two crossed cables ([details](docs/LOG.md#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)). **Both links come up when the cables are already in at boot (5 of 5 boots)**; plugged in after boot, both failed with the stock driver (one boot). With a 1000 ms delay before the retimer scan, both came up when plugged after boot, and 4 of 4 replugs recovered ([details](docs/LOG.md#two-crossed-cables-with-the-1000-ms-delay-2026-12-21)).
 
 ## Setup
 
@@ -63,6 +63,8 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 | Situation | Runs | Result |
 |---|---|---|
 | Two crossed cables, plugged **before** boot | 5 boots | both links up |
+| Two crossed cables, 1000 ms delay: plugged after boot | 1 boot | both links up |
+| Same, then replug (upper and lower, twice each) | 4 | all came back |
 | 300 ms / 1000 ms delay before the retimer scan | 10 / 36 | no dead port |
 | Retimer scan skipped | 7 | no dead port |
 | Front USB4 (AMD) ports | 8 | no dead port |

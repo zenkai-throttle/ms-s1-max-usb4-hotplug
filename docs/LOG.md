@@ -18,6 +18,7 @@ The short overview is in [../README.md](../README.md). All numbers are from a sm
 - [Two cables crossed: pulling one of them (2026-12-21)](#two-cables-crossed-pulling-one-of-them-2026-12-21)
 - [Mainline v7.4 (2026-12-21)](#mainline-v74-2026-12-21)
 - [A USB4 device instead of a host (2026-12-21)](#a-usb4-device-instead-of-a-host-2026-12-21)
+- [Two crossed cables with the 1000 ms delay (2026-12-21)](#two-crossed-cables-with-the-1000-ms-delay-2026-12-21)
 
 ## Results (one unplug/replug per trial)
 
@@ -261,3 +262,16 @@ unit1, mainline `7.4.0-070400-generic`, booted with nothing connected. A UGREEN 
 One run each. In the authorized run the NVMe drive appeared about 19 s after the plug: the host router went into runtime suspend, and on resume the driver logged `0:1: is unplugged (state: 7), retrying...`, followed by new plug events; the link was back within about 0.1 s. The adapter `0:2` (second lane) unplug events are the normal lane bonding messages.
 
 Logs and `tbtrace` dumps: [logs/usb4-device-20261221/](../logs/usb4-device-20261221/) (kernel lines for Thunderbolt/USB/NVMe only; device UUID, UID and serial number redacted).
+
+## Two crossed cables with the 1000 ms delay (2026-12-21)
+
+Same two machines and cables. `7.3.0-1004-oem` with the [test patch](../xdomain-retimer-delay.diff) and `thunderbolt.xdomain_retimer_delay_ms=1000` on both.
+
+| Case | Result (one boot) |
+|---|---|
+| Booted with nothing connected, then both cables plugged | both links up, 40 Gb/s x 2 lanes each |
+| Then replug at the unit1 end: upper, lower, upper, lower | 4 of 4 came back |
+
+The drop still happens: on each first plug an unplug event arrived 83-123 ms after the plug, followed by a new plug event about 160 ms later. The scan had not read the retimers yet. The host was found about 4 s after the first plug. In the replugs, `new host found` came 10-13 s after `host disconnected` (this includes the time the cable was out), and the link on the other port did not drop.
+
+Logs: [logs/delay-cross-20261221/](../logs/delay-cross-20261221/) (thunderbolt lines of both machines, whole boot).
