@@ -1,6 +1,6 @@
 # How to reproduce, and what we know (short version)
 
-The long, dated log is in [README.md](README.md). This page is the part you need to try it yourself. Everything here is from a small number of runs on one pair of machines.
+The overview and the result tables are in [README.md](README.md), the dated log in [docs/LOG.md](docs/LOG.md). This page is the part you need to try it yourself. Everything here is from a small number of runs on one pair of machines.
 
 ## Hardware and software
 
@@ -32,22 +32,11 @@ hot unplug event on 0:1          <- about 90-150 ms after the plug, nobody pulle
 0:1: hotplug: no switch found          (about 1.1 s)
 ```
 
-After that no further hot plug event arrives and the port stays at `link=none`, adapter state 1 (Training). `PORT_CS_1` on adapter 1 keeps `Pending=1` and does not clear (`0x81220408` with the stock driver, `0x80120408` with the bail-out patch). A reboot always recovered a dead port. Replug, NHI unbind/bind, `PORT_CS_19.DPR` port reset and runtime-PM changes did not. A `LANE_ADP_CS_1.LD` toggle revived a port that was dead after the first plug after boot (3 of 3), and rarely one that was dead after a replug (1 of 8); see README.
+After that no further hot plug event arrives and the port stays at `link=none`, adapter state 1 (Training). `PORT_CS_1` on adapter 1 keeps `Pending=1` and does not clear (`0x81220408` with the stock driver, `0x80120408` with the bail-out patch). A reboot always recovered a dead port. Replug, NHI unbind/bind, `PORT_CS_19.DPR` port reset and runtime-PM changes did not. A `LANE_ADP_CS_1.LD` toggle revived a port that was dead after the first plug after boot (3 of 3), and rarely one that was dead after a replug (1 of 8); see docs/LOG.md.
 
 ## Results so far
 
-| Condition | Runs | Dead port |
-|---|---|---|
-| Two machines, replug, stock driver or a build whose discovery path is unchanged | 6 (+3 with `pcie_aspm.policy=performance`, +1 on a reinstalled box) | all |
-| Stock driver, first plug after boot, two machines | 2 (80 Gb/s, 40 Gb/s) | both |
-| Stock driver, same machine loop, first plug | 1 on 2026-12-16 failed; 1 on 2026-12-18 came up | mixed |
-| Stock driver, same machine loop, replug (2026-12-18) | 1 | failed |
-| Maintainer's `retimer.c` bail-out patch, same machine loop (2026-12-18) | first plug 1 came up; replug 1 | replug failed |
-| 300 ms / 1000 ms delay before the retimer scan | 10 / 36 | none |
-| Retimer scan skipped (link still drops once, then comes back) | 7 | none |
-| Front USB4 (AMD) ports, stock driver | 8 | none |
-| `LANE_ADP_CS_1.LD` 1 s toggle on a port that is dead after the first plug (needs a `lane_disable` sysfs file, see README) | 3 | revived 3 |
-| Same toggle on a port that is dead after a replug | 8 | revived 1 |
+See the tables in [README.md](README.md#results).
 
 The drop about 100 ms after the plug is **not** caused by the retimer read: with the scan skipped it still happens, and recovers 164-169 ms later. With the stock driver the drop lands while a sideband transaction is pending, and the port does not recover. It also happens without a second host (loopback). We do not know what causes the drop (PD firmware has not been checked).
 
@@ -60,6 +49,7 @@ The drop about 100 ms after the plug is **not** caused by the retimer read: with
 | Latest runs: stock vs bail-out patch, loopback | [logs/mika-patch-20261218/](logs/mika-patch-20261218/) |
 | First plug trace (stock, two machines) | [logs/tbtrace-20261217/](logs/tbtrace-20261217/) |
 | LD-toggle patch (sysfs file) and logs | [lane-disable-sysfs.diff](lane-disable-sysfs.diff), [logs/ld-20261219/](logs/ld-20261219/) |
+| Two crossed cables: boot with cables in, replug one | [logs/rear-cross-20261221/](logs/rear-cross-20261221/) |
 | Everything else | [logs/](logs/) |
 
 Logs: MAC addresses, serial numbers, UUIDs, router UIDs and host names redacted. Timestamps are seconds since boot, or `unit1` JST / `unit2` UTC in the older logs.

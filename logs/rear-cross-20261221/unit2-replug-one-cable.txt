@@ -1,0 +1,90 @@
+[ 8549.360939] thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+[ 8549.361003] thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
+[ 8549.361075] thunderbolt 0000:67:00.0: 0:15 <-> 0:1 (DMA): deactivating
+[ 8549.361080] thunderbolt 0000:67:00.0: deactivating DMA RX path from 0:1 to 0:15
+[ 8549.361147] thunderbolt 0000:67:00.0: deactivating DMA TX path from 0:15 to 0:1
+[ 8549.361301] thunderbolt 0000:67:00.0: 0:1: released 14 DMA path credits
+[ 8549.362706] thunderbolt 0000:67:00.0: stopping RX ring 1
+[ 8549.362726] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 13 (0x7007 -> 0x5007)
+[ 8549.362761] thunderbolt 0000:67:00.0: stopping TX ring 1
+[ 8549.362776] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 1 (0x5007 -> 0x5005)
+[ 8549.363415] thunderbolt 0000:67:00.0: freeing RX ring 1
+[ 8549.363438] thunderbolt 0000:67:00.0: freeing TX ring 1
+[ 8549.383277] thunderbolt 0-1: host disconnected
+[ 8549.529908] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[ 8549.530011] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[ 8549.530154] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[ 8549.532147] thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+[ 8549.734589] thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+[ 8549.836486] thunderbolt 0-1: local UUID <uuid>
+[ 8549.836550] thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+[ 8549.892739] thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+[ 8549.892834] thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
+[ 8550.058715] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[ 8550.058817] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[ 8550.058930] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[ 8550.060777] thunderbolt 0000:67:00.0: 0:1: reading NVM authentication status of retimers
+[ 8550.264708] thunderbolt 0000:67:00.0: 0:1: disabling sideband transactions
+[ 8550.366475] thunderbolt 0-1: local UUID <uuid>
+[ 8550.366530] thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+[ 8550.470095] thunderbolt 0-1: running state INIT
+[ 8550.572988] thunderbolt 0000:67:00.0: 1: received XDomain UUID request
+[ 8550.573787] thunderbolt 0-1: running state UUID
+[ 8550.573800] thunderbolt 0-1: requesting remote UUID
+[ 8550.574363] thunderbolt 0-1: got remote UUID <uuid>
+[ 8550.575608] thunderbolt 0000:67:00.0: acking hot unplug event on 0:3
+[ 8550.575705] thunderbolt 0000:67:00.0: 0:3: xdomain unplugged
+[ 8550.575851] thunderbolt 0000:67:00.0: 0:15 <-> 0:3 (DMA): deactivating
+[ 8550.575863] thunderbolt 0000:67:00.0: deactivating DMA RX path from 0:3 to 0:15
+[ 8550.576006] thunderbolt 0000:67:00.0: deactivating DMA TX path from 0:15 to 0:3
+[ 8550.576172] thunderbolt 0000:67:00.0: 0:3: released 14 DMA path credits
+[ 8550.576526] thunderbolt 0000:67:00.0: stopping RX ring 2
+[ 8550.576536] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 14 (0x5005 -> 0x1005)
+[ 8550.576566] thunderbolt 0000:67:00.0: stopping TX ring 2
+[ 8550.576573] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 2 (0x1005 -> 0x1001)
+[ 8550.577291] thunderbolt 0000:67:00.0: freeing RX ring 2
+[ 8550.577303] thunderbolt 0000:67:00.0: freeing TX ring 2
+[ 8550.603707] thunderbolt 0-3: host disconnected
+[ 8550.676425] thunderbolt 0000:67:00.0: 1: received XDomain properties changed request
+[ 8550.677774] thunderbolt 0-1: sending properties changed notification
+[ 8551.590033] thunderbolt 0-1: running state PROPERTIES
+[ 8551.590051] thunderbolt 0-1: requesting remote properties
+[ 8551.591072] thunderbolt 0-1: current link speed 40.0 Gb/s
+[ 8551.591080] thunderbolt 0-1: current link width symmetric, dual lanes
+[ 8551.591173] thunderbolt 0-1: new host found, vendor=0x1d6b device=0x4
+[ 8551.591178] thunderbolt 0-1: Linux unit2
+[ 8551.604288] thunderbolt 0000:67:00.0: 1: received XDomain properties request
+[ 8551.604409] thunderbolt 0000:67:00.0: 1: received XDomain properties request
+[ 8551.605375] thunderbolt 0000:67:00.0: allocating TX ring -1 of size 256
+[ 8551.605458] thunderbolt 0000:67:00.0: allocating RX ring -1 of size 256
+[ 8552.628998] thunderbolt 0000:67:00.0: starting TX ring 1
+[ 8552.629032] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 1 (0x1001 -> 0x1003)
+[ 8552.629049] thunderbolt 0000:67:00.0: starting RX ring 1
+[ 8552.629054] thunderbolt 0000:67:00.0: enabling E2E for RX ring 1 with TX HopID 1
+[ 8552.629062] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 13 (0x1003 -> 0x3003)
+[ 8552.630225] thunderbolt 0000:67:00.0: 0:15 <-> 0:1 (DMA): activating
+[ 8552.630229] thunderbolt 0000:67:00.0: activating DMA RX path from 0:1 to 0:15
+[ 8552.630312] thunderbolt 0000:67:00.0: 0:1: Writing hop 0
+[ 8552.630315] thunderbolt 0000:67:00.0: 0:1:  In HopID: 8 => Out port: 15 Out HopID: 1
+[ 8552.630317] thunderbolt 0000:67:00.0: 0:1:   Weight: 1 Priority: 5 Credits: 14 Drop: 0 PM: 0
+[ 8552.630319] thunderbolt 0000:67:00.0: 0:1:    Counter enabled: 0 Counter index: 2047
+[ 8552.630321] thunderbolt 0000:67:00.0: 0:1:   Flow Control (In/Eg): 1/0 Shared Buffer (In/Eg): 0/0
+[ 8552.630323] thunderbolt 0000:67:00.0: 0:1:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[ 8552.630339] thunderbolt 0000:67:00.0: DMA RX path activation complete
+[ 8552.630340] thunderbolt 0000:67:00.0: activating DMA TX path from 0:15 to 0:1
+[ 8552.630369] thunderbolt 0000:67:00.0: 0:15: Writing hop 0
+[ 8552.630370] thunderbolt 0000:67:00.0: 0:15:  In HopID: 1 => Out port: 1 Out HopID: 8
+[ 8552.630371] thunderbolt 0000:67:00.0: 0:15:   Weight: 1 Priority: 5 Credits: 16 Drop: 0 PM: 0
+[ 8552.630372] thunderbolt 0000:67:00.0: 0:15:    Counter enabled: 0 Counter index: 2047
+[ 8552.630373] thunderbolt 0000:67:00.0: 0:15:   Flow Control (In/Eg): 0/1 Shared Buffer (In/Eg): 1/0
+[ 8552.630375] thunderbolt 0000:67:00.0: 0:15:   Unknown1: 0x0 Unknown2: 0x0 Unknown3: 0x0
+[ 8552.630390] thunderbolt 0000:67:00.0: DMA TX path activation complete
+[ 8567.441522] thunderbolt 0000:67:00.0: acking hot plug event on 0:3
+[ 8567.441619] thunderbolt 0000:67:00.0: 0:3: hotplug: scanning
+[ 8567.441711] thunderbolt 0000:67:00.0: 0:3: is connected, link is up (state: 2)
+[ 8567.443266] thunderbolt 0000:67:00.0: 0:3: reading NVM authentication status of retimers
+[ 8567.609475] thunderbolt 0000:67:00.0: acking hot unplug event on 0:3
+[ 8568.044010] thunderbolt 0000:67:00.0: 0:3: disabling sideband transactions
+[ 8568.544379] thunderbolt 0-3: local UUID <uuid>
+[ 8568.544418] thunderbolt 0000:67:00.0: 0:3: hotplug: no switch found
+[ 8568.544432] thunderbolt 0000:67:00.0: 0:3: xdomain unplugged
