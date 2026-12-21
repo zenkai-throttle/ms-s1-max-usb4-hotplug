@@ -16,6 +16,7 @@ The short overview is in [../README.md](../README.md). All numbers are from a sm
 - [Reviving a dead port with a lane-disable toggle (2026-12-19)](#reviving-a-dead-port-with-a-lane-disable-toggle-2026-12-19)
 - [Two machines, two cables crossed, rear ports only (2026-12-21)](#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)
 - [Two cables crossed: pulling one of them (2026-12-21)](#two-cables-crossed-pulling-one-of-them-2026-12-21)
+- [Mainline v7.4 (2026-12-21)](#mainline-v74-2026-12-21)
 
 ## Results (one unplug/replug per trial)
 
@@ -232,3 +233,17 @@ Logs: [../logs/rear-cross-20261221/](../logs/rear-cross-20261221/) (`*-replug-on
 ### Three more boots with both cables left in (2026-12-21)
 
 Both machines were rebooted three more times with the cables untouched. All three boots ended with both links up and `new host found` twice on both machines, so 5 of 5 boots in total. On unit1 only, both links dropped once (`xdomain unplugged`) during each of these boots before coming up; unit2 showed no drop. We do not know why. Logs: `*-boot-cables-plugged-repeat1.txt` to `repeat3.txt` in the same directory.
+
+## Mainline v7.4 (2026-12-21)
+
+Both machines booted the kernel.ubuntu.com mainline build `7.4.0-070400-generic`, signed with our own key (Secure Boot enabled, `/sys/kernel/security/lockdown` reads `none`). Same two crossed 80 Gb/s cables, `thunderbolt.dyndbg=+p`. `CONFIG_USB4_DEBUGFS_WRITE` is not set in this build, so we could read the registers but not write them.
+
+| Case | Result (one run each) |
+|---|---|
+| Booted with both cables plugged | both links up |
+| Then one cable pulled and plugged again | that link stayed dead; the other link stayed up |
+| Booted with nothing connected, then both cables plugged | both links failed |
+
+In the failing cases an unplug event arrived 121-164 ms after the plug, during the retimer read, followed by `no switch found` and `link=none`. `PORT_CS_1` of the failed adapters read `0x81220408` (Pending set) on both ends after the replug, and on unit1 after the first plug; unit2 read `0x03220408` (Pending clear) after the first plug.
+
+Logs: [logs/mainline-v7.4-20261221/](../logs/mainline-v7.4-20261221/) (thunderbolt lines and port registers).
