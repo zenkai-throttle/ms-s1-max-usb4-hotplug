@@ -20,6 +20,8 @@ The overview and the result tables are in [README.md](README.md), the dated log 
 6. Replug test: pull one end, plug it again after 5-10 s, and repeat steps 2-5.
 7. If a port is dead: `sudo tbdump -r 0 -a 1 -N 1 -vv PORT_CS_1` and `... LANE_ADP_CS_1` (also `-a 3`).
 
+Workaround seen so far: with both machines' cables **already in at boot**, both links came up (two crossed cables, 5 of 5 boots). Plugging one of them again afterwards left it dead (one run).
+
 ## What you see when it fails
 
 ```
@@ -46,7 +48,7 @@ The drop about 100 ms after the plug is **not** caused by the retimer read: with
 |---|---|
 | Test patch: delay / skip retimer scan in the XDomain path | [xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) |
 | Maintainer's bail-out patch adapted to 7.3.0-1004 | [mika-retimer-timeout-bailout.diff](mika-retimer-timeout-bailout.diff) |
-| Latest runs: stock vs bail-out patch, loopback | [logs/mika-patch-20261218/](logs/mika-patch-20261218/) |
+| Stock vs bail-out patch, loopback (2026-12-18) | [logs/mika-patch-20261218/](logs/mika-patch-20261218/) |
 | First plug trace (stock, two machines) | [logs/tbtrace-20261217/](logs/tbtrace-20261217/) |
 | LD-toggle patch (sysfs file) and logs | [lane-disable-sysfs.diff](lane-disable-sysfs.diff), [logs/ld-20261219/](logs/ld-20261219/) |
 | Two crossed cables: boot with cables in, replug one | [logs/rear-cross-20261221/](logs/rear-cross-20261221/) |

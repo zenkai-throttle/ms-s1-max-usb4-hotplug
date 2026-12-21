@@ -11,6 +11,26 @@ Two **MINISFORUM MS-S1 MAX (AMD Ryzen AI Max+ 395)** boxes, connected through th
 
 This is a measurement log by one person with an AI coding assistant (Claude Code). A human operated the machines and did the replugging. We do **not** claim to know the root cause.
 
+## Status of the suggested tests (2026-12-21)
+
+| Suggested | Status | Outcome |
+|---|---|---|
+| `retimer.c` bail-out patch (same-machine loop) | done 2026-12-18 | the scan gives up earlier, but the replugged port stays dead. [Details](docs/LOG.md#maintainers-retimerc-bail-out-patch-same-machine-loop-stock-vs-patched-2026-12-18) |
+| `LANE_ADP_CS_1.LD` toggle | done 2026-12-19 | revives a port dead after the first plug (3 of 3), rarely one dead after a replug (1 of 8). [Details](docs/LOG.md#reviving-a-dead-port-with-a-lane-disable-toggle-2026-12-19) |
+| Mainline kernel | not yet | waiting to hear which version or tag to build |
+| Retimer / PD firmware (BIOS) | asked the vendor | no answer yet |
+
+New since then: two machines with two crossed cables ([details](docs/LOG.md#two-machines-two-cables-crossed-rear-ports-only-2026-12-21)). **Both links come up when the cables are already in at boot (5 of 5 boots)**; plugged in after boot, both failed (one boot).
+
+## Setup
+
+| Item | Value |
+|---|---|
+| Boxes | 2 x MS-S1 MAX, BIOS 1.09 and 1.12, both on defaults |
+| Rear ports | JHL9580 `8086:5781` (rev 84), NVM 61.83; no retimer devices show up in sysfs for these ports |
+| OS / kernel | Ubuntu 26.04.1 / `7.3.0-1004-oem` |
+| Cables | 2 x 80 Gb/s Thunderbolt 5, rear to rear, `thunderbolt_net` |
+
 ## Findings
 
 1. **What fails.** Shortly after a plug (about 90-150 ms) an unplug event arrives although nobody pulled the cable. With the stock driver it lands while the retimer scan is using the sideband, and the port stays at `link=none`, adapter state 1.
@@ -57,6 +77,15 @@ This is a measurement log by one person with an AI coding assistant (Claude Code
 
 With two links up, `thunderbolt_net` gave 45.7 Gbit/s over both at once (16-29 Gbit/s on one, TCP).
 
+## Test patch
+
+[xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
+
+- `thunderbolt.xdomain_retimer_delay_ms` — wait before reading retimers when the other end is another host (0 = original behaviour)
+- `thunderbolt.xdomain_skip_retimer` — do not read them at all
+
+It sleeps while holding `tb->lock`. It is a diagnostic aid, not a proper fix. The diff for the maintainer's retimer.c bail-out is a separate file, see [docs/LOG.md](docs/LOG.md). With Secure Boot the rebuilt module must be signed with an enrolled key. Replacing your Thunderbolt driver is at your own risk.
+
 ## 日本語の要約
 
 2 台を USB4 v2（背面・80 Gbps）で直接つなぐと、挿したあとに口が戻らなくなることがあります（再起動するまで）。抜き差しでも、起動後の最初の挿しでも起きます。
@@ -66,24 +95,6 @@ With two links up, `thunderbolt_net` gave 45.7 Gbit/s over both at once (16-29 G
 - **ケーブルを挿したまま起動すると、立ちました**（2 本の構成で起動 5 回中 5 回）。
 - 2 本のうち 1 本を挿し直すと、その線は戻らず、触っていない線も一瞬切れました（1 回）。
 - 前面の USB4（AMD）では起きていません。原因は特定していません。試した回数は少なく、2 台 1 組の結果です。
-
-## Setup
-
-| Item | Value |
-|---|---|
-| Boxes | 2 x MS-S1 MAX, BIOS 1.09 and 1.12, both on defaults |
-| Rear ports | JHL9580 `8086:5781` (rev 84), NVM 61.83; no retimer devices show up in sysfs for these ports |
-| OS / kernel | Ubuntu 26.04.1 / `7.3.0-1004-oem` |
-| Cables | 2 x 80 Gb/s Thunderbolt 5, rear to rear, `thunderbolt_net` |
-
-## Test patch
-
-[xdomain-retimer-delay.diff](xdomain-retimer-delay.diff) (GPL-2.0, against Ubuntu `linux-oem-7.3 7.3.0-1004.4`, `drivers/thunderbolt/tb.c`) adds two module parameters:
-
-- `thunderbolt.xdomain_retimer_delay_ms` — wait before reading retimers when the other end is another host (0 = original behaviour)
-- `thunderbolt.xdomain_skip_retimer` — do not read them at all
-
-It sleeps while holding `tb->lock`. It is a diagnostic aid, not a proper fix. The diff for the maintainer's retimer.c bail-out is a separate file, see docs/LOG.md. With Secure Boot the rebuilt module must be signed with an enrolled key. Replacing your Thunderbolt driver is at your own risk.
 
 ## License
 

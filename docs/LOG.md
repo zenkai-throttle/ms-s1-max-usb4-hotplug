@@ -58,7 +58,7 @@ With the retimer scan skipped ([logs/skip-retimer-20261217/](../logs/skip-retime
 
 ## Things that did not recover a dead port
 
-Replugging, NHI unbind/bind, downstream port reset (`PORT_CS_19.DPR`), router offline/online over the sideband (timed out). Only a reboot did.
+Replugging, NHI unbind/bind, downstream port reset (`PORT_CS_19.DPR`), router offline/online over the sideband (timed out). Only a reboot did. (Later, a lane-disable toggle revived some dead ports, see [below](#reviving-a-dead-port-with-a-lane-disable-toggle-2026-12-19).)
 
 ## Runtime PM check (2026-12-16)
 
