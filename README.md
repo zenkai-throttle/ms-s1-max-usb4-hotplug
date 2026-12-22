@@ -38,7 +38,7 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 
 1. **What fails.** Shortly after a plug (about 90-150 ms) an unplug event arrives although nobody pulled the cable. With the stock driver it lands while the retimer scan is using the sideband, and the port stays at `link=none`, adapter state 1.
 2. **The drop itself is not caused by the scan.** With the scan skipped the link still drops once, then comes back 164-169 ms later.
-3. **With 80 Gb/s cables, delaying or skipping the scan avoided the dead port** in every run tried that way (diagnostic patch, not a fix). With a 40 Gb/s cable (Gen 3 link) the 1000 ms delay did not help: 2 of 2 dead.
+3. **With 80 Gb/s cables, delaying or skipping the scan avoided the dead port** in every run tried that way (diagnostic patch, not a fix). With a 40 Gb/s cable (Gen 3 link) neither helped: no link after a plug (delay 2 of 2, skip 1 of 1). After the skip run the same ports worked again with the 80 Gb/s cables, without a reboot.
 4. **It does not need a second host.** It also happens with one box, rear port to rear port.
 5. **Cables already plugged at boot come up.** In the two-cable setup: both links up in 5 of 5 boots.
 
@@ -57,6 +57,7 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 | First plug after boot, two machines, two crossed cables | 1 boot | both cables dead |
 | Two crossed cables up, then replug one | 1 | dead (the untouched link dropped briefly and recovered) |
 | Two machines, 40 Gb/s cable (Gen 3), **with** the 1000 ms delay: plug after boot / replug | 1 / 1 | both dead |
+| Two machines, 40 Gb/s cable (Gen 3), retimer scan **skipped**: plug | 1 | no link, but the ports recovered without a reboot ([details](docs/LOG.md#gen-3-link-with-the-retimer-scan-skipped-2026-12-23)) |
 | Loopback (one box), first plug after boot | 10 boots | 4 dead, 6 up |
 | Loopback, replug after the link had been up | 9 | 9 dead |
 | Loopback with the maintainer's `retimer.c` bail-out patch | first plug 1 / replug 1 | up / dead |
@@ -70,7 +71,7 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 | Two crossed cables, 1000 ms delay: plugged after boot | 1 boot | both links up |
 | Same, then replug (upper and lower, twice each) | 4 | all came back |
 | 300 ms / 1000 ms delay before the retimer scan, 80 Gb/s cables | 10 / 36 | no dead port |
-| Retimer scan skipped | 7 | no dead port |
+| Retimer scan skipped, 80 Gb/s cables | 9 | no dead port |
 | Front USB4 (AMD) ports | 8 | no dead port |
 
 ### Recovering a dead port

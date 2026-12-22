@@ -1,0 +1,133 @@
+[85132.568286] thunderbolt 0000:67:00.0: control channel starting...
+[85132.568306] thunderbolt 0000:67:00.0: starting TX ring 0
+[85132.568323] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 0 (0x0 -> 0x1)
+[85132.568328] thunderbolt 0000:67:00.0: starting RX ring 0
+[85132.568338] thunderbolt 0000:67:00.0: enabling interrupt at register 0x38200 bit 12 (0x1 -> 0x1001)
+[85132.568352] thunderbolt 0000:67:00.0: 0: resuming switch
+[85132.568355] thunderbolt 0000:67:00.0: restoring Switch at 0x0 (depth: 0, up port: 15)
+[85132.568996] thunderbolt 0000:67:00.0: 0: disabling wakeup
+[85132.569872] thunderbolt 0000:67:00.0: 0: TMU: supports uni-directional mode
+[85132.569877] thunderbolt 0000:67:00.0: 0: TMU: supports enhanced uni-directional mode
+[85132.569892] thunderbolt 0000:67:00.0: 0: TMU: current mode: off
+[85132.569899] thunderbolt 0000:67:00.0: 0: TMU: mode change off -> bi-directional, HiFi requested
+[85132.569953] thunderbolt 0000:67:00.0: 0: TMU: mode set to: bi-directional, HiFi
+[85132.587931] thunderbolt 0000:67:00.0: acking hot plug event on 0:13
+[85132.587945] thunderbolt 0000:67:00.0: acking hot plug event on 0:14
+[85132.587961] thunderbolt 0000:67:00.0: acking hot plug event on 0:16
+[85132.588012] thunderbolt 0000:67:00.0: 0:13: DP IN resource available after hotplug
+[85132.588015] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[85132.588028] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[85132.588030] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[85132.588049] thunderbolt 0000:67:00.0: 0:14: DP IN resource available after hotplug
+[85132.588050] thunderbolt 0000:67:00.0: looking for DP IN <-> DP OUT pairs:
+[85132.588059] thunderbolt 0000:67:00.0: 0:13: DP IN available
+[85132.588060] thunderbolt 0000:67:00.0: 0:13: no suitable DP OUT adapter available, not tunneling
+[85132.588070] thunderbolt 0000:67:00.0: 0:14: DP IN available
+[85132.588071] thunderbolt 0000:67:00.0: 0:14: no suitable DP OUT adapter available, not tunneling
+[85132.611761] thunderbolt 0000:67:00.0: acking hot plug event on 0:3
+[85132.611773] thunderbolt 0000:67:00.0: 0:3: hotplug: scanning
+[85132.611790] thunderbolt 0000:67:00.0: 0:3: is connected, link is up (state: 2)
+[85132.611830] thunderbolt 0000:67:00.0: 0:3: host scan: delay 0 ms, skip retimer 1
+[85132.611870] thunderbolt 0-3: local UUID <uuid>
+[85132.611906] thunderbolt 0000:67:00.0: 0:3: hotplug: no switch found
+[85132.613957] thunderbolt 0000:67:00.0: acking hot plug event on 0:4
+[85132.613962] thunderbolt 0000:67:00.0: 0:4: hotplug: scanning
+[85132.613963] thunderbolt 0000:67:00.0: 0:4: hotplug: no switch found
+[85132.715514] thunderbolt 0-3: running state INIT
+[85132.819510] thunderbolt 0-3: running state UUID
+[85132.819529] thunderbolt 0-3: requesting remote UUID
+[85132.819642] thunderbolt 0000:67:00.0: 3: received XDomain UUID request
+[85132.819777] thunderbolt 0-3: got remote UUID <uuid>
+[85132.923482] thunderbolt 0-3: sending properties changed notification
+[85132.923596] thunderbolt 0000:67:00.0: 3: received XDomain properties changed request
+[85133.875199] thunderbolt 0-3: running state LINK_STATUS
+[85133.875218] thunderbolt 0-3: sending link state status request to <uuid>
+[85133.876896] thunderbolt 0-3: remote link supports width 0x7 speed 0xe
+[85133.876907] thunderbolt 0-3: we have higher UUID, other side bonds the lanes
+[85133.883684] thunderbolt 0000:67:00.0: 3: received XDomain link state status request
+[85133.883760] thunderbolt 0000:67:00.0: 3: replying with target link width set to 0x1
+[85134.899484] thunderbolt 0-3: running state BONDING_UUID_HIGH
+[85134.899502] thunderbolt 0-3: link state change request not received yet, retrying
+[85134.908170] thunderbolt 0000:67:00.0: 3: received XDomain link state change request
+[85135.923501] thunderbolt 0-3: running state BONDING_UUID_HIGH
+[85135.931899] thunderbolt 0000:67:00.0: 3: received XDomain link state status request
+[85135.932437] thunderbolt 0000:67:00.0: 3: replying with target link width set to 0x3
+[85136.956337] thunderbolt 0000:67:00.0: acking hot unplug event on 0:4
+[85136.957175] thunderbolt 0000:67:00.0: 0:3: total credits changed 160 -> 160
+[85136.957268] thunderbolt 0000:67:00.0: 0:4: total credits changed 160 -> 160
+[85136.957336] thunderbolt 0-3: lane bonding enabled
+[85136.957345] thunderbolt 0000:67:00.0: 0:4: got unplug event for disconnected port, ignoring
+[85137.971414] thunderbolt 0-3: running state PROPERTIES
+[85137.971432] thunderbolt 0-3: requesting remote properties
+[85137.972236] thunderbolt 0-3: current link speed 20.0 Gb/s
+[85137.972249] thunderbolt 0-3: current link width symmetric, dual lanes
+[85137.972437] thunderbolt 0-3: new host found, vendor=0x1d6b device=0x4
+[85137.972441] thunderbolt 0-3: Linux unit1
+[85137.979533] thunderbolt 0000:67:00.0: 3: received XDomain properties request
+[85323.772668] thunderbolt 0000:67:00.0: acking hot unplug event on 0:3
+[85323.772803] thunderbolt 0000:67:00.0: 0:3: xdomain unplugged
+[85323.773130] thunderbolt 0000:67:00.0: 0:3: total credits changed 160 -> 160
+[85323.773153] thunderbolt 0000:67:00.0: 0:4: total credits changed 160 -> 160
+[85323.773219] thunderbolt 0-3: host disconnected
+[85337.622730] thunderbolt 0000:67:00.0: acking hot plug event on 0:3
+[85337.622839] thunderbolt 0000:67:00.0: 0:3: hotplug: scanning
+[85337.622936] thunderbolt 0000:67:00.0: 0:3: is connected, link is up (state: 2)
+[85337.623062] thunderbolt 0000:67:00.0: 0:3: host scan: delay 0 ms, skip retimer 1
+[85337.623159] thunderbolt 0-3: local UUID <uuid>
+[85337.623214] thunderbolt 0000:67:00.0: 0:3: hotplug: no switch found
+[85337.720724] thunderbolt 0000:67:00.0: acking hot unplug event on 0:3
+[85337.720821] thunderbolt 0000:67:00.0: 0:3: xdomain unplugged
+[85337.883115] thunderbolt 0000:67:00.0: acking hot plug event on 0:3
+[85337.883217] thunderbolt 0000:67:00.0: 0:3: hotplug: scanning
+[85337.883362] thunderbolt 0000:67:00.0: 0:3: is connected, link is up (state: 2)
+[85337.883547] thunderbolt 0000:67:00.0: 0:3: host scan: delay 0 ms, skip retimer 1
+[85337.883717] thunderbolt 0-3: local UUID <uuid>
+[85337.883903] thunderbolt 0000:67:00.0: 0:3: hotplug: no switch found
+[85337.985034] thunderbolt 0-3: running state INIT
+[85338.088999] thunderbolt 0-3: running state UUID
+[85338.089018] thunderbolt 0-3: requesting remote UUID
+[85338.089668] thunderbolt 0000:67:00.0: 3: received XDomain UUID request
+[85338.089724] thunderbolt 0-3: got remote UUID <uuid>
+[85338.192919] thunderbolt 0-3: sending properties changed notification
+[85338.193458] thunderbolt 0000:67:00.0: 3: received XDomain properties changed request
+[85339.120965] thunderbolt 0-3: running state PROPERTIES
+[85339.120983] thunderbolt 0-3: requesting remote properties
+[85339.121903] thunderbolt 0-3: current link speed 40.0 Gb/s
+[85339.121915] thunderbolt 0-3: current link width symmetric, dual lanes
+[85339.122033] thunderbolt 0-3: new host found, vendor=0x1d6b device=0x4
+[85339.122038] thunderbolt 0-3: Linux unit1
+[85339.129623] thunderbolt 0000:67:00.0: 3: received XDomain properties request
+[85345.115152] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[85345.115215] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[85345.115295] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[85345.115345] thunderbolt 0000:67:00.0: 0:1: host scan: delay 0 ms, skip retimer 1
+[85345.115406] thunderbolt 0-1: local UUID <uuid>
+[85345.115456] thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+[85345.216947] thunderbolt 0-1: running state INIT
+[85345.259674] thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+[85345.259776] thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
+[85345.423972] thunderbolt 0000:67:00.0: acking hot plug event on 0:1
+[85345.424071] thunderbolt 0000:67:00.0: 0:1: hotplug: scanning
+[85345.424133] thunderbolt 0000:67:00.0: 0:1: is connected, link is up (state: 2)
+[85345.424192] thunderbolt 0000:67:00.0: 0:1: host scan: delay 0 ms, skip retimer 1
+[85345.424258] thunderbolt 0-1: local UUID <uuid>
+[85345.424311] thunderbolt 0000:67:00.0: 0:1: hotplug: no switch found
+[85345.528985] thunderbolt 0-1: running state INIT
+[85345.632980] thunderbolt 0-1: running state UUID
+[85345.633000] thunderbolt 0-1: requesting remote UUID
+[85345.633689] thunderbolt 0-1: got remote UUID <uuid>
+[85345.633689] thunderbolt 0000:67:00.0: 1: received XDomain UUID request
+[85345.736970] thunderbolt 0-1: sending properties changed notification
+[85345.737661] thunderbolt 0000:67:00.0: 1: received XDomain properties changed request
+[85346.673001] thunderbolt 0-1: running state PROPERTIES
+[85346.673019] thunderbolt 0-1: requesting remote properties
+[85346.674013] thunderbolt 0-1: current link speed 40.0 Gb/s
+[85346.674025] thunderbolt 0-1: current link width symmetric, dual lanes
+[85346.674122] thunderbolt 0-1: new host found, vendor=0x1d6b device=0x4
+[85346.674125] thunderbolt 0-1: Linux unit1
+[85346.681643] thunderbolt 0000:67:00.0: 1: received XDomain properties request
+#STATE up=85404.84 delay=0 skip=Y
+#STATE usb4_port1 usb4
+#STATE usb4_port3 usb4
+#STATE 0-1 rx=40.0 Gb/s x2
+#STATE 0-3 rx=40.0 Gb/s x2

@@ -1,0 +1,32 @@
+[85062.073528] thunderbolt 0000:67:00.0: acking hot unplug event on 0:3
+[85062.073627] thunderbolt 0000:67:00.0: 0:3: xdomain unplugged
+[85062.073840] thunderbolt 0-3: host disconnected
+[85063.124072] thunderbolt 0000:67:00.0: acking hot unplug event on 0:1
+[85063.124181] thunderbolt 0000:67:00.0: 0:1: xdomain unplugged
+[85063.124457] thunderbolt 0-1: host disconnected
+[85081.158912] thunderbolt 0000:67:00.0: acking hot plug event on 0:3
+[85081.159032] thunderbolt 0000:67:00.0: 0:3: hotplug: scanning
+[85081.159205] thunderbolt 0000:67:00.0: 0:3: is connected, link is up (state: 2)
+[85081.159611] thunderbolt 0000:67:00.0: 0:3: host scan: delay 0 ms, skip retimer 1
+[85081.159851] thunderbolt 0-3: local UUID <uuid>
+[85081.159914] thunderbolt 0000:67:00.0: 0:3: hotplug: no switch found
+[85081.160915] thunderbolt 0000:67:00.0: acking hot plug event on 0:4
+[85081.160933] thunderbolt 0000:67:00.0: 0:4: hotplug: scanning
+[85081.160935] thunderbolt 0000:67:00.0: 0:4: hotplug: no switch found
+[85081.206505] thunderbolt 0000:67:00.0: acking hot unplug event on 0:3
+[85081.206532] thunderbolt 0000:67:00.0: acking hot unplug event on 0:4
+[85081.206571] thunderbolt 0000:67:00.0: 0:3: xdomain unplugged
+[85081.206660] thunderbolt 0000:67:00.0: 0:4: lane enabled
+[85081.206787] thunderbolt 0000:67:00.0: 0:4: got unplug event for disconnected port, ignoring
+[85099.132532] thunderbolt 0000:67:00.0: 0: suspending switch
+[85099.132546] thunderbolt 0000:67:00.0: 0: enabling wakeup: 0x3f
+[85099.132937] thunderbolt 0000:67:00.0: stopping RX ring 0
+[85099.132944] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 12 (0x1001 -> 0x1)
+[85099.132965] thunderbolt 0000:67:00.0: stopping TX ring 0
+[85099.132971] thunderbolt 0000:67:00.0: disabling interrupt at register 0x38200 bit 0 (0x1 -> 0x0)
+[85099.132980] thunderbolt 0000:67:00.0: control channel stopped
+#STATE up=85133.48 delay=0 skip=Y
+#STATE usb4_port1 none
+#STATE usb4_port3 none
+#REG port1 0x0037=0x5c18001e 0x00c1=0x00000000 
+#REG port3 0x0037=0x5c14001e 0x00c1=0x00000000 

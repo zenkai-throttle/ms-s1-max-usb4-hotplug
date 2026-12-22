@@ -21,6 +21,7 @@ The short overview is in [../README.md](../README.md). All numbers are from a sm
 - [Two crossed cables with the 1000 ms delay (2026-12-21)](#two-crossed-cables-with-the-1000-ms-delay-2026-12-21)
 - [The USB4 device again, no PCIe tunnel (2026-12-22)](#the-usb4-device-again-no-pcie-tunnel-2026-12-22)
 - [Two hosts on a Gen 3 link (2026-12-22)](#two-hosts-on-a-gen-3-link-2026-12-22)
+- [Gen 3 link with the retimer scan skipped (2026-12-23)](#gen-3-link-with-the-retimer-scan-skipped-2026-12-23)
 
 ## Results (one unplug/replug per trial)
 
@@ -310,3 +311,18 @@ Question: the two hosts are USB4 v2 and link at Gen 4, the enclosure is v1 and l
 - `PORT_CS_1` read `0x00000000` here (Pending not set).
 
 The stock driver failed with a 40 Gb/s cable too ([2026-12-16](../logs/cable-tests-20261216/)). Logs: [logs/gen3-hosts-20261222/](../logs/gen3-hosts-20261222/).
+
+## Gen 3 link with the retimer scan skipped (2026-12-23)
+
+Question: the maintainer pointed out that Windows does not access the sideband at the moment, so the same unplug could happen there without being noticed. What happens on Linux when the driver does not read the retimers at all? `7.3.0-1004-oem` with the [test patch](../xdomain-retimer-delay.diff), `xdomain_retimer_delay_ms=0`, `xdomain_skip_retimer=Y` on both machines, switched at runtime (no reboot in the whole sequence).
+
+| Step | Result |
+|---|---|
+| Both 80 Gb/s cables pulled, one 40 Gb/s cable plugged (unit1 `0:1` to unit2 `0:3`) | unplug event 48-50 ms after the plug, no new plug event, `link=none` |
+| 40 Gb/s cable pulled, both 80 Gb/s cables plugged | both links up, 40 Gb/s x 2 lanes each |
+
+- With the 80 Gb/s cables the early unplug still came (96-144 ms after the plug), a new plug event followed 162-166 ms later, and the host was found about 1.5 s after the plug.
+- With the 40 Gb/s cable the link did not come back although the driver did not start a retimer scan. So on this Gen 3 link the retimer scan is not what keeps the link down.
+- The ports that failed with the 40 Gb/s cable worked again with the 80 Gb/s cables without a reboot. `PORT_CS_1` read `0x00000000` in the failed state.
+
+One run. Logs: [logs/skip-gen3-20261223/](../logs/skip-gen3-20261223/).
