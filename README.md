@@ -11,12 +11,13 @@ Two **MINISFORUM MS-S1 MAX (AMD Ryzen AI Max+ 395)** boxes, connected through th
 
 This is a measurement log by one person with an AI coding assistant (Claude Code). A human operated the machines and did the replugging. We do **not** claim to know the root cause.
 
-## Status of the suggested tests (2026-12-22)
+## Status of the suggested tests (2026-12-23)
 
 | Suggested | Status | Outcome |
 |---|---|---|
 | `retimer.c` bail-out patch (same-machine loop) | done 2026-12-18 | the scan gives up earlier, but the replugged port stays dead. [Details](docs/LOG.md#maintainers-retimerc-bail-out-patch-same-machine-loop-stock-vs-patched-2026-12-18) |
 | `LANE_ADP_CS_1.LD` toggle | done 2026-12-19 | revives a port dead after the first plug (3 of 3), rarely one dead after a replug (1 of 8). [Details](docs/LOG.md#reviving-a-dead-port-with-a-lane-disable-toggle-2026-12-19) |
+| `LD` toggle on a healthy Gen 4 link between two hosts | done 2026-12-23 | **24 of 24 came back, no early unplug, no stuck sideband**, also with the normal retimer scan. The early unplug only shows up after a physical plug. [Details](docs/LOG.md#ld-toggle-on-a-healthy-gen-4-link-2026-12-23) |
 | Mainline kernel | done 2026-12-21 (v7.4) | the replug and the first plug after boot fail the same way. [Details](docs/LOG.md#mainline-v74-2026-12-21) |
 | A USB4 device instead of the other host | done 2026-12-21 | no unplug during the retimer read. [Details](docs/LOG.md#a-usb4-device-instead-of-a-host-2026-12-21) |
 | Same device, no PCIe tunnel, hands off | done 2026-12-22 | reproduced: unplug 10.027 s after the plug, both times. It looks like the enclosure itself. [Details](docs/LOG.md#the-usb4-device-again-no-pcie-tunnel-2026-12-22) |
@@ -39,8 +40,9 @@ New since then: two machines with two crossed cables ([details](docs/LOG.md#two-
 1. **What fails.** Shortly after a plug (about 90-150 ms) an unplug event arrives although nobody pulled the cable. With the stock driver it lands while the retimer scan is using the sideband, and the port stays at `link=none`, adapter state 1.
 2. **The drop itself is not caused by the scan.** With the scan skipped the link still drops once, then comes back 164-169 ms later.
 3. **With 80 Gb/s cables, delaying or skipping the scan avoided the dead port** in every run tried that way (diagnostic patch, not a fix). With a 40 Gb/s cable (Gen 3 link) neither helped: no link after a plug (delay 2 of 2, skip 1 of 1). After the skip run the same ports worked again with the 80 Gb/s cables, without a reboot.
-4. **It does not need a second host.** It also happens with one box, rear port to rear port.
-5. **Cables already plugged at boot come up.** In the two-cable setup: both links up in 5 of 5 boots.
+4. **The early unplug was only seen after a physical plug.** Retraining the same Gen 4 link in software (`LD` toggle, cable untouched) never showed it (28 of 28), and the retimer scan then completed normally.
+5. **It does not need a second host.** It also happens with one box, rear port to rear port.
+6. **Cables already plugged at boot come up.** In the two-cable setup: both links up in 5 of 5 boots.
 
 ## Results
 

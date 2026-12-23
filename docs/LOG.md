@@ -22,6 +22,7 @@ The short overview is in [../README.md](../README.md). All numbers are from a sm
 - [The USB4 device again, no PCIe tunnel (2026-12-22)](#the-usb4-device-again-no-pcie-tunnel-2026-12-22)
 - [Two hosts on a Gen 3 link (2026-12-22)](#two-hosts-on-a-gen-3-link-2026-12-22)
 - [Gen 3 link with the retimer scan skipped (2026-12-23)](#gen-3-link-with-the-retimer-scan-skipped-2026-12-23)
+- [LD toggle on a healthy Gen 4 link (2026-12-23)](#ld-toggle-on-a-healthy-gen-4-link-2026-12-23)
 
 ## Results (one unplug/replug per trial)
 
@@ -326,3 +327,29 @@ Question: the maintainer pointed out that Windows does not access the sideband a
 - The ports that failed with the 40 Gb/s cable worked again with the 80 Gb/s cables without a reboot. `PORT_CS_1` read `0x00000000` in the failed state.
 
 One run. Logs: [logs/skip-gen3-20261223/](../logs/skip-gen3-20261223/).
+
+## LD toggle on a healthy Gen 4 link (2026-12-23)
+
+Question from the maintainer: is it the same if the `LD` bit is toggled with the Gen 4 link? So: does the early unplug also come when the link is retrained without touching the cable?
+
+Two machines, two crossed 80 Gb/s cables, both links up at 40 Gb/s x 2. On unit1 port `0:1`: `LANE_ADP_CS_1.LD=1`, 1 s, `LD=0`, repeated about every 6 s. `7.3.0-1004-oem` with the [delay/skip patch](../xdomain-retimer-delay.diff) and the [LD sysfs file](../lane-disable-sysfs.diff) on unit1. Nobody touched the cables.
+
+| Retimer scan | Toggles | Early unplug (either machine) | Link came back | `new host found` after `LD=0` |
+|---|---|---|---|---|
+| skipped (`xdomain_skip_retimer=Y`) | 14 | 0 | 14 | about 1.4 s |
+| normal, no delay (as in the stock driver) | 10 | 0 | 10 | about 1.7 s |
+
+- With the normal scan the retimer reads completed on both machines all 10 times and nothing got stuck.
+- In 2 of the 24 toggles the `LD=0` write did not stick: the write returned 0, but `LANE_ADP_CS_1` still read `0x1c14401e` (LD set) and there was no plug event. Writing `LD=0` once more brought the link up.
+
+For comparison, the [2026-12-19 loopback logs](../logs/ld-20261219/) (one machine, 80 Gb/s cable, stock scan), counted again:
+
+| How the link was started | Count | Early unplug | Result |
+|---|---|---|---|
+| Cable plugged by hand | 16 | 11 (65-262 ms after the plug) | all 11 dead |
+| Cable plugged by hand | | 5 without | all 5 up |
+| `LD` toggle that produced a plug event | 4 | 0 | all 4 up |
+
+So in these runs the early unplug came only after a physical plug, and the sideband got stuck only when that unplug came. This fits a cause outside the link training itself, such as the PD, but does not prove it.
+
+Logs: [logs/ld-gen4-20261223/](../logs/ld-gen4-20261223/) (thunderbolt lines; UUIDs and uids redacted).
